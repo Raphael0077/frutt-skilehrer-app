@@ -55,6 +55,8 @@ Die Datei muss gültiges JSON bleiben (Kommas zwischen Einträgen, keine Kommas 
 5. In `data/feedback-ziel.json` eintragen: `formularId`, die Nummern unter `felder` und zuletzt `"aktiv": true`.
 6. Veröffentlichen, einen Testeintrag senden und in der Tabelle prüfen, ob er angekommen ist.
 
+Stand: eingerichtet und aktiv.
+
 Solange `aktiv` auf `false` steht oder die Angaben fehlen, sendet die App nichts. Sie speichert den Eintrag auf dem Gerät und sagt klar, dass das Senden noch nicht aktiv ist.
 
 Hinweise zum Verhalten:

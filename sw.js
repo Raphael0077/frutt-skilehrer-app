@@ -1,6 +1,6 @@
 /* Service Worker: App offline nutzbar, Updates kommen zuverlässig an.
    Bei jeder Veröffentlichung VERSION erhöhen. */
-var VERSION = "0.1.0-test";
+var VERSION = "0.1.1-test";
 var CACHE = "bp-frutt-" + VERSION;
 var DATEIEN = [
   "./",

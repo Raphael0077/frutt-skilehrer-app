@@ -1,15 +1,15 @@
 {
   "_hinweis": "Feedback-Ziel. Solange 'aktiv' false ist oder 'formularId' leer ist, wird nichts gesendet und die App sagt das auch. Für ein Google-Formular: formularId eintragen (Teil der Formular-Adresse zwischen /d/e/ und /viewform), die entry-Nummern der Felder eintragen und 'aktiv' auf true setzen.",
-  "aktiv": false,
+  "aktiv": true,
   "anbieter": "google-form",
-  "formularId": "",
+  "formularId": "1FAIpQLScd7PacZVyO5ouVJT5s1LIdfAppU7uQCt0UwoV0-3LTVGr77w",
   "felder": {
-    "level": "",
-    "punkt": "",
-    "punktId": "",
-    "art": "",
-    "text": "",
-    "name": "",
-    "appVersion": ""
+    "level": "entry.732517571",
+    "punkt": "entry.348917537",
+    "punktId": "entry.1267187296",
+    "art": "entry.1817189284",
+    "text": "entry.1898105708",
+    "name": "entry.386517509",
+    "appVersion": "entry.1847195065"
   }
 }
