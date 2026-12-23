@@ -179,16 +179,12 @@
       }
      ],
      "erklaerung": [
-      "Wer ist eigentlich Snowli?",
-      "Schau mal genau hin: Wer hoppelt da mit seinen langen, weichen Ohren und den grossen, neugierigen Augen durch unser Kinderland? Das ist Snowli! Snowli ist der beste Freund aller Kinder in den Schweizer Skischulen. Und wie Snowli zu uns in die Berge kam, ist eine ganz besondere Geschichte.",
-      "Vorlesegeschichte: Wie Snowli auf die Erde kam",
-      "Vor nicht allzu langer Zeit flog ein kleines, schneeweisses Wesen mit zwei grossen Augen und langen, lustigen Ohren durch das weite Weltall. Seine Eltern hatten es auf eine grosse Reise geschickt, damit es fremde Planeten und neue Freunde kennenlernen konnte.",
-      "Plötzlich sah es einen wunderschönen blauen und weissen Planeten: unsere Erde! «Huiii!», machte es und landete – schwupps! – ganz weich in einem riesigen, kalten, glitzernden Haufen. «Brrr! Was ist denn das für weisses Zeug?», staunte das kleine Wesen.",
-      "Da hörte es eine freundliche Stimme: «Hallo! Bevor ich dir das verrate, sag mir doch zuerst, wie du heisst!» Vor ihm stand ein grosser, kugelrunder Schneemann mit einer langen orangefarbenen Rüeblinase. Alle nannten ihn Herr Langnase.",
-      "«Ich heisse Snowli», antwortete das kleine Wesen. Da lachte Herr Langnase: «Was für ein toller Name! Denn in einer Sprache auf der Erde bedeutet ‹Snow› Schnee – genau das weisse Zeug, in dem du gerade gelandet bist! Und du bist mitten in unserem Schneedorf gelandet: im Swiss Snow Kids Village!»",
-      "Herr Langnase erzählte Snowli das Geheimnis des Schnees: «Hoch oben in den Wolken gibt es eine kleine Zauberfabrik. Wenn es draussen richtig kalt ist, wachsen dort winzige Eiskristalle zu federleichten Schneeflocken zusammen und tanzen langsam zur Erde.»",
-      "Schon bald kamen fröhliche Kinder ins Schneedorf gelaufen. Sie hatten bunte Bretter an den Füssen – Skier! Snowli probierte es sofort selbst aus. Am Anfang war es ganz schön wackelig, und plumps, landete Snowli im weichen Schnee. Doch Snowli lachte, stand einfach wieder auf und übte weiter. Bald konnte Snowli gleiten, bremsen und Kurven fahren – und seither hilft Snowli jedem Kind dabei, im Schnee mutig und fröhlich zu sein!",
-      "Spiel-Tipp für die Lehrperson: Lasst die Kinder beim Vorlesen mitmachen: Arme wie ein Raumschiff ausbreiten, beim Landen weich in die Knie gehen, als Schneeflocke tanzen und wie Snowli einmal lustig hinplumpsen und stolz wieder aufstehen!"
+      "Die Geschichte in Kürze, zum freien Nacherzählen",
+      "Woher: Snowli ist ein weisses Wesen mit langen Ohren und kommt von einem fernen Planeten.",
+      "Ankunft: Bei uns plumpst Snowli mitten in den Schnee und weiss noch gar nicht, was das ist.",
+      "Erster Freund: Der Schneemann Herr Langnase mit der Rüeblinase erklärt, wo Snowli gelandet ist und wie Schnee in den Wolken entsteht.",
+      "Üben: Mit den Kindern probiert Snowli die Ski aus, fällt hin, steht wieder auf und wird immer sicherer.",
+      "Mitmachen: Arme ausbreiten wie ein Raumschiff, weich in den Knien landen, als Schneeflocke tanzen, umfallen und stolz wieder aufstehen."
      ],
      "gemerkt": [
       "Snowli kam von einem fremden Planeten und landete mitten im Swiss Snow Kids Village.",
@@ -224,7 +220,13 @@
       }
      ],
      "frutt": "Im Fruttli-Land (Vogelbüel) einen ruhigen Platz abseits von Zauberteppich und Kinderlift wählen. Die Snowli-Geschichte passt gut zum Kennenlernen des Fruttli-Lands: «Hier ist Snowlis Schneedorf!»",
-     "sicherheit": "Windgeschützten, sonnigen Platz im Kids Village wählen und Blickrichtung der Kinder weg von der Sonne ausrichten."
+     "sicherheit": "Windgeschützten, sonnigen Platz im Kids Village wählen und Blickrichtung der Kinder weg von der Sonne ausrichten.",
+     "links": [
+      {
+       "name": "Ganze Geschichte zum Vorlesen (Swiss Ski School)",
+       "url": "https://www.swiss-ski-school.ch/de/kinder/snowli-und-seine-freunde/"
+      }
+     ]
     },
     {
      "id": "kids-weiss-2",
@@ -894,7 +896,7 @@
         },
         {
          "name": "Switch-Schlangenlinie mit Ansage",
-         "text": "In sehr flachem Gelände kontrolliert rückwärts gleiten; auf Zuruf («Links!» «Rechts!») den Schulterblick wechseln und eine sanfte, runde Kurve in V-Stellung fahren."
+         "text": "In sehr flachem Gelände kontrolliert rückwärts gleiten; auf Zuruf («Links!» / «Rechts!») den Schulterblick wechseln und eine sanfte, runde Kurve in V-Stellung fahren."
         }
        ],
        "bilder": [
@@ -3514,7 +3516,7 @@
       },
       {
        "name": "Notfall-Ablauf (Alarmieren & Umschalten)",
-       "text": "Kurzes Rollenspiel: Was passiert unmittelbar nach einem Lawinenabgang? Überblick verschaffen, Notruf (1414 Rega 112), alle Sucher auf «Search» umschalten, Funkstörungen (Handy, Magnete) auf Abstand halten."
+       "text": "Kurzes Rollenspiel: Was passiert unmittelbar nach einem Lawinenabgang? Überblick verschaffen, Notruf (Rega 1414 oder Sanität 144), alle Sucher auf «Search» umschalten, Funkstörungen (Handy, Magnete) auf Abstand halten."
       }
      ],
      "erklaerung": [
@@ -3525,7 +3527,7 @@
       "Abstand zu Störquellen: Elektronische Geräte und Magnete stören das Signal! Halte mindestens 20 cm Abstand im Sendemodus und mindestens 50 cm im Suchmodus zu Handy, Smartwatch, Funkgerät, Magnetverschlüssen oder metallischen Gegenständen.",
       "Batteriestand prüfen: Vor jedem Start Batteriestatus kontrollieren (mindestens 60 % empfohlen, bei Kälte sinkt die Leistung schneller; immer Alkaline- oder vom Hersteller freigegebene Batterien nutzen).",
       "Obligatorischer Gruppencheck: Vor dem Verlassen der Piste prüft die Leitung bei jeder Person einzeln: Gerät eingeschaltet auf «Send»? Batterie ausreichend? Wird das Signal auf kurze Distanz sauber empfangen?",
-      "Grundprinzip der Kameradenrettung (Die 5 Phasen)",
+      "Grundprinzip der Kameradenrettung (Alarm und 5 Phasen)",
       "0. Überblick & Alarm: Ruhe bewahren, Verschwindepunkt merken, eigene Sicherheit prüfen (Nachlawinen!), Notruf absetzen (Schweiz: Rega 1414 oder Sanität 144). Alle Helfenden schalten ihr LVS auf «Search» (Suchen).",
       "1. Signalsuche: Mit systematischen Suchstreifen über den Lawinenkegel bewegen, dabei Augen und Ohren offenhalten (sichtbare Ausrüstungsteile?) bis das erste Signal erscheint.",
       "2. Grobsuche: Den Richtungspfeilen zügig folgen, während die Distanzanzeige kleiner wird. Gerät ruhig und waagrecht vor dem Körper führen.",
@@ -3553,7 +3555,7 @@
       }
      ],
      "bilder": [
-      "LVS gehört immer direkt am Körper getragen (nie im Rucksack!), Batteriestand vor Start kontrollieren, Mindestabstand zu Handy/Elektronik (20 cm Senden 50 cm Suchen).",
+      "LVS gehört immer direkt am Körper getragen (nie im Rucksack!), Batteriestand vor Start kontrollieren, Mindestabstand zu Handy/Elektronik (20 cm Senden / 50 cm Suchen).",
       "Im Suchmodus ruhig, systematisch und bodennah arbeiten; in der Feinsuche Gerät nicht drehen."
      ],
      "fehler": [
@@ -3577,7 +3579,7 @@
      "uebungen": [
       {
        "name": "Lawinenbulletin-Check am Morgen",
-       "text": "Gemeinsam das aktuelle SLF-Lawinenbulletin (White Risk App Website) lesen: Welche Gefahrenstufe (1–5) gilt heute? Welche Expositionen (Himmelsrichtungen) und Höhenlagen sind kritisch? Welches Lawinenproblem liegt vor?"
+       "text": "Gemeinsam das aktuelle SLF-Lawinenbulletin (White Risk App / Website) lesen: Welche Gefahrenstufe (1–5) gilt heute? Welche Expositionen (Himmelsrichtungen) und Höhenlagen sind kritisch? Welches Lawinenproblem liegt vor?"
       },
       {
        "name": "Die 3 Faktoren am Hang erkennen (3x3-Einstieg)",
@@ -3592,8 +3594,7 @@
       "Gesicherte Piste vs. freies Gelände (Off-Piste)",
       "Markierte und geöffnete Pisten werden von den Bergbahnen präpariert, kontrolliert und vor Lawinen gesichert. Sobald du die Pistenmarkierung auch nur wenige Meter verlässt, bist du im freien, ungesicherten Gelände – dort trägst du die volle Eigenverantwortung. Die allermeisten Lawinenunfälle werden von Wintersportlerinnen und Wintersportlern selbst ausgelöst (über 90 %).",
       "Das SLF-Lawinenbulletin & die 5 Gefahrenstufen",
-      "In der Schweiz erstellt das WSL-Institut für Schnee- und Lawinenforschung SLF in Davos täglich das Lawinenbulletin (slf.ch",
-      "App «White Risk»). Neben der Gefahrenstufe 1–5 zeigt es die besonders kritische Kernzone (Expositionen/Hangrichtungen und Höhenlagen) sowie die aktuellen Lawinenprobleme. Für trockene Lawinen ab Stufe 2 ergänzt das SLF die Stufe mit Zwischenstufen: «-» (unterer Bereich), «=» (Mitte) und «+» (oberer Bereich).",
+      "In der Schweiz erstellt das WSL-Institut für Schnee- und Lawinenforschung SLF in Davos täglich das Lawinenbulletin (slf.ch / App «White Risk»). Neben der Gefahrenstufe 1–5 zeigt es die besonders kritische Kernzone (Expositionen/Hangrichtungen und Höhenlagen) sowie die aktuellen Lawinenprobleme. Für trockene Lawinen ab Stufe 2 ergänzt das SLF die Stufe mit Zwischenstufen: «-» (unterer Bereich), «=» (Mitte) und «+» (oberer Bereich).",
       "1: Gering (Grün) – Allgemein günstige Verhältnisse. Lawinenauslösung meist nur vereinzelt in extrem steilem Gelände (> 40°).",
       "2: Mässig (Gelb) – Mehrheitlich günstig; Gefahrenstellen in angegebenen Expositionen/Höhenlagen beachten (rund 30 % der tödlichen Unfälle!).",
       "3: Erheblich (Orange) – Kritische Situation! Lawinen an Steilhängen leicht auslösbar; Wumm-Geräusche & Risse typisch. Über 50 % der tödlichen Unfälle passieren hier – ohne Erfahrung auf der Piste bleiben!",
@@ -3649,7 +3650,7 @@
      "uebungen": [
       {
        "name": "Ausbildungs-Roadmap auf dem Schnee",
-       "text": "Die Stufen von Swiss Snowsports kurz und greifbar aufzeichnen/erklären: Einstieg über Kids Instructor J+S-Leiter oder Aspirant → Stufe 1 Stufe 2 → Schneesportlehrer mit eidg. Fachausweis sowie die regelmässige Fortbildungspflicht."
+       "text": "Die Stufen von Swiss Snowsports kurz und greifbar aufzeichnen/erklären: Einstieg über Level 1 Instructor oder Level 1 Kids Instructor → Level 2 (früher Aspirant) → Level 3 (früher Instruktor) → Level 4 mit eidg. Fachausweis sowie die regelmässige Fortbildungspflicht."
       },
       {
        "name": "Einmal selbst Skilehrer sein (Mini-Coaching)",
@@ -3664,10 +3665,10 @@
       "Vom Hobby zum Traumjob im Schnee",
       "Du liebst das Skifahren, bist gerne draussen in den Bergen und hast Freude daran, anderen etwas beizubringen? Nach dem Abschluss der Swiss Snow Academy steht dir in der Schweiz der offizielle, modular aufgebaute Ausbildungsweg bei Swiss Snowsports (SSSA) offen – von den ersten Ferienjobs als Kids Instructor bis hin zum eidgenössischen Fachausweis!",
       "Der offizielle Ausbildungsweg in der Schweiz (Swiss Snowsports)",
-      "Level 1 Instructor /Level 1 Kids Instructor: Mindestalter: 17 Jahre (im Kursjahr).5 Kurstage + 1 Tag Selbstlernzeit. – Der ideale Einstieg! Du lernst, Einsteiger- und Kinderkurse sicher, spielerisch und stufengerecht zu planen und durchzuführen (inkl. Kids Village & Blue League).",
-      "Level 2 Instructor(früher: Aspirant): Mindestalter: 18 Jahre (im Kursjahr), Level 1 bestanden, Technikstufe «Könner/in». – Module «Teaching & Technique 1 + 2», «Law & Obligation» sowie Assessment. Du unterrichtest selbstständig breite Zielgruppen auf allen Pisten.",
-      "Level 3 Instructor(früher: Instruktor): Level 2 bestanden, Praxiserfahrung an einer Skischule. – Vertiefung von Technik und Unterricht, inkl. «Backcountry Basic Instructor» sowie spannende Wahlmodule (z. B. Kids Specialist, Race, Park, Second Discipline).",
-      "Level 4 Instructor /Eidg. Fachausweis: Alle Pflicht-/Wahlmodule, Ersthelfer (IVR Level 1), Fremdsprache, Praxistage, Lehrabschluss/Matura. – Höchste Berufsausbildung: «Schneesportlehrperson mit eidg. Fachausweis» nach eidg. Berufsprüfung. Mit dem Wahlmodul «Backcountry Specialist» Voraussetzung für die Risikoaktivitätenbewilligung.",
+      "Level 1 Instructor / Level 1 Kids Instructor: Mindestalter: 17 Jahre (im Kursjahr). 5 Kurstage + 1 Tag Selbstlernzeit. – Der ideale Einstieg! Du lernst, Einsteiger- und Kinderkurse sicher, spielerisch und stufengerecht zu planen und durchzuführen (inkl. Kids Village & Blue League).",
+      "Level 2 Instructor (früher: Aspirant): Mindestalter: 18 Jahre (im Kursjahr), Level 1 bestanden, Technikstufe «Könner/in». – Module «Teaching & Technique 1 + 2», «Law & Obligation» sowie Assessment. Du unterrichtest selbstständig breite Zielgruppen auf allen Pisten.",
+      "Level 3 Instructor (früher: Instruktor): Level 2 bestanden, Praxiserfahrung an einer Skischule. – Vertiefung von Technik und Unterricht, inkl. «Backcountry Basic Instructor» sowie spannende Wahlmodule (z. B. Kids Specialist, Race, Park, Second Discipline).",
+      "Level 4 Instructor / Eidg. Fachausweis: Alle Pflicht-/Wahlmodule, Ersthelfer (IVR Level 1), Fremdsprache, Praxistage, Lehrabschluss/Matura. – Höchste Berufsausbildung: «Schneesportlehrperson mit eidg. Fachausweis» nach eidg. Berufsprüfung. Mit dem Wahlmodul «Backcountry Specialist» Voraussetzung für die Risikoaktivitätenbewilligung.",
       "Alternativer Einstieg, Fortbildung & persönliche Stärken",
       "Jugend+Sport (J+S): In der Schweiz kannst du parallel oder über Skiclubs und Schullager auch die Ausbildung zur J+S-Leiterin / zum J+S-Leiter Schneesport absolvieren – eine super Ergänzung für den Unterricht mit Kindern und Jugendlichen.",
       "Fortbildungspflicht: Gute Lehrpersonen bleiben am Ball! Um die Lizenz aktiv zu halten, besuchen Schneesportlehrpersonen regelmässig Weiterbildungskurse (FK) und interne Skischul-Trainings.",
@@ -3686,7 +3687,7 @@
       },
       {
        "q": "Wie heisst der höchste offizielle Berufsabschluss bei Swiss Snowsports?",
-       "a": "Schneesportlehrerin Schneesportlehrer mit eidgenössischem Fachausweis (Level 4 Instructor)."
+       "a": "Schneesportlehrerin / Schneesportlehrer mit eidgenössischem Fachausweis (Level 4 Instructor)."
       },
       {
        "q": "Welche persönlichen Eigenschaften sind für eine gute Skilehrperson mindestens genauso wichtig wie perfekte Skitechnik?",

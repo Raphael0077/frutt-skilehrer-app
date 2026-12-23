@@ -200,6 +200,9 @@
         }).join("");
         h += abschnitt(istEntdecke ? "So erkläre ich es" : (p.gemerkt ? "Erklärung zum Vorlesen und Erzählen" : "Erklärung"), '<div class="erklaerung">' + e + "</div>", false);
       }
+      if (p.links && p.links.length) {
+        h += '<p class="mehr-links">' + p.links.filter(function (l) { return /^https:\/\//.test(l.url); }).map(function (l) { return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.name) + "</a>"; }).join("<br>") + "</p>";
+      }
       h += abschnitt("Wissen zum Thema", liste(p.wissen), true);
       var z = "";
       if (p.ziel) z += "<p>" + esc(p.ziel) + "</p>";
