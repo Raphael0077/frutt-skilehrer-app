@@ -1,0 +1,499 @@
+/* Best Practice Melchsee-Frutt – App (Hash-Routing, Inhalte aus data/inhalt.json) */
+(function () {
+  "use strict";
+  var D = null;           // Inhalte
+  var IDX = {};           // id -> Eintrag
+  var APP = document.getElementById("inhalt");
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function hatInhalt(p) {
+    return !!(p.kurz || p.ziel || (p.uebungen && p.uebungen.length) || (p.wissen && p.wissen.length));
+  }
+  function liste(arr, tag) {
+    if (!arr || !arr.length) return "";
+    tag = tag || "ul";
+    return "<" + tag + ">" + arr.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</" + tag + ">";
+  }
+
+  /* ---------- Index aufbauen ---------- */
+  function indexAufbauen() {
+    D.leagues.forEach(function (lg) {
+      var wissenLg = lg.wissenVon ? D.leagues.filter(function (x) { return x.id === lg.wissenVon; })[0] : lg;
+      lg._wissen = wissenLg;
+      lg.levels.forEach(function (lv) {
+        lv.league = lg;
+        lv.punkte.forEach(function (p, i) {
+          p.nr = i + 1; p.level = lv; p.league = lg; p.gruppe = lv.punkte;
+          p.pfad = lv.art === "disziplin" ? lv.name : "Ich kann";
+          p.ort = lg.name + (lv.name !== lg.name ? " · " + lv.name : "");
+          p.zurueck = "#/level/" + lv.id;
+          IDX[p.id] = p;
+        });
+      });
+      [["weiss", "Ich weiss"], ["entdecke", "Ich entdecke"]].forEach(function (pair) {
+        (lg[pair[0]] || []).forEach(function (p, i) {
+          p.nr = i + 1; p.league = lg; p.gruppe = lg[pair[0]]; p.pfad = pair[1];
+          p.ort = lg.name + " · " + pair[1];
+          p.zurueck = "#/pfad/" + lg.id + "/" + pair[0];
+          IDX[p.id] = p;
+        });
+      });
+      (lg.parcours || []).forEach(function (pc) {
+        pc.league = lg; pc.levelObj = lg.levels.filter(function (l) { return l.id === pc.level; })[0];
+      });
+    });
+  }
+
+  function krumen(teile) {
+    var h = '<nav class="krumen" aria-label="Pfad">';
+    teile.forEach(function (t, i) {
+      if (i) h += '<span class="trenner" aria-hidden="true">›</span>';
+      h += t.href ? '<a href="' + t.href + '">' + esc(t.name) + "</a>" : "<span>" + esc(t.name) + "</span>";
+    });
+    return h + "</nav>";
+  }
+
+  /* ---------- Start ---------- */
+  function startSeite() {
+    var h = '<div class="start-kopf"><h1>League-Übersicht</h1><p class="lead">Tippe auf ein Level oder auf «Entdecken und Wissen».</p></div><div class="uebersicht">';
+    D.leagues.forEach(function (lg) {
+      var w = lg._wissen;
+      var hatWissen = (w.weiss && w.weiss.length) || (w.entdecke && w.entdecke.length);
+      h += '<section class="league-block ' + lg.farbe + '" aria-label="' + esc(lg.name) + '">';
+      h += '<div class="league-titel"><span>' + esc(lg.name) + (lg.untertitel ? '<br><small style="font-weight:600">' + esc(lg.untertitel) + "</small>" : "") + "</span>" + (lg.pilot ? '<span class="pilot">Pilot</span>' : "") + "</div>";
+      h += '<div class="league-raster' + (hatWissen ? "" : " ohne-wissen") + '"><div class="level-spalte">';
+      lg.levels.forEach(function (lv) {
+        var label = lv.kurz ? lv.kurz : lv.name;
+        h += '<a class="kachel" href="#/level/' + lv.id + '"><span>' + esc(label) + '</span><span class="pfeil" aria-hidden="true">›</span></a>';
+      });
+      h += "</div>";
+      if (hatWissen) {
+        h += '<a class="kachel wissen" href="#/league/' + w.id + '"><span>Entdecken<br>und Wissen</span><small>' + esc(w.name) + "</small></a>";
+      }
+      h += "</div></section>";
+    });
+    h += "</div>";
+    h += '<div class="start-extra"><a class="extra-knopf" href="#/suche">Suche</a><a class="extra-knopf notfall" href="#/notfall">Notfall-Nummern</a></div>';
+    return h;
+  }
+
+  /* ---------- League: Entdecken und Wissen ---------- */
+  function leagueSeite(id) {
+    var lg = D.leagues.filter(function (x) { return x.id === id; })[0];
+    if (!lg) return nichtGefunden();
+    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: lg.name }]);
+    h += '<div class="level-banner ' + lg.farbe + '"><p class="league-name">Entdecken und Wissen</p><h1>' + esc(lg.name) + "</h1></div>";
+    [["weiss", "Ich weiss", "Wissen rund um Piste, Sicherheit und Bergwelt"], ["entdecke", "Ich entdecke", "Zusätzliche Skills zum spielerischen Erweitern"]].forEach(function (t) {
+      var arr = lg[t[0]] || [];
+      if (!arr.length) return;
+      h += '<div class="pfad-titel"><h2>' + t[1] + "</h2><small>" + arr.length + " Punkte</small></div>";
+      h += punktListe(arr, lg.farbe);
+    });
+    h += '<div class="pfad-titel"><h2>Levels</h2></div><ul class="punkt-liste">';
+    lg.levels.forEach(function (lv) {
+      h += '<li><a class="parcours-link" href="#/level/' + lv.id + '"><span>' + esc(lv.name) + ' · Ich kann</span><span aria-hidden="true">›</span></a></li>';
+    });
+    if (lg.id === "academy") h += '<li><a class="parcours-link" href="#/level/rookie"><span>Academy Rookie · Ich kann</span><span aria-hidden="true">›</span></a></li>';
+    h += "</ul>";
+    return h;
+  }
+
+  function punktListe(arr, farbe) {
+    var h = '<ul class="punkt-liste">';
+    arr.forEach(function (p) {
+      h += '<li><a class="punkt-karte ' + farbe + '" href="#/punkt/' + p.id + '">' +
+        '<span class="nr" aria-hidden="true">' + p.nr + "</span>" +
+        '<span class="name">' + esc(p.name) + "</span>" +
+        (hatInhalt(p) ? "" : '<span class="mini-folgt">folgt</span>') +
+        '<span class="pfeil" aria-hidden="true">›</span></a></li>';
+    });
+    return h + "</ul>";
+  }
+
+  /* ---------- Level ---------- */
+  function levelSeite(id) {
+    var lv = null, lg = null;
+    D.leagues.forEach(function (l) { l.levels.forEach(function (x) { if (x.id === id) { lv = x; lg = l; } }); });
+    if (!lv) return nichtGefunden();
+    var w = lg._wissen;
+    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: lg.name }]);
+    h += '<div class="level-banner ' + lg.farbe + '"><p class="league-name">' + esc(lg.name) + '</p><h1>' + esc(lv.name) + "</h1></div>";
+    h += '<div class="pfad-titel"><h2>Ich kann</h2><small>' + lv.punkte.length + " Punkte</small></div>";
+    h += punktListe(lv.punkte, lg.farbe);
+    if ((w.weiss && w.weiss.length) || (w.entdecke && w.entdecke.length)) {
+      h += '<div class="pfad-titel"><h2>Dazu in der ' + esc(w.name) + "</h2></div>";
+      h += '<div class="pfad-knoepfe">';
+      if (w.weiss && w.weiss.length) h += '<a class="pfad-knopf ' + lg.farbe + '" href="#/pfad/' + w.id + '/weiss"><strong>Ich weiss</strong><small>' + w.weiss.length + " Themen</small></a>";
+      if (w.entdecke && w.entdecke.length) h += '<a class="pfad-knopf ' + lg.farbe + '" href="#/pfad/' + w.id + '/entdecke"><strong>Ich entdecke</strong><small>' + w.entdecke.length + " Skills</small></a>";
+      h += "</div>";
+    }
+    var pc = (lg.parcours || []).filter(function (x) { return x.level === lv.id; })[0];
+    if (pc) h += '<a class="parcours-link" href="#/parcours/' + pc.id + '"><span>' + esc(pc.name) + ": " + esc(pc.titel) + '</span><span aria-hidden="true">›</span></a>';
+    if (lg.info) h += '<p class="info-box">' + esc(lg.info) + "</p>";
+    return h;
+  }
+
+  function pfadSeite(lid, pfad) {
+    var lg = D.leagues.filter(function (x) { return x.id === lid; })[0];
+    if (!lg || (pfad !== "weiss" && pfad !== "entdecke") || !lg[pfad]) return nichtGefunden();
+    var name = pfad === "weiss" ? "Ich weiss" : "Ich entdecke";
+    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: lg.name, href: "#/league/" + lg.id }, { name: name }]);
+    h += '<div class="level-banner ' + lg.farbe + '"><p class="league-name">' + esc(lg.name) + "</p><h1>" + name + "</h1></div>";
+    h += punktListe(lg[pfad], lg.farbe);
+    var anderer = pfad === "weiss" ? "entdecke" : "weiss";
+    if (lg[anderer] && lg[anderer].length) h += '<a class="parcours-link" href="#/pfad/' + lg.id + "/" + anderer + '"><span>' + (anderer === "weiss" ? "Ich weiss" : "Ich entdecke") + '</span><span aria-hidden="true">›</span></a>';
+    return h;
+  }
+
+  /* ---------- Punkt ---------- */
+  function abschnitt(titel, inhalt, offen) {
+    if (!inhalt) return "";
+    if (offen) return '<section class="abschnitt"><h2>' + esc(titel) + "</h2>" + inhalt + "</section>";
+    return '<details class="abschnitt"><summary>' + esc(titel) + '</summary><div class="detail-inhalt">' + inhalt + "</div></details>";
+  }
+
+  function punktSeite(id) {
+    var p = IDX[id];
+    if (!p) return nichtGefunden();
+    var lg = p.league, farbe = lg.farbe;
+    var teile = [{ name: "Übersicht", href: "#/" }];
+    if (p.level) {
+      teile.push({ name: p.level.name, href: "#/level/" + p.level.id });
+      teile.push({ name: "Ich kann" });
+    } else {
+      teile.push({ name: lg.name, href: "#/league/" + lg.id });
+      teile.push({ name: p.pfad });
+    }
+    var h = krumen(teile);
+    h += '<div class="punkt-kopf ' + farbe + '"><p class="pfad-name">' + esc(p.ort) + " · " + esc(p.pfad) + " · " + p.nr + " von " + p.gruppe.length + "</p><h1>" + esc(p.name) + "</h1></div>";
+
+    if (!hatInhalt(p)) {
+      h += '<div class="folgt-box"><p><strong>Die Inhalte zu diesem Punkt folgen noch.</strong> In der Testphase ist zuerst die Blue League ausgearbeitet. Deine Ideen und Wünsche für diesen Punkt kannst du unten gleich eintragen.</p></div>';
+    } else {
+      if (p.kurz) h += '<div class="wichtig"><strong>Das Wichtigste</strong><p>' + esc(p.kurz) + "</p></div>";
+      if (p.ziel) h += '<section class="abschnitt"><h2>Ziel</h2><p>' + esc(p.ziel) + "</p>" + (p.situation ? '<p class="situation">Gelände / Situation: ' + esc(p.situation) + "</p>" : "") + "</section>";
+      if (p.hinweis) h += '<p class="info-box">' + esc(p.hinweis) + "</p>";
+      h += abschnitt("Übungen und Spielformen", liste(p.uebungen), true);
+      h += abschnitt("Wissen zum Thema", liste(p.wissen), true);
+      if (p.fehler && p.fehler.length) {
+        var t = '<table class="fehler-tabelle"><thead><tr><th>Typischer Fehler</th><th>Korrektur</th></tr></thead><tbody>' +
+          p.fehler.map(function (f) { return "<tr><td>" + esc(f.f) + "</td><td>" + esc(f.k) + "</td></tr>"; }).join("") + "</tbody></table>";
+        h += abschnitt("Typische Fehler und Korrektur", t, true);
+      }
+      h += abschnitt("Bilder und Metaphern für Kinder", liste(p.bilder), false);
+      var g = "";
+      if (p.gelaende) g += "<p><strong>Gelände:</strong> " + esc(p.gelaende) + "</p>";
+      if (p.frutt) g += "<p><strong>Frutt-Tipp:</strong> " + esc(p.frutt) + "</p>";
+      h += abschnitt("Gelände- und Frutt-Tipp", g, false);
+      h += abschnitt("Sicherheit und Organisation", p.sicherheit ? "<p>" + esc(p.sicherheit) + "</p>" : "", false);
+      if (p.stufen && p.stufen.length) {
+        var s = '<table class="stufen"><tbody>' + p.stufen.map(function (x) { return "<tr><th>" + esc(x.stufe) + "</th><td>" + esc(x.text) + "</td></tr>"; }).join("") + "</tbody></table>";
+        h += abschnitt("Aufbau über die Levels", s, false);
+      }
+      if (p.fragen && p.fragen.length) {
+        var q = '<dl class="fragen">' + p.fragen.map(function (x) { return "<dt>" + esc(x.q) + "</dt><dd>" + esc(x.a) + "</dd>"; }).join("") + "</dl>";
+        h += abschnitt("Fragen für die Gruppe", q, false);
+      }
+      h += abschnitt("Passt dazu", p.weiter ? "<p>" + esc(p.weiter) + "</p>" : "", false);
+    }
+
+    // Vor / Zurück innerhalb der Gruppe
+    var i = p.gruppe.indexOf(p);
+    var vor = p.gruppe[i - 1], nach = p.gruppe[i + 1];
+    h += '<nav class="blaettern" aria-label="Vorheriger und nächster Punkt">';
+    h += vor ? '<a href="#/punkt/' + vor.id + '"><small>‹ Zurück</small><b>' + esc(vor.name) + "</b></a>" : '<a href="' + p.zurueck + '"><small>‹ Zurück</small><b>Zur Übersicht</b></a>';
+    h += nach ? '<a class="weiter" href="#/punkt/' + nach.id + '"><small>Weiter ›</small><b>' + esc(nach.name) + "</b></a>" : '<a class="weiter" href="' + p.zurueck + '"><small>Weiter ›</small><b>Zur Übersicht</b></a>';
+    h += "</nav>";
+
+    h += feedbackFormular(p);
+    return h;
+  }
+
+  /* ---------- Parcours ---------- */
+  function parcoursSeite(id) {
+    var pc = null;
+    D.leagues.forEach(function (lg) { (lg.parcours || []).forEach(function (x) { if (x.id === id) pc = x; }); });
+    if (!pc) return nichtGefunden();
+    var lg = pc.league;
+    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: pc.levelObj.name, href: "#/level/" + pc.level }, { name: "Parcours" }]);
+    h += '<div class="punkt-kopf ' + lg.farbe + '"><p class="pfad-name">' + esc(lg.name) + " · " + esc(pc.levelObj.name) + '</p><h1>' + esc(pc.name) + "</h1><p>" + esc(pc.titel) + "</p></div>";
+    h += '<section class="abschnitt"><h2>Gelände</h2><p>' + esc(pc.gelaende) + "</p></section>";
+    h += abschnitt("Stationen", liste(pc.stationen, "ol"), true);
+    h += abschnitt("Aufbau und Varianten", liste(pc.ideen), true);
+    h += abschnitt("Worauf achten? (Beobachten)", liste(pc.beobachten), false);
+    h += abschnitt("Sicherheit und Organisation", pc.sicherheit ? "<p>" + esc(pc.sicherheit) + "</p>" : "", false);
+    h += abschnitt("Frutt-Tipp", pc.frutt ? "<p>" + esc(pc.frutt) + "</p>" : "", false);
+    h += '<nav class="blaettern"><a href="#/level/' + pc.level + '"><small>‹ Zurück</small><b>' + esc(pc.levelObj.name) + '</b></a><span class="leer"></span></nav>';
+    h += feedbackFormular({ id: pc.id, name: pc.name + ": " + pc.titel, ort: lg.name + " · " + pc.levelObj.name });
+    return h;
+  }
+
+  /* ---------- Feedback ---------- */
+  function feedbackFormular(p) {
+    var bereit = window.Feedback.zielBereit();
+    var h = '<section class="feedback" aria-labelledby="fb-titel"><h2 id="fb-titel">Feedback oder Idee</h2>';
+    h += '<p class="lead" style="margin-bottom:8px">Was fehlt, was funktioniert, welche Übung hast du ergänzt? Schreib es hier zu diesem Punkt.</p>';
+    h += '<form id="fb-form" data-punkt-id="' + esc(p.id) + '" data-punkt="' + esc(p.name) + '" data-level="' + esc(p.ort) + '" novalidate>';
+    h += '<fieldset class="art-wahl"><legend>Art</legend>' +
+      '<label><input type="radio" name="art" value="Feedback" checked> Feedback</label>' +
+      '<label><input type="radio" name="art" value="Idee"> Idee</label></fieldset>';
+    h += '<label for="fb-text">Dein Text</label><textarea id="fb-text" name="text" required maxlength="3000" placeholder="Zum Beispiel: Übung, Frutt-Tipp, Fehler im Text …"></textarea>';
+    h += '<label for="fb-name">Name <small>(freiwillig)</small></label><input type="text" id="fb-name" name="name" maxlength="80" autocomplete="name">';
+    h += '<button type="submit" class="senden">Senden</button>';
+    h += '<p id="fb-status" class="fb-status" role="status" hidden></p>';
+    if (!bereit) h += '<p class="fb-ziel-hinweis">Hinweis: Das Senden ist noch nicht eingerichtet. Dein Eintrag wird auf diesem Gerät gespeichert.</p>';
+    h += '<p class="fb-ziel-hinweis"><a href="#/feedback">Meine Einträge auf diesem Gerät ansehen</a></p>';
+    h += "</form></section>";
+    return h;
+  }
+
+  function statusZeigen(art, text) {
+    var s = document.getElementById("fb-status");
+    if (!s) return;
+    s.hidden = false;
+    s.className = "fb-status " + art;
+    s.textContent = text;
+  }
+
+  async function feedbackAbsenden(form) {
+    var text = form.querySelector("#fb-text").value.trim();
+    if (!text) { statusZeigen("fehler", "Bitte schreib zuerst einen Text."); form.querySelector("#fb-text").focus(); return; }
+    var art = (form.querySelector('input[name="art"]:checked') || {}).value || "Feedback";
+    var e = window.Feedback.speichern({
+      level: form.dataset.level, punkt: form.dataset.punkt, punktId: form.dataset.punktId,
+      art: art, text: text, name: form.querySelector("#fb-name").value.trim(),
+      appVersion: D.meta.appVersion
+    });
+    if (!e) { statusZeigen("fehler", "Der Eintrag konnte auf diesem Gerät nicht gespeichert werden."); return; }
+    form.querySelector("#fb-text").value = "";
+    if (!window.Feedback.zielBereit()) {
+      statusZeigen("info", "Gespeichert auf diesem Gerät. Das Senden ist noch nicht aktiv – der Eintrag wurde nicht verschickt.");
+      return;
+    }
+    if (!navigator.onLine) {
+      statusZeigen("info", "Kein Netz: Der Eintrag ist auf diesem Gerät gespeichert und wird gesendet, sobald wieder eine Verbindung besteht.");
+      return;
+    }
+    var r = await window.Feedback.sendeWartende();
+    if (r.fehler) statusZeigen("info", "Senden hat nicht geklappt. Der Eintrag ist gespeichert und wird später erneut gesendet.");
+    else statusZeigen("ok", "Danke! Dein Eintrag wurde abgeschickt. Ob er angekommen ist, kann die App technisch nicht bestätigen; eine Kopie bleibt auf diesem Gerät.");
+  }
+
+  function feedbackListeSeite() {
+    var liste = window.Feedback.lesen().slice().reverse();
+    var bereit = window.Feedback.zielBereit();
+    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: "Meine Feedback-Einträge" }]);
+    h += "<h1>Meine Feedback-Einträge</h1>";
+    h += '<p class="lead">Hier siehst du die Einträge, die auf diesem Gerät gespeichert sind.</p>';
+    if (!bereit) h += '<p class="fb-status info">Das Senden ist noch nicht aktiv. Die Einträge bleiben auf diesem Gerät.</p>';
+    if (!liste.length) h += "<p>Noch keine Einträge.</p>";
+    h += '<div class="knopf-reihe">';
+    if (bereit) h += '<button type="button" id="fb-jetzt">Wartende jetzt senden</button>';
+    if (liste.length) h += '<button type="button" id="fb-kopieren">Alle als Text kopieren</button>';
+    h += "</div><p id=\"fb-liste-status\" class=\"fb-status\" role=\"status\" hidden></p>";
+    h += '<ul class="fb-liste">';
+    liste.forEach(function (e) {
+      var d = new Date(e.zeit);
+      h += "<li><div class=\"fb-meta\">" + esc(d.toLocaleString("de-CH")) + " · " + esc(e.art) + " · " + esc(e.level) + " · " + esc(e.punkt) +
+        ' · <span class="status-marke ' + (e.status === "gesendet" ? "gesendet" : "wartet") + '">' + (e.status === "gesendet" ? "abgeschickt" : "wartet") + "</span></div>" +
+        "<p>" + esc(e.text) + "</p>" + (e.name ? '<div class="fb-meta">Name: ' + esc(e.name) + "</div>" : "") + "</li>";
+    });
+    h += "</ul>";
+    return h;
+  }
+
+  function alsText(liste) {
+    return liste.map(function (e) {
+      return [new Date(e.zeit).toLocaleString("de-CH"), e.art, e.level, e.punkt + " (" + e.punktId + ")", e.name || "-", e.text].join(" | ");
+    }).join("\n");
+  }
+
+  /* ---------- Suche ---------- */
+  function norm(s) {
+    return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
+  function suchText(p) {
+    var teile = [p.name, p.ort, p.pfad, p.kurz, p.ziel, p.frutt, p.gelaende, p.sicherheit, p.situation, p.weiter, p.hinweis];
+    ["uebungen", "bilder", "wissen"].forEach(function (k) { if (p[k]) teile = teile.concat(p[k]); });
+    (p.fehler || []).forEach(function (f) { teile.push(f.f, f.k); });
+    return teile.filter(Boolean).join(" · ");
+  }
+  function sucheSeite(q) {
+    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: "Suche" }]);
+    h += '<h1>Suche</h1><div class="suche-feld"><label for="suche-eingabe" class="situation">Skill, Übung, Ort oder Stichwort</label>' +
+      '<input type="search" id="suche-eingabe" value="' + esc(q || "") + '" placeholder="z. B. Pflug, Vogelbüel, Sprung" autocomplete="off" enterkeyhint="search"></div>';
+    h += '<div id="suche-ergebnis">' + suchErgebnis(q || "") + "</div>";
+    return h;
+  }
+  function suchErgebnis(q) {
+    var begriffe = norm(q).split(/\s+/).filter(Boolean);
+    if (!begriffe.length) return '<p class="lead">Tippe ein Stichwort ein.</p>';
+    var treffer = [];
+    Object.keys(IDX).forEach(function (id) {
+      var p = IDX[id];
+      var t = norm(suchText(p));
+      if (begriffe.every(function (b) { return t.indexOf(b) >= 0; })) {
+        var imNamen = begriffe.every(function (b) { return norm(p.name).indexOf(b) >= 0; });
+        treffer.push({ p: p, rang: imNamen ? 0 : 1, t: suchText(p) });
+      }
+    });
+    treffer.sort(function (a, b) { return a.rang - b.rang; });
+    if (!treffer.length) return "<p>Keine Treffer für «" + esc(q) + "».</p>";
+    var h = "<p class=\"situation\">" + treffer.length + (treffer.length === 1 ? " Treffer" : " Treffer") + '</p><ul class="treffer">';
+    treffer.forEach(function (x) {
+      var p = x.p;
+      var auszug = p.kurz || "";
+      h += '<li><a href="#/punkt/' + p.id + '"><span class="wo">' + esc(p.ort) + " · " + esc(p.pfad) + (hatInhalt(p) ? "" : " · Inhalte folgen") + '</span><span class="was">' + esc(p.name) + "</span>" +
+        (auszug ? '<span class="auszug">' + esc(auszug) + "</span>" : "") + "</a></li>";
+    });
+    return h + "</ul>";
+  }
+
+  /* ---------- Notfall ---------- */
+  function notfallSeite() {
+    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: "Notfall" }]);
+    h += '<h1>Notfall</h1><p class="lead">Tippe auf eine Nummer, um anzurufen.</p><ul class="notfall-liste">';
+    D.notfall.forEach(function (n) {
+      h += '<li><a href="tel:' + esc(n.tel) + '"><span class="n-name">' + esc(n.name) + '</span><span class="n-nr">' + esc(n.nummer) + "</span></a></li>";
+    });
+    h += "</ul>";
+    h += '<p class="info-box">Unfallstelle sichern, Erste Hilfe leisten und den Standort möglichst genau angeben (Piste, Lift, nächster Punkt).</p>';
+    return h;
+  }
+
+  function nichtGefunden() {
+    return '<h1>Seite nicht gefunden</h1><p><a href="#/">Zur Übersicht</a></p>';
+  }
+
+  /* ---------- Router ---------- */
+  var letzteRoute = null;
+  function route() {
+    var hash = location.hash.replace(/^#/, "") || "/";
+    var teile = hash.split("?")[0].split("/").filter(Boolean).map(decodeURIComponent);
+    var query = hash.indexOf("?") >= 0 ? new URLSearchParams(hash.split("?")[1]) : new URLSearchParams();
+    var html, titel = D.meta.titel;
+    if (!teile.length) { html = startSeite(); }
+    else if (teile[0] === "league") { html = leagueSeite(teile[1]); }
+    else if (teile[0] === "level") { html = levelSeite(teile[1]); }
+    else if (teile[0] === "pfad") { html = pfadSeite(teile[1], teile[2]); }
+    else if (teile[0] === "punkt") { html = punktSeite(teile[1]); }
+    else if (teile[0] === "parcours") { html = parcoursSeite(teile[1]); }
+    else if (teile[0] === "suche") { html = sucheSeite(query.get("q") || ""); }
+    else if (teile[0] === "notfall") { html = notfallSeite(); }
+    else if (teile[0] === "feedback") { html = feedbackListeSeite(); }
+    else { html = nichtGefunden(); }
+
+    APP.innerHTML = html;
+    var zurueck = document.getElementById("zurueck");
+    zurueck.hidden = !teile.length;
+    zurueck.href = zurueckZiel(teile);
+
+    var h1 = APP.querySelector("h1");
+    document.title = (h1 ? h1.textContent + " · " : "") + titel + " · Testversion";
+    if (letzteRoute !== null) { window.scrollTo(0, 0); APP.focus({ preventScroll: true }); }
+    letzteRoute = hash;
+
+    var form = document.getElementById("fb-form");
+    if (form) form.addEventListener("submit", function (ev) { ev.preventDefault(); feedbackAbsenden(form); });
+
+    var sf = document.getElementById("suche-eingabe");
+    if (sf) {
+      sf.addEventListener("input", function () { document.getElementById("suche-ergebnis").innerHTML = suchErgebnis(sf.value); });
+      if (!sf.value && window.matchMedia("(min-width: 800px)").matches) sf.focus();
+    }
+    var kop = document.getElementById("fb-kopieren");
+    if (kop) kop.addEventListener("click", function () {
+      var t = alsText(window.Feedback.lesen());
+      var st = document.getElementById("fb-liste-status");
+      function zeige(msg) { st.hidden = false; st.className = "fb-status info"; st.textContent = msg; }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { zeige("In die Zwischenablage kopiert."); }, function () { fallbackKopie(t, zeige); });
+      else fallbackKopie(t, zeige);
+    });
+    var jetzt = document.getElementById("fb-jetzt");
+    if (jetzt) jetzt.addEventListener("click", async function () {
+      var r = await window.Feedback.sendeWartende();
+      route();
+      var st = document.getElementById("fb-liste-status");
+      if (st) { st.hidden = false; st.className = "fb-status info"; st.textContent = r.gesendet + " abgeschickt, " + r.wartend + " warten noch."; }
+    });
+  }
+  function fallbackKopie(t, zeige) {
+    var ta = document.createElement("textarea");
+    ta.value = t; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); zeige("In die Zwischenablage kopiert."); } catch (e) { zeige("Kopieren nicht möglich."); }
+    document.body.removeChild(ta);
+  }
+
+  function zurueckZiel(teile) {
+    if (teile[0] === "punkt") { var p = IDX[teile[1]]; if (p) return p.zurueck; }
+    if (teile[0] === "parcours") {
+      var ziel = "#/";
+      D.leagues.forEach(function (lg) { (lg.parcours || []).forEach(function (x) { if (x.id === teile[1]) ziel = "#/level/" + x.level; }); });
+      return ziel;
+    }
+    if (teile[0] === "pfad") return "#/league/" + teile[1];
+    return "#/";
+  }
+
+  /* ---------- Netz / Updates ---------- */
+  function netzAnzeigen() {
+    document.getElementById("netz-hinweis").hidden = navigator.onLine;
+  }
+  window.addEventListener("online", function () {
+    netzAnzeigen();
+    if (window.Feedback.zielBereit()) window.Feedback.sendeWartende();
+  });
+  window.addEventListener("offline", netzAnzeigen);
+
+  function swStarten() {
+    if (!("serviceWorker" in navigator)) return;
+    var hatte = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register("sw.js").then(function (reg) {
+      reg.update().catch(function () {});
+      reg.addEventListener("updatefound", function () {
+        var neu = reg.installing;
+        if (!neu) return;
+        neu.addEventListener("statechange", function () {
+          if (neu.state === "installed" && hatte) document.getElementById("update-hinweis").hidden = false;
+        });
+      });
+    }).catch(function () {});
+    var neuLaden = false;
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      if (neuLaden) return;
+      neuLaden = true;
+      location.reload();
+    });
+    document.getElementById("update-knopf").addEventListener("click", function () {
+      navigator.serviceWorker.getRegistration().then(function (reg) {
+        if (reg && reg.waiting) reg.waiting.postMessage({ typ: "uebernehmen" });
+        else location.reload();
+      });
+    });
+  }
+
+  async function start() {
+    try {
+      var r = await fetch("data/inhalt.json");
+      D = await r.json();
+    } catch (e) {
+      APP.innerHTML = "<h1>Inhalte konnten nicht geladen werden</h1><p>Bitte die Seite neu laden.</p>";
+      return;
+    }
+    indexAufbauen();
+    document.getElementById("hinweis-text").textContent = D.meta.hinweis;
+    document.getElementById("version-text").textContent = "Version " + D.meta.appVersion;
+    await window.Feedback.ladeZiel();
+    window.addEventListener("hashchange", route);
+    netzAnzeigen();
+    route();
+    swStarten();
+    if (navigator.onLine && window.Feedback.zielBereit()) window.Feedback.sendeWartende();
+    window.App = { daten: D, index: IDX };
+  }
+  start();
+})();
