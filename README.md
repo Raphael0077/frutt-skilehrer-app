@@ -1,10 +1,10 @@
-# Best Practice Melchsee-Frutt – Web-App (Testversion)
+# Snow League Melchsee-Frutt – Web-App (Testversion)
 
 Hilfsmittel für die Skilehrerinnen und Skilehrer der Skischule Melchsee-Frutt, aufgebaut wie das Booklet der Swiss Snow League: Übersicht → Level → Punkt. Zu jedem Punkt gibt es Informationen und Ideen sowie ein Feld «Feedback oder Idee».
 
 > Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports
 
-Stand: Pilot. Die **Blue League** ist vollständig ausgearbeitet (3 Levels mit je 3 Kernzielen, 3 Themen «Ich weiss», 7 Skills «Ich entdecke», 3 Parcours). Alle anderen Levels und Pfade sind mit ihren offiziellen Punkten antippbar; dort steht, dass die Inhalte noch folgen, und das Feedbackfeld ist vorhanden.
+Stand: Version 0.2.0-test. Alle Levels und Pfade (Kids Village, Blue League, Red League, Academy Rookie, Swiss Snow Academy) sind mit Inhalten gefüllt: Übungen und Spielformen, bei «Ich weiss» zusätzlich Erklärung, «Kurz gemerkt» und Quiz, bei «Ich entdecke» der Aufbau in Stufen. Die Blue League enthält zusätzlich 3 Parcours.
 
 ## Aufbau der Dateien
 
@@ -29,14 +29,16 @@ Alle Texte stehen in `data/inhalt.json`.
 - **Punkt mit Inhalt**: Ein Punkt hat eine feste `id` (z. B. `blue-king-3`) und einen `name` (offizieller Skill-Name). Mögliche Felder:
   - `kurz`: «Das Wichtigste» (gelber Kasten oben)
   - `ziel`, `situation`, `hinweis`
-  - `uebungen`: Liste «Übungen und Spielformen»
-  - `wissen`: Liste «Wissen zum Thema» (für «Ich weiss»)
+  - `uebungen`: Liste «Übungen und Spielformen», je Eintrag `{"name": "Name der Übung", "text": "kurze Anleitung"}` (der Name wird fett angezeigt)
+  - `wissen`: Liste «Wissen zum Thema»
+  - `erklaerung`: Liste von Absätzen «Erklärung zum Vorlesen und Erzählen» (für «Ich weiss») bzw. «So erkläre ich es» (für «Ich entdecke»)
+  - `gemerkt`: Liste «Kurz gemerkt» (für «Ich weiss»)
   - `fehler`: Liste mit `{"f": "Fehler", "k": "Korrektur"}`
-  - `bilder`: Liste «Bilder und Metaphern für Kinder»
-  - `gelaende`, `frutt`: «Gelände- und Frutt-Tipp»
+  - `bilder`: Liste «Technik- und Methodik-Tipps»
+  - `gelaende`, `frutt`: «Frutt-Tipp»
   - `sicherheit`: «Sicherheit und Organisation»
-  - `stufen`: Liste mit `{"stufe": "Blue Star", "text": "…"}` (Entdecker-Skills)
-  - `fragen`: Liste mit `{"q": "Frage", "a": "Antwort"}`
+  - `stufen`: Liste mit `{"stufe": "Blue Star", "text": "…"}` (Entdecker-Skills), dazu `stufentipp`
+  - `fragen`: Liste mit `{"q": "Frage", "a": "Antwort"}` («Quiz für die Gruppe» bei «Ich weiss»)
   - `weiter`: «Passt dazu»
 - **Punkt ohne Inhalt**: nur `{"id": "…", "name": "…"}`. Die Seite zeigt dann «Die Inhalte zu diesem Punkt folgen noch.» und das Feedbackfeld. Sobald eines der Inhaltsfelder ausgefüllt ist, wird der Inhalt angezeigt.
 - Leere Abschnitte werden automatisch weggelassen.

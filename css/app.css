@@ -1,4 +1,4 @@
-/* Best Practice Melchsee-Frutt – Gestaltung */
+/* Snow League Melchsee-Frutt – Gestaltung */
 :root {
   --kids: #8ccb55;  --kids-dunkel: #3f6b1d;  --kids-hell: #eef7e4;
   --blue: #3672aa;   /* etwas dunkler als im Booklet, damit weisse Schrift gut lesbar ist */  --blue-dunkel: #1f4f82;  --blue-hell: #e8f1fa;
@@ -239,3 +239,20 @@ details.abschnitt > .detail-inhalt { padding: 0 16px 14px; }
 /* Lange Titel dürfen umbrechen */
 h1, h2, .kachel span, .krumen { overflow-wrap: break-word; }
 .mini-folgt { flex: none; }
+
+/* Übungen als einzelne Einträge mit fettem Namen */
+.uebungs-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.uebungs-liste li { background: #f6f8fa; border-left: 4px solid #9fb3c8; border-radius: 8px; padding: 10px 12px; }
+.uebung-name { display: block; margin-bottom: 3px; }
+.uebung-text { display: block; }
+.gemerkt { margin: 0; padding-left: 4px; list-style: none; }
+.gemerkt li { padding-left: 26px; position: relative; margin-bottom: 6px; }
+.gemerkt li::before { content: "✓"; position: absolute; left: 2px; color: #1d7a3a; font-weight: 700; }
+.erklaerung p { margin: 0 0 8px; }
+.erklaerung .erklaer-titel { font-weight: 700; margin-top: 12px; }
+.fehler-liste, .stufen-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.fehler-liste li, .stufen-liste li { border-bottom: 1px solid #e3e7eb; padding-bottom: 8px; }
+.fehler-liste li:last-child, .stufen-liste li:last-child { border-bottom: 0; padding-bottom: 0; }
+.fehler-liste strong, .stufen-liste strong { display: block; }
+.fehler-liste span, .stufen-liste span { display: block; }
+.stufen-tipp { margin: 10px 0 0; }

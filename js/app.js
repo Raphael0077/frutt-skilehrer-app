@@ -1,4 +1,4 @@
-/* Best Practice Melchsee-Frutt – App (Hash-Routing, Inhalte aus data/inhalt.json) */
+/* Snow League Melchsee-Frutt – App (Hash-Routing, Inhalte aus data/inhalt.json) */
 (function () {
   "use strict";
   var D = null;           // Inhalte
@@ -11,8 +11,16 @@
     });
   }
   function hatInhalt(p) {
-    return !!(p.kurz || p.ziel || (p.uebungen && p.uebungen.length) || (p.wissen && p.wissen.length));
+    return !!(p.kurz || p.ziel || (p.uebungen && p.uebungen.length) || (p.wissen && p.wissen.length) || (p.erklaerung && p.erklaerung.length));
   }
+  function uebungsListe(arr) {
+    if (!arr || !arr.length) return "";
+    return '<ul class="uebungs-liste">' + arr.map(function (u) {
+      if (typeof u === "string") return "<li>" + esc(u) + "</li>";
+      return "<li><strong class=\"uebung-name\">" + esc(u.name) + "</strong>" + (u.text ? '<span class="uebung-text">' + esc(u.text) + "</span>" : "") + "</li>";
+    }).join("") + "</ul>";
+  }
+
   function liste(arr, tag) {
     if (!arr || !arr.length) return "";
     tag = tag || "ul";
@@ -64,7 +72,7 @@
       var w = lg._wissen;
       var hatWissen = (w.weiss && w.weiss.length) || (w.entdecke && w.entdecke.length);
       h += '<section class="league-block ' + lg.farbe + '" aria-label="' + esc(lg.name) + '">';
-      h += '<div class="league-titel"><span>' + esc(lg.name) + (lg.untertitel ? '<br><small style="font-weight:600">' + esc(lg.untertitel) + "</small>" : "") + "</span>" + (lg.pilot ? '<span class="pilot">Pilot</span>' : "") + "</div>";
+      h += '<div class="league-titel"><span>' + esc(lg.name) + (lg.untertitel ? '<br><small style="font-weight:600">' + esc(lg.untertitel) + "</small>" : "") + "</span></div>";
       h += '<div class="league-raster' + (hatWissen ? "" : " ohne-wissen") + '"><div class="level-spalte">';
       lg.levels.forEach(function (lv) {
         var label = lv.kurz ? lv.kurz : lv.name;
@@ -172,32 +180,46 @@
     h += '<div class="punkt-kopf ' + farbe + '"><p class="pfad-name">' + esc(p.ort) + " · " + esc(p.pfad) + " · " + p.nr + " von " + p.gruppe.length + "</p><h1>" + esc(p.name) + "</h1></div>";
 
     if (!hatInhalt(p)) {
-      h += '<div class="folgt-box"><p><strong>Die Inhalte zu diesem Punkt folgen noch.</strong> In der Testphase ist zuerst die Blue League ausgearbeitet. Deine Ideen und Wünsche für diesen Punkt kannst du unten gleich eintragen.</p></div>';
+      h += '<div class="folgt-box"><p><strong>Die Inhalte zu diesem Punkt folgen noch.</strong> Deine Ideen und Wünsche für diesen Punkt kannst du unten gleich eintragen.</p></div>';
     } else {
       if (p.kurz) h += '<div class="wichtig"><strong>Das Wichtigste</strong><p>' + esc(p.kurz) + "</p></div>";
-      if (p.ziel) h += '<section class="abschnitt"><h2>Ziel</h2><p>' + esc(p.ziel) + "</p>" + (p.situation ? '<p class="situation">Gelände / Situation: ' + esc(p.situation) + "</p>" : "") + "</section>";
       if (p.hinweis) h += '<p class="info-box">' + esc(p.hinweis) + "</p>";
-      h += abschnitt("Übungen und Spielformen", liste(p.uebungen), true);
-      h += abschnitt("Wissen zum Thema", liste(p.wissen), true);
-      if (p.fehler && p.fehler.length) {
-        var t = '<table class="fehler-tabelle"><thead><tr><th>Typischer Fehler</th><th>Korrektur</th></tr></thead><tbody>' +
-          p.fehler.map(function (f) { return "<tr><td>" + esc(f.f) + "</td><td>" + esc(f.k) + "</td></tr>"; }).join("") + "</tbody></table>";
-        h += abschnitt("Typische Fehler und Korrektur", t, true);
-      }
-      h += abschnitt("Bilder und Metaphern für Kinder", liste(p.bilder), false);
-      var g = "";
-      if (p.gelaende) g += "<p><strong>Gelände:</strong> " + esc(p.gelaende) + "</p>";
-      if (p.frutt) g += "<p><strong>Frutt-Tipp:</strong> " + esc(p.frutt) + "</p>";
-      h += abschnitt("Gelände- und Frutt-Tipp", g, false);
-      h += abschnitt("Sicherheit und Organisation", p.sicherheit ? "<p>" + esc(p.sicherheit) + "</p>" : "", false);
-      if (p.stufen && p.stufen.length) {
-        var s = '<table class="stufen"><tbody>' + p.stufen.map(function (x) { return "<tr><th>" + esc(x.stufe) + "</th><td>" + esc(x.text) + "</td></tr>"; }).join("") + "</tbody></table>";
-        h += abschnitt("Aufbau über die Levels", s, false);
+      h += abschnitt("Übungen und Spielformen", uebungsListe(p.uebungen), true);
+      if (p.gemerkt && p.gemerkt.length) {
+        h += abschnitt("Kurz gemerkt", '<ul class="gemerkt">' + p.gemerkt.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>", true);
       }
       if (p.fragen && p.fragen.length) {
         var q = '<dl class="fragen">' + p.fragen.map(function (x) { return "<dt>" + esc(x.q) + "</dt><dd>" + esc(x.a) + "</dd>"; }).join("") + "</dl>";
-        h += abschnitt("Fragen für die Gruppe", q, false);
+        h += abschnitt(p.gemerkt ? "Quiz für die Gruppe" : "Fragen für die Gruppe", q, !!p.gemerkt);
       }
+      if (p.erklaerung && p.erklaerung.length) {
+        var istEntdecke = p.erklaerung.length === 1 && /^So erkläre/.test(p.erklaerung[0]);
+        var e = p.erklaerung.map(function (x) {
+          var m = !istEntdecke && x.length < 70 && !/[.!?:»)]$/.test(x);
+          return m ? '<p class="erklaer-titel">' + esc(x) + "</p>" : "<p>" + esc(x) + "</p>";
+        }).join("");
+        h += abschnitt(istEntdecke ? "So erkläre ich es" : (p.gemerkt ? "Erklärung zum Vorlesen und Erzählen" : "Erklärung"), '<div class="erklaerung">' + e + "</div>", false);
+      }
+      h += abschnitt("Wissen zum Thema", liste(p.wissen), true);
+      var z = "";
+      if (p.ziel) z += "<p>" + esc(p.ziel) + "</p>";
+      if (p.situation) z += '<p class="situation">Gelände / Situation: ' + esc(p.situation) + "</p>";
+      h += abschnitt("Ziel und Gelände", z, false);
+      if (p.fehler && p.fehler.length) {
+        var t = '<ul class="fehler-liste">' + p.fehler.map(function (f) { return "<li><strong>" + esc(f.f) + "</strong><span>→ " + esc(f.k) + "</span></li>"; }).join("") + "</ul>";
+        h += abschnitt("Typische Fehler und Korrektur", t, false);
+      }
+      h += abschnitt("Technik- und Methodik-Tipps", liste(p.bilder), false);
+      if (p.stufen && p.stufen.length) {
+        var st = '<ul class="stufen-liste">' + p.stufen.map(function (x) { return "<li><strong>" + esc(x.stufe) + "</strong><span>" + esc(x.text) + "</span></li>"; }).join("") + "</ul>";
+        if (p.stufentipp) st += '<p class="stufen-tipp">' + esc(p.stufentipp) + "</p>";
+        h += abschnitt("Aufbau in Stufen", st, false);
+      }
+      var g = "";
+      if (p.gelaende) g += "<p><strong>Gelände:</strong> " + esc(p.gelaende) + "</p>";
+      if (p.frutt) g += "<p>" + esc(p.frutt) + "</p>";
+      h += abschnitt("Frutt-Tipp", g, false);
+      h += abschnitt("Sicherheit und Organisation", p.sicherheit ? "<p>" + esc(p.sicherheit) + "</p>" : "", false);
       h += abschnitt("Passt dazu", p.weiter ? "<p>" + esc(p.weiter) + "</p>" : "", false);
     }
 
@@ -318,7 +340,10 @@
   }
   function suchText(p) {
     var teile = [p.name, p.ort, p.pfad, p.kurz, p.ziel, p.frutt, p.gelaende, p.sicherheit, p.situation, p.weiter, p.hinweis];
-    ["uebungen", "bilder", "wissen"].forEach(function (k) { if (p[k]) teile = teile.concat(p[k]); });
+    ["bilder", "wissen", "erklaerung", "gemerkt", "stufentipp"].forEach(function (k) { if (p[k]) teile = teile.concat(p[k]); });
+    (p.uebungen || []).forEach(function (u) { if (typeof u === "string") teile.push(u); else teile.push(u.name, u.text); });
+    (p.stufen || []).forEach(function (x) { teile.push(x.stufe, x.text); });
+    (p.fragen || []).forEach(function (x) { teile.push(x.q, x.a); });
     (p.fehler || []).forEach(function (f) { teile.push(f.f, f.k); });
     return teile.filter(Boolean).join(" · ");
   }
