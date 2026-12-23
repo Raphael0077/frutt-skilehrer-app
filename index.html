@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1f4f82">
+  <meta name="description" content="Testversion: Hilfsmittel für die Skilehrerinnen und Skilehrer der Skischule Melchsee-Frutt.">
+  <title>Best Practice Melchsee-Frutt · Testversion</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="kopf">
+    <div class="kopf-innen">
+      <a class="zurueck" id="zurueck" href="#/" aria-label="Zurück" hidden>‹</a>
+      <a class="marke" href="#/">
+        <svg class="marke-symbol" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 26 L12 10 L17 18 L21 12 L29 26 Z" fill="#fff"/><path d="M12 10 L14.5 14.5 L12.8 15.5 L11 14 L9.6 15.2 Z" fill="#cfe3f5"/></svg>
+        <span class="marke-text"><strong id="kopf-titel">Best Practice Melchsee-Frutt</strong><small>Testversion</small></span>
+      </a>
+      <nav class="kopf-nav" aria-label="Hauptnavigation">
+        <a href="#/suche" class="kopf-knopf" aria-label="Suche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 L21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Suche</span></a>
+        <a href="#/notfall" class="kopf-knopf notfall-knopf" aria-label="Notfall"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="currentColor"/></svg><span>Notfall</span></a>
+      </nav>
+    </div>
+  </header>
+  <div id="netz-hinweis" class="netz-hinweis" role="status" hidden>Offline – die App funktioniert trotzdem. Feedback wird gespeichert und später gesendet.</div>
+  <div id="update-hinweis" class="update-hinweis" role="status" hidden>Neue Version verfügbar. <button type="button" id="update-knopf">Jetzt aktualisieren</button></div>
+  <main id="inhalt" tabindex="-1"></main>
+  <footer class="fuss">
+    <p id="hinweis-text">Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports</p>
+    <p class="fuss-links"><a href="#/feedback">Meine Feedback-Einträge</a> · <a href="#/notfall">Notfall</a> · <span id="version-text"></span></p>
+  </footer>
+  <script src="js/feedback.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
