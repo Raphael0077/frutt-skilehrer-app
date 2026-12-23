@@ -1,0 +1,1246 @@
+{
+ "meta": {
+  "titel": "Best Practice Melchsee-Frutt",
+  "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
+  "appVersion": "0.1.0-test",
+  "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
+ },
+ "notfall": [
+  {
+   "name": "Rettung / SOS Melchsee-Frutt",
+   "nummer": "041 669 70 90",
+   "tel": "+41416697090"
+  },
+  {
+   "name": "Rega",
+   "nummer": "1414",
+   "tel": "1414"
+  },
+  {
+   "name": "Sanität (Notruf)",
+   "nummer": "144",
+   "tel": "144"
+  },
+  {
+   "name": "Polizei",
+   "nummer": "117",
+   "tel": "117"
+  },
+  {
+   "name": "Skischulbüro",
+   "nummer": "041 669 11 77",
+   "tel": "+41416691177"
+  }
+ ],
+ "leagues": [
+  {
+   "id": "kids",
+   "name": "Swiss Snow Kids Village",
+   "farbe": "kids",
+   "levels": [
+    {
+     "id": "kids",
+     "name": "Swiss Snow Kids Village",
+     "kurz": "Können",
+     "punkte": [
+      {
+       "name": "Gehen, Aufsteigen, Wenden",
+       "id": "kids-1"
+      },
+      {
+       "name": "Falllinienfahren parallel und bremsen",
+       "id": "kids-2"
+      },
+      {
+       "name": "Richtungsänderungen aus Falllinie",
+       "id": "kids-3"
+      }
+     ]
+    }
+   ],
+   "weiss": [
+    {
+     "name": "Snowli Geschichte",
+     "id": "kids-weiss-1"
+    },
+    {
+     "name": "Mein Skigebiet",
+     "id": "kids-weiss-2"
+    },
+    {
+     "name": "Mein Gerät",
+     "id": "kids-weiss-3"
+    }
+   ],
+   "entdecke": [
+    {
+     "name": "Gehen mit einem Ski",
+     "id": "kids-entdecke-1"
+    },
+    {
+     "name": "Skistellung parallel zu Pflugstellung in der Ebene",
+     "id": "kids-entdecke-2"
+    },
+    {
+     "name": "Fahren in Pflugstellung",
+     "id": "kids-entdecke-3"
+    },
+    {
+     "name": "Aufstehen mit Lernhilfen",
+     "id": "kids-entdecke-4"
+    }
+   ]
+  },
+  {
+   "id": "blue",
+   "name": "Blue League",
+   "farbe": "blue",
+   "pilot": true,
+   "levels": [
+    {
+     "id": "blue-prince",
+     "name": "Blue Prince & Princess",
+     "punkte": [
+      {
+       "id": "blue-prince-1",
+       "name": "Aufsteigen mit Scher- und Treppenschritten",
+       "kurz": "Ohne Stöcke kurze Aufstiege (höchstens 10–15 m): Scherschritt mit grossem V, Treppenschritt mit waagrechten Skiern quer zum Hang.",
+       "ziel": "Die Kinder steigen ohne Lernhilfen selbstständig im Scher- und Treppenschritt auf.",
+       "situation": "Lernpark, flaches Gelände, das leicht ansteigt",
+       "hinweis": "Blue Prince/Princess: ohne Skistöcke. Lernhilfen wie Teppiche, Seile oder Ringe nur gezielt einsetzen.",
+       "uebungen": [
+        "Aufbauend: Im Stand die Ski abwechselnd anheben; mit den Skienden oder Spitzen umtreten, z. B. eine Sonne treten.",
+        "Aufbauend – «Fischgrät-Spur malen»: im leicht ansteigenden Gelände ein V-Muster stapfen, Spitzen weit auseinander.",
+        "Aufbauend – «Treppen-Lift ohne Strom»: Ski parallel quer zum Hang, Bergski eine Stufe hoch, Gewicht verlagern, Talski nachziehen.",
+        "Erschwerend: Seitwärts über am Boden liegende Stangen steigen; steiler und länger aufsteigen.",
+        "Erschwerend – «Kombi-Aufstieg»: unten Scherschritte, quer zum Hang drehen, oben Treppenschritte bis zum Start.",
+        "Spiel: Spurenbilder treten, Staffeln, Handstopp-Rennen bis zu einer Markierung."
+       ],
+       "bilder": [
+        "Leiter, Treppe, Pinguin, Ente, Tanne.",
+        "«Auf der Treppe liegt dein Ski waagrecht wie eine Stufe, bei der Ente zeigen die Spitzen nach aussen wie Entenfüsse.»",
+        "Scherschritt: Spitzen weit öffnen, «grosses V». Treppenschritt: Bergkanten einsetzen, Gewicht ganz aufs Standbein."
+       ],
+       "fehler": [
+        {
+         "f": "Skienden überkreuzen sich beim Scherschritt.",
+         "k": "Kleinere Schritte, Fersen bewusst auseinander halten, im Stand neu ausrichten."
+        },
+        {
+         "f": "Beim Treppenschritt drehen die Spitzen Richtung Tal.",
+         "k": "Spitzen leicht bergwärts richten, Blick auf eine Linie quer zum Hang."
+        }
+       ],
+       "gelaende": "Flaches Gelände, das leicht ansteigt. Aufstiege kurz halten, Gelände gut sichtbar eingrenzen.",
+       "frutt": "Im Fruttli-Land (Vogelbüel) am leicht steigenden Rand neben dem Zauberteppich kurze Aufstiegsstrecken markieren. Wer oben ist, fährt über die leichte Abfahrt zurück oder nimmt den Zauberteppich.",
+       "sicherheit": "Ohne Skistöcke. Einzel-, Partner- und Stationsaufgaben. Material: Stangen oder Seile zum Übersteigen, Hütchen.",
+       "weiter": "Entdecken: «Scher- und Treppenschritte (1 Ski)». Wissen: FIS-Regel 7 – zu Fuss immer am Pistenrand."
+      },
+      {
+       "id": "blue-prince-2",
+       "name": "Gleiten und Bremsen im Pflug",
+       "kurz": "Grosse Pizza bremst, kleine Pizza gleitet. Bremsen über den breiteren Pflug, nicht über Rücklage. Flacher Hang mit Auslauf.",
+       "ziel": "Die Kinder gleiten und bremsen selbstständig in Pflugstellung und kontrollieren so ihr Tempo.",
+       "situation": "Lernpark, flaches Gelände, das leicht abfällt",
+       "hinweis": "Blue Prince/Princess: ohne Skistöcke. Fehlt flaches Startgelände, kann ein Teppich als Startfläche dienen.",
+       "uebungen": [
+        "Aufbauend: Im Stand von parallel in den Pflug schieben oder springen; zuerst nur mit einem Bein.",
+        "Aufbauend: Gleitender Pflug in der Falllinie entlang einer Markierung (Seil) bis zum Anhalten.",
+        "Erschwerend: In der Abfahrt das Tempo über einen grösseren oder kleineren Pflugwinkel steuern; parallel fahren und pflügen im Wechsel.",
+        "Erschwerend – «Pizza-Ampel»: Grün = schmale Pizza (zügig), Gelb = mittlere Pizza (bremsen), Rot = grosse Pizza bis zum Stillstand.",
+        "Erschwerend – «Tacho-Fahrt»: zwischen langsam, flüssig und anhalten selbst wechseln.",
+        "Spiel: Wer fährt gleichmässig langsam? Wer hält auf Kommando mit kurzem Bremsweg? Zielbremsen vor einer Linie."
+       ],
+       "bilder": [
+        "Pizza, Kuchenstück, Hufabdruck, Cornet.",
+        "«Grosse Pizza bremst, kleine Pizza gleitet.»",
+        "Spitzen nahe beieinander, Fersen nach aussen; Hände locker vor dem Körper."
+       ],
+       "fehler": [
+        {
+         "f": "Skispitzen überkreuzen sich.",
+         "k": "Spitzen sind «gute Freunde mit kleinem Abstand»; Fersen aktiver nach aussen schieben."
+        },
+        {
+         "f": "Kind lehnt sich zum Bremsen nach hinten.",
+         "k": "Oberkörper mittig, Arme nach vorne («Lenkrad halten»); breiterer Pflug statt Rücklage."
+        },
+        {
+         "f": "Hände bewegen sich mit.",
+         "k": "Etwas zum Halten geben (Ring, Schneeball)."
+        }
+       ],
+       "gelaende": "Flaches bis leicht abfallendes Gelände mit Auslauf, gut sichtbar eingegrenzt.",
+       "frutt": "Im Fruttli-Land die flache bis leicht abfallende Zone mit Auslauf für die Pizza-Ampel und das Zielbremsen nutzen; Start vom Teppich, Rückweg über den Zauberteppich.",
+       "sicherheit": "Ohne Skistöcke. Gelände gut sichtbar eingrenzen. Material: Markierungen, Seile, Teppiche.",
+       "weiter": "Entdecken: «Falllinienfahren Switch in V-Stellung». Wissen: FIS-Regel 2 – Tempo im Griff haben."
+      },
+      {
+       "id": "blue-prince-3",
+       "name": "Pflugdrehen",
+       "kurz": "Aus gleichmässigem Pflug den äusseren Ski belasten und die Kurve rund ausfahren. Blick früh in die neue Richtung. Breite, ruhige Piste.",
+       "ziel": "Die Kinder fahren selbstständig Schwung an Schwung in Pflugstellung.",
+       "situation": "Leichte Piste mit kompaktem Schnee",
+       "hinweis": "Blue Prince/Princess: ohne Skistöcke.",
+       "uebungen": [
+        "Aufbauend – «Flugzeug-Kurven»: in Pflugfahrt mit beiden Händen in die Drehrichtung zeigen und dorthin schauen.",
+        "Aufbauend: Mit dem Aussenski abwechselnd Gegenstände wegschieben und so kleine Richtungsänderungen machen.",
+        "Aufbauend: Einem Seil zwischen den Beinen entlangfahren; Geländehilfen zum Auslösen nutzen.",
+        "Erschwerend: Pflugdrehen aneinanderreihen, in verschiedenen Radien und Tempi, auch in leicht gewelltem Gelände.",
+        "Erschwerend – «Grosse Hütchen-Schlange»: weit versetzte Hütchen rund umfahren, ohne anzuhalten.",
+        "Spiel: Pflugdrehen um Markierungen auf Zeit; «Rüeblizupfä» – versteckte Gegenstände bei den Pylonen suchen."
+       ],
+       "bilder": [
+        "«Wie ein Schneepflug, der in der Kurve Schnee wegschiebt.»",
+        "«Das Flugzeug legt sich in die Kurve» – Arme locker seitlich.",
+        "Blick früh in die neue Fahrtrichtung, am Schwungende nicht überdrehen."
+       ],
+       "fehler": [
+        {
+         "f": "Kind verdreht nur den Oberkörper, die Ski fahren geradeaus.",
+         "k": "Hand kurz aufs äussere Knie legen: «Auf dieses Bein stehen!» und die Kurve weiter ausfahren."
+        },
+        {
+         "f": "Kind fällt zwischen den Kurven in Rücklage.",
+         "k": "Schienbeinkontakt nach vorne betonen, Tempo über runde Schwünge regulieren."
+        }
+       ],
+       "gelaende": "Blaue, einfache Piste, nicht zu stark befahren.",
+       "frutt": "Auf der Piste 17 Vogelbüel (blau) mit dem Skilift Vogelbüel lassen sich Pflugdrehen gut wiederholen; breite, übersichtliche Abschnitte wählen, Einstieg im unteren, flacheren Teil.",
+       "sicherheit": "FIS-Regeln beachten, in der Kolonne fahren. Beim ersten Mal ausserhalb des Übungsgeländes Skistöcke für Notfälle mitnehmen.",
+       "weiter": "Entdecken: «Schwingen in einfachen Parcours». Wissen: FIS-Regel 3 – wer vorne fährt, hat Vortritt."
+      }
+     ]
+    },
+    {
+     "id": "blue-king",
+     "name": "Blue King & Queen",
+     "punkte": [
+      {
+       "id": "blue-king-1",
+       "name": "Schrägfahren",
+       "kurz": "Parallel und hüftbreit quer zum Hang, beide Ski auf den Bergkanten, Talski trägt mehr Gewicht. Beide Richtungen gleich oft üben.",
+       "ziel": "Die Kinder fahren am Hang parallel schräg, nach beiden Seiten auf den Bergkanten.",
+       "situation": "Leichte, gut präparierte Piste",
+       "hinweis": "Blue King/Queen: mit und ohne Skistöcke. Lernhilfen nur noch spielerisch oder gezielt.",
+       "uebungen": [
+        "Aufbauend: Schrägfahren in breiter Spur, ohne abzurutschen.",
+        "Aufbauend – «Spur-Maler quer über den Hang»: zwei klare parallele Kantenlinien ziehen, danach die andere Seite.",
+        "Erschwerend: Auf eine Markierung zufahren oder einem Seil am Boden entlangfahren.",
+        "Erschwerend: In der Schrägfahrt seitwärts aus der Spur treten; einen Gegenstand werfen und fangen.",
+        "Erschwerend: Nur auf dem Talski schrägfahren, Bergski leicht anheben.",
+        "Spiel: Wer legt die schönste Spur? Zirkus – Bewegungen in der Schrägfahrt nachahmen. Staffette mit Zielstopp am Pistenrand."
+       ],
+       "bilder": [
+        "Auf Schienen fahren (Eisenbahn), schmale Strasse, Messer schneidet in den Schnee.",
+        "«Beide Ski sind Zwillinge auf zwei Schienen.»",
+        "Bergski leicht vorgeschoben, Blick zum Ziel am Pistenrand."
+       ],
+       "fehler": [
+        {
+         "f": "Ski rutschen seitlich talwärts ab.",
+         "k": "Spur zuerst flacher anlegen, beide Knie zum Berg kippen («Knie küsst den Berg»)."
+        },
+        {
+         "f": "Oberkörper lehnt zu weit in den Hang.",
+         "k": "Hüftknick anregen: «Po leicht bergwärts, Schulter bleibt über dem Talski.»"
+        }
+       ],
+       "gelaende": "Blaue, einfache, kompakte Piste, auch mittelsteile Abschnitte; überschaubar und wenig befahren.",
+       "frutt": "Auf der Piste 17 Vogelbüel (blau) eine leicht abfallende Querlinie am Pistenrand ziehen, die im flachen Bereich ausläuft; Rückweg mit dem Skilift Vogelbüel. Bei wenig Betrieb auch die breiten Abschnitte der Piste 11 Erzegg.",
+       "sicherheit": "Vor dem Queren nach oben schauen. Mit und ohne Stöcke.",
+       "weiter": "Entdecken: «Schrägfahren (mit Lernhilfen)». Wissen: FIS-Regel 5 – Blick nach oben, bevor man die Piste quert."
+      },
+      {
+       "id": "blue-king-2",
+       "name": "Befahren von einfachen Wellen und Sprüngen",
+       "kurz": "Vor der Welle Tempo kontrollieren, parallel und mittig einfahren, Beine als Stossdämpfer, weich landen. Elemente vorher gemeinsam anschauen.",
+       "ziel": "Die Kinder kontrollieren ihr Tempo vor Wellen und Sprüngen und befahren sie sicher in paralleler Skistellung.",
+       "situation": "Kleine Schneewellen und Sprünge, Pistenränder, Magic-Park-Elemente",
+       "hinweis": "Blue King/Queen: mit und ohne Skistöcke.",
+       "uebungen": [
+        "Aufbauend – «Ohne Ski»: über Markierungen am Boden springen; auf flacher Piste Gegenstände durch Beugen der Beine aufheben.",
+        "Aufbauend: Langsam parallel über eine kleine Welle fahren, ohne abzuheben.",
+        "Aufbauend – «Tempo-Check-Tor»: zwei Hütchen vor dem Element, Tempo selbst regulieren, Ski parallel stellen.",
+        "Erschwerend: Mit etwas mehr Tempo über eine kleine Schanze und leicht abheben; mehrere Wellen mit rechtzeitigem Beugen.",
+        "Erschwerend: Springen und durch Beugen der Beine leise landen.",
+        "Spiel – «Stabile Lande-Statue»: nach einem kleinen Sprung 3 Sekunden ruhig ausgleiten."
+       ],
+       "bilder": [
+        "«Auf der Welle klein wie ein Zwerg, in der Mulde gross wie ein Riese.»",
+        "«Beine wie Stossdämpfer.»",
+        "Bei kleinen Sprüngen mittig abspringen, Arme locker vorne, in gebeugten Gelenken landen."
+       ],
+       "fehler": [
+        {
+         "f": "Zu schnelle Anfahrt führt zu unkontrolliertem Abheben.",
+         "k": "Startpunkt tiefer setzen oder zwei Bremsschwünge vor dem Element verlangen."
+        },
+        {
+         "f": "Landung in Rücklage, Arme fallen nach hinten.",
+         "k": "Blick voraus auf den Auslauf, Hände vor dem Körper («Lenkrad halten»)."
+        }
+       ],
+       "gelaende": "Kleine, sanfte Elemente, Anfahrt dem Können angepasst.",
+       "frutt": "Kleine natürliche Wellen, Geländekanten oder Pistenränder an der Piste 17 Vogelbüel nutzen. Grössere Sprünge und Park-Elemente erst nach gemeinsamer Besichtigung und nur, wenn sie für die Gruppe geeignet sind.",
+       "sicherheit": "Einzeln auf Handzeichen starten lassen, Lande- und Auslaufzone freihalten.",
+       "weiter": "Entdecken: «Wellen absorbieren (drücken)». Wissen: FIS-Regel 6 – nach dem Sprung am Pistenrand anhalten."
+      },
+      {
+       "id": "blue-king-3",
+       "name": "Pflugschwingen",
+       "kurz": "Kleiner Pflug zum Einleiten der Kurve, dann den Innenski in der Schrägfahrt parallel beiziehen: «Pizza in der Kurve – Pommes geradeaus».",
+       "ziel": "Die Kinder fahren fliessend Pflugschwung an Pflugschwung und stellen die Ski in der Schrägfahrt parallel.",
+       "situation": "Leichte, breite Piste mit kompaktem Schnee",
+       "hinweis": "Blue King/Queen: mit und ohne Skistöcke.",
+       "uebungen": [
+        "Aufbauend: Aus der Schrägfahrt im Pflug beginnen und allmählich parallel werden.",
+        "Aufbauend: Pflugdrehen aneinanderreihen und die Ski dazwischen in der Schrägfahrt parallel zusammenführen.",
+        "Aufbauend – «Pizza in der Kurve – Pommes geradeaus»: kleiner Pflug zum Einleiten, Innenski in der Schrägfahrt beiziehen.",
+        "Erschwerend: Pflugphase verkürzen; Hanggirlanden in beide Richtungen fahren.",
+        "Erschwerend – «Grosse Bogen-Ampel»: 4–5 weit versetzte Hütchen, dazwischen mindestens 2 Sekunden parallele Schrägfahrt.",
+        "Spiel: Durch verschieden breite Gassen aus Stangen fahren; Pflugschwingen durch einen Parcours mit kleiner Sprungaufgabe."
+       ],
+       "bilder": [
+        "Hängebrücken, Tunnel, schmale Wege.",
+        "«Mini-Pizza reicht zum Drehen.»",
+        "Ruhiger Oberkörper in natürlicher Grundposition."
+       ],
+       "fehler": [
+        {
+         "f": "Kind bleibt dauerhaft im Pflug und zieht den Innenski nicht bei.",
+         "k": "Schrägfahrt verlängern: «Talski belasten, Bergski leicht machen und ranholen!»"
+        },
+        {
+         "f": "Pflug ist viel zu gross und bremst jeden Schwung.",
+         "k": "Pflug verkleinern, Tempo über runde Kurven regulieren."
+        }
+       ],
+       "gelaende": "Blaue, einfache, gut präparierte und breite Piste.",
+       "frutt": "Breite Abschnitte der Piste 17 Vogelbüel (blau) eignen sich für runde Pflugschwünge; mit dem Skilift Vogelbüel sind viele Wiederholungen möglich. Für längere Abfahrten die Piste 11 Erzegg (blau) mit der Sesselbahn Erzegg.",
+       "sicherheit": "Ohne und zunehmend mit Stöcken. Partnerübung: nebeneinander eine Stange quer halten.",
+       "weiter": "Entdecken: «Schwingen in einfachen Parcours». Wissen: FIS-Regel 4 – mit grossem Bogen überholen."
+      }
+     ]
+    },
+    {
+     "id": "blue-star",
+     "name": "Blue Star",
+     "punkte": [
+      {
+       "id": "blue-star-1",
+       "name": "Seitrutschen",
+       "kurz": "Parallel quer zum Hang die Kanten lösen und seitwärts rutschen, durch Aufkanten wieder anhalten. Kompakter, mittelsteiler, ruhiger Hang.",
+       "ziel": "Die Kinder rutschen beidseitig nahe der Falllinie in paralleler Skistellung seitwärts.",
+       "situation": "Mittelsteiles Gelände, mittelschwere Piste, kompakter Schnee",
+       "hinweis": "Blue Star: mit und ohne Skistöcke, Stöcke werden zunehmend eingesetzt.",
+       "uebungen": [
+        "Aufbauend: Im Stand Ski quer stellen, mit dem Talski abrutschen und den Bergski nachziehen; Stöcke breit als Stütze.",
+        "Aufbauend: Beide Ski durch Abkanten talwärts rutschen lassen, Lehrperson steht talwärts und hält die Hand.",
+        "Aufbauend – «Schnee-Rasierer»: Kanten kurz lösen, 2 m seitwärts rutschen, wieder aufkanten bis zum Stillstand – beide Seiten.",
+        "Erschwerend: In einer vorgegebenen Spur nahe der Falllinie rutschen; breit oder schmal rutschen.",
+        "Erschwerend: Durch Auf- und Abkanten anhalten und weiterrutschen; leicht vor- oder rückwärts driften.",
+        "Spiel: Wer rutscht am längsten auf einem Bein? Spiegel – zwei Kinder rutschen auf gleicher Höhe. Ziel-Stopp an einer Markierung."
+       ],
+       "bilder": [
+        "Brot mit Butter bestreichen, Leintuch bügeln, Schnee-Rasierer.",
+        "«Kanten lösen = rutschen, Kanten kippen = bremsen.»"
+       ],
+       "fehler": [
+        {
+         "f": "Ski drehen ungewollt nach vorne oder hinten weg.",
+         "k": "Gewicht mittig über die ganze Fusssohle verteilen, Blick leicht talwärts."
+        },
+        {
+         "f": "Kind verkantet abrupt und kippt bergwärts.",
+         "k": "Kanten langsamer lösen («Schnee sanft streicheln»), Oberkörper nicht in den Berg legen."
+        }
+       ],
+       "gelaende": "Kompakter, mittelsteiler und übersichtlicher Hangabschnitt, nicht über viel befahrene Übergänge.",
+       "frutt": "Einen kompakten, mittelsteilen und ruhigen Abschnitt am Rand der Piste 17 Vogelbüel oder der Piste 11 Erzegg wählen; vorher prüfen, ob Hangneigung und Schnee passen und der Bereich wenig befahren ist.",
+       "sicherheit": "Kinder seitlich versetzt üben lassen, immer beide Seiten. Kleingruppen.",
+       "weiter": "Entdecken: «Schrägfahren (mit Lernhilfen)» (Kantengriff). Wissen: FIS-Regel 6 – wo halte ich an?"
+      },
+      {
+       "id": "blue-star-2",
+       "name": "Richtungsänderungen Switch in V-Stellung",
+       "kurz": "Rückwärts im stabilen V Kurven fahren, vor jeder Kurve über die äussere Schulter schauen. Nur auf breiter, flacher, freier Piste.",
+       "ziel": "Die Kinder fahren kontrolliert rückwärts in V-Stellung und ändern dabei die Richtung.",
+       "situation": "Flache, leichte, breite und übersichtliche Piste, Lernpark",
+       "hinweis": "Blue Star: mit und ohne Skistöcke.",
+       "uebungen": [
+        "Aufbauend: In flachem Gelände im V geradeaus rückwärts fahren; rückwärts fahren und bremsen, Tempo über die Breite des V steuern.",
+        "Aufbauend: Blick über die Aussenschulter zuerst im Stand üben, dann in einfachem Gelände.",
+        "Erschwerend: Richtungsänderungen mit Schulterblick aneinanderreihen.",
+        "Erschwerend – Partnerübung: Wer vorwärts fährt, hält das rückwärts fahrende Kind an zwei Stockstangen.",
+        "Erschwerend – «Rückwärts-Slalom»: 3–4 weit gestellte Hütchen rückwärts umfahren, vorher über die innere Schulter schauen.",
+        "Spiel – «Spiegel-Fahrt»: Die Lehrperson fährt vorwärts und lenkt, das Kind folgt rückwärts spiegelbildlich."
+       ],
+       "bilder": [
+        "«Verkehrte Welt: Wir machen alles rückwärts.»",
+        "«Rückspiegel an – über die Schulter schauen!»",
+        "Spielidee: Namen nur noch rückwärts sagen."
+       ],
+       "fehler": [
+        {
+         "f": "Kind verliert die Orientierung und schaut nicht über die Schulter.",
+         "k": "Kopf und Schulter deutlich in Kurvenrichtung drehen lassen, klare Ziele setzen."
+        },
+        {
+         "f": "Ski laufen zusammen, Kind wird rückwärts zu schnell.",
+         "k": "V offen halten, sehr flach bleiben, Kurven weit ausfahren."
+        }
+       ],
+       "gelaende": "Breite, flache, komplett freie Piste oder Lernpark.",
+       "frutt": "Im flachen Bereich des Fruttli-Lands einsteigen; für den Switch-Slalom einen breiten, ruhigen und flachen Abschnitt der Piste 17 Vogelbüel am Pistenrand markieren.",
+       "sicherheit": "Lehrperson sichert den Raum ab, andere Pistenbenützer beachten. Zuerst ohne, später mit Stöcken.",
+       "weiter": "Entdecken: «Falllinienfahren Switch in V-Stellung». Wissen: FIS-Regeln 1 und 2 – Rücksicht und Tempo."
+      },
+      {
+       "id": "blue-star-3",
+       "name": "Pflugschwingen mit Gleichgewichtstricks",
+       "kurz": "Erst die Kurve fertig fahren und die Ski parallel stellen, dann in der Schrägfahrt den Trick zeigen. In der Kolonne mindestens zwei Skilängen Abstand.",
+       "ziel": "Die Kinder fahren kontrolliert und fliessend Pflugschwünge und zeigen in der Schrägfahrt verschiedene Gleichgewichtstricks – allein, zu zweit oder in der Kolonne.",
+       "situation": "Leichte, auch coupierte und breite Piste, mittelschwere Piste",
+       "hinweis": "Blue Star: mit und ohne Skistöcke, Stöcke werden zunehmend eingesetzt.",
+       "uebungen": [
+        "Aufbauend: Pflugschwingen aus der Schrägfahrt mit mehr Tempo; dem Gelände angepasst kürzere oder längere Schrägfahrten.",
+        "Aufbauend: In der Schrägfahrt mehrmals zwischen parallel und Pflug wechseln.",
+        "Erschwerend: Pflugphase so kurz wie möglich halten; verschiedene Radien und Tempi.",
+        "Erschwerend – «Trick-Schrägfahrt»: Bergski kurz anheben («Kranich»), kleiner Hopser oder tief gehen und Schuhe antippen.",
+        "Erschwerend – Gruppe: Das hinterste Kind verringert den Pflug und fährt an die Spitze.",
+        "Spiel – «Partner-Sync»: zu zweit mit gemeinsam gehaltenem Stock synchron fahren, in der Schrägfahrt gemeinsam tief gehen oder abklatschen."
+       ],
+       "bilder": [
+        "Hängebrücken, Tunnel, schmale Wege für die Schrägfahrt.",
+        "Organisationsformen: Fahren im Schwarm, Kolonnen-Chef («Follow the Leader»)."
+       ],
+       "fehler": [
+        {
+         "f": "Trick wird schon im Kurvenwechsel versucht und führt zum Sturz.",
+         "k": "«Erst Kurve fertig fahren, Ski parallel stellen – dann Trick zeigen!»"
+        },
+        {
+         "f": "In der Kolonne fahren die Kinder zu dicht auf.",
+         "k": "Abstandsregel (mindestens zwei Skilängen) festlegen und vor dem Start abfragen."
+        }
+       ],
+       "gelaende": "Coupierte blaue Piste, dem Können angepasst; von breiter, leichter Piste in leicht welliges Gelände steigern.",
+       "frutt": "Auf der Piste 11 Erzegg (blau, Sesselbahn Erzegg ab Distelboden) gibt es längere, abwechslungsreiche Abschnitte für Kolonnenfahrten mit Tricks. Alternativ die Piste 1 Bonistock – Frutt (blau) oder die Piste 17 Vogelbüel.",
+       "sicherheit": "Einzel-, Partner- und Kolonnenfahren abwechseln. Stöcke geordnet mitführen.",
+       "weiter": "Entdecken: «Fahren mit Umsteigen und Tricks». Wissen: FIS-Regeln 1–3 – Abstand in der Kolonne."
+      }
+     ]
+    }
+   ],
+   "weiss": [
+    {
+     "id": "blue-weiss-1",
+     "name": "FIS-Regeln erklärt",
+     "kurz": "Die FIS-Regeln an echten Stellen üben statt vorlesen: Schulterblick vor dem Losfahren, Pausen nur am sichtbaren Pistenrand.",
+     "ziel": "Die Kinder kennen die Pistenregeln, weil sie im Unterricht erklärt wurden, und wissen, wie sie sich damit sicher verhalten.",
+     "situation": "Platzunterricht",
+     "wissen": [
+      "Warum Regeln? Wie im Strassenverkehr sorgen sie auf der Piste für Ordnung und Sicherheit – sie gelten weltweit für alle.",
+      "1 Rücksicht: So fahren, dass niemand gefährdet wird.",
+      "2 Tempo im Griff: Nur so schnell fahren, dass man jederzeit bremsen oder ausweichen kann.",
+      "3 Vortritt: Wer vorne fährt, hat Vortritt – die Spur mit Abstand wählen.",
+      "4 Überholen: Links oder rechts, aber mit grossem Bogen.",
+      "5 Blick nach oben: Vor dem Losfahren oder Einbiegen zuerst hangaufwärts schauen.",
+      "6 Anhalten: Nur am Pistenrand, nie an engen Stellen oder direkt unter einer Kuppe.",
+      "7 Zu Fuss: Auf- und Abstieg immer ganz am Pistenrand.",
+      "8 Zeichen: Schilder, Absperrungen und Markierungen beachten.",
+      "9 Unfall: Stehen bleiben, helfen, Stelle sichern, Hilfe holen.",
+      "10 Nach einem Unfall: Beteiligte und Zeugen geben Name und Adresse an."
+     ],
+     "uebungen": [
+      "«Pisten-Ampel»: Grün = kontrolliert gleiten, Gelb = Tempo reduzieren, Rot = am Pistenrand anhalten und nach oben schauen.",
+      "«Richtig oder falsch?»: Zwei Kinder spielen eine Szene nach (z. B. unter einer Kuppe sitzen), die Gruppe zeigt Daumen hoch oder runter und begründet.",
+      "Auf dem Lift drei einfache Regeln wiederholen: Rücksicht, Tempo im Griff, nur am sichtbaren Pistenrand anhalten.",
+      "«Schilder-Detektiv»: Im Gebiet Schilder, Markierungen und Absperrungen suchen und benennen."
+     ],
+     "bilder": [
+      "«Wer vor dir fährt, hat hinten keine Augen – also hat er Vortritt.»",
+      "Verkehrsregeln im Schnee: Ohne Regeln gäbe es ein Durcheinander wie auf einer Strasse ohne Ampeln."
+     ],
+     "fehler": [
+      {
+       "f": "Die Gruppe sammelt sich quer über die Piste oder unter einer Kuppe.",
+       "k": "Sofort an den gut sichtbaren Pistenrand wechseln und hintereinander stehen."
+      },
+      {
+       "f": "Kinder fahren los, ohne nach oben zu schauen.",
+       "k": "Festes Ritual: «Schulterblick nach oben – frei – los!»"
+      }
+     ],
+     "frutt": "Sammelplatz am Rand der Piste 17 Vogelbüel festlegen und vor jeder Abfahrt den Schulterblick nach oben üben. Bei der Ausfahrt aus dem Fruttli-Land Richtung Vogelbüel auf andere Pistenbenützer achten.",
+     "sicherheit": "Regeln nicht einmalig abhaken, sondern die ganze Woche bei Stopps und Kreuzungen abrufen. Kurze Merksätze nachsprechen lassen.",
+     "fragen": [
+      {
+       "q": "Du machst am Pistenrand Pause und willst losfahren. Wohin schaust du zuerst?",
+       "a": "Nach oben – erst wenn niemand kommt, geht es los."
+      },
+      {
+       "q": "Wer hat Vortritt: wer vor dir oder wer hinter dir fährt?",
+       "a": "Wer vor dir fährt."
+      },
+      {
+       "q": "Warum nicht direkt unter einer Kuppe sitzen bleiben?",
+       "a": "Weil man von oben nicht gesehen wird und es zu einem Zusammenstoss kommen kann."
+      }
+     ]
+    },
+    {
+     "id": "blue-weiss-2",
+     "name": "Liftfahren erklärt",
+     "kurz": "Jede Liftart kurz erklären und beim ersten Einstieg das Liftpersonal informieren. Nach dem Ausstieg sofort weiterfahren.",
+     "ziel": "Die Kinder wissen, wie sie Zauberteppich, Schlepp- und Bügellift, Sessellift und Gondel sicher benutzen.",
+     "situation": "Platzunterricht",
+     "wissen": [
+      "Zauberteppich: Ski parallel, ruhig aufs Band gleiten und stehen bleiben; oben geradeaus wegfahren und Platz machen.",
+      "Teller- und Bügellift: Stöcke in eine Hand, Schlaufen weg; Bügel zwischen die Beine bzw. hinter den Po, nicht daraufsetzen; Ski parallel in der Spur; am Ausstieg loslassen und seitlich wegfahren.",
+      "Sessellift: Rucksack abnehmen und nach vorne nehmen, Stöcke in eine Hand, hinsetzen, Bügel schliessen; erst kurz vor dem Ausstieg öffnen, Spitzen hoch, aufstehen und wegfahren.",
+      "Gondel: Ski vorher ausziehen, ruhig sitzen oder stehen, nicht an die Türen lehnen; erst aussteigen, wenn die Türen ganz offen sind.",
+      "Sturz im Schlepplift: Bügel loslassen und sofort aus der Spur gehen."
+     ],
+     "uebungen": [
+      "«Trockenübung Bügellift»: Im Flachen mit Stock oder Seil das Annehmen des Bügels üben – ziehen lassen statt daraufsitzen.",
+      "«Mini-Sessellift»: Mit Hütchen Wartelinie, Einstieg und Ausstieg markieren, zu zweit einsteigen, Bügel schliessen, wegfahren.",
+      "«Was mache ich, wenn …?»: Sturz am Schlepplift, etwas fällt herunter, Sessellift bleibt stehen.",
+      "Lift-Fragen vor dem Einstieg: «Wo kommen die Stöcke hin?», «Wohin schaust du?», «Wo treffen wir uns nach dem Ausstieg?»"
+     ],
+     "bilder": [
+      "«Der Bügel zieht dich – du setzt dich nicht auf einen Stuhl.»",
+      "«Nach dem Ausstieg bist du wie ein Zug, der weiterfährt, damit der Bahnhof frei bleibt.»"
+     ],
+     "fehler": [
+      {
+       "f": "Kind setzt sich auf den Teller oder klammert sich fest.",
+       "k": "Locker auf beiden Skiern stehen lassen, Hände entspannt am Bügel."
+      },
+      {
+       "f": "Unruhe beim Einstieg in die Sesselbahn.",
+       "k": "Paare vorher einteilen, unsichere Kinder mit einem starken Kind oder der Lehrperson koppeln."
+      }
+     ],
+     "frutt": "Alle Liftarten gibt es auf der Frutt: Zauberteppich und Kleinkinderlift im Fruttli-Land, Skilift Vogelbüel (T-Bügel) gleich nebenan, Sesselbahn Erzegg ab Distelboden und Gondelbahn Stöckalp – Melchsee-Frutt. Reihenfolge: Zauberteppich → Skilift Vogelbüel → Sesselbahn Erzegg.",
+     "sicherheit": "Bei jeder neuen Anlage beim ersten Einstieg das Liftpersonal informieren und eine klare Sammelstelle nach dem Ausstieg vereinbaren.",
+     "fragen": [
+      {
+       "q": "Was machst du mit dem Rucksack vor dem Sessellift?",
+       "a": "Abnehmen und vorne auf den Schoss nehmen."
+      },
+      {
+       "q": "Warum darf man sich beim Bügellift nicht hinsetzen?",
+       "a": "Der Bügel soll ziehen – wer sich draufsetzt, fällt um."
+      }
+     ]
+    },
+    {
+     "id": "blue-weiss-3",
+     "name": "Mein Material",
+     "kurz": "Material-Check als Ritual: Helm zu, Schnallen zu, Schnee unter der Sohle weg. Stöcke immer mit den Spitzen nach unten tragen.",
+     "ziel": "Die Kinder kennen ihr Material und das Unterrichtsmaterial, gehen sicher damit um und übernehmen Verantwortung dafür.",
+     "situation": "Platzunterricht",
+     "wissen": [
+      "Ski und Bindung: Die Kanten geben Halt, sind aber scharf. Die Bindung wird mindestens einmal pro Jahr im Fachgeschäft eingestellt.",
+      "Skistöcke: Spitzen nach unten tragen, nicht herumschwingen; am Lift die Schlaufen von den Handgelenken nehmen.",
+      "Helm und Brille: Helm gut sitzend mit geschlossenem Kinnriemen; Brille schützt vor Sonne, Wind und Schnee.",
+      "Schuhe und Kleidung: Schuhe von unten nach oben schliessen, mehrere dünne Schichten, warme wasserdichte Handschuhe.",
+      "Unterrichtsmaterial: Hütchen, Tore, Seile und Ringe gehören der Skischule – sauber darum herumfahren und beim Aufräumen helfen."
+     ],
+     "uebungen": [
+      "«Material-Detektiv»: Spitze, Ende, Kante, Belag, Bindung und Stopper am eigenen Ski zeigen und benennen.",
+      "«Sicherer Ski-Parkplatz»: Ski zusammenstecken und sicher abstellen – nie flach im Durchgang liegen lassen.",
+      "Stöcke richtig tragen und Unterrichtsmaterial sorgfältig behandeln und wieder einsammeln.",
+      "Pflege-Routine: Schnee abklopfen, Schuhe trocknen, Handschuhe und Brille in den Helm legen."
+     ],
+     "bilder": [
+      "«Der Helm ist dein Schutzschild für den Kopf.»",
+      "«Stöcke sind keine Schwerter – Spitzen nach unten!»"
+     ],
+     "fehler": [
+      {
+       "f": "Ski oder Stöcke werden waagrecht getragen, Kinder drehen sich um.",
+       "k": "Trage-Regel: Spitzen nach unten oder schräg nach vorne an der Schulter."
+      },
+      {
+       "f": "Brille liegt mit dem Glas im Schnee, Bindung klemmt wegen Eis.",
+       "k": "Routine vor jeder Pause: Brille auf den Helm, Ski sauber abstellen."
+      }
+     ],
+     "frutt": "Am Treffpunkt im Fruttli-Land den Material-Check als Begrüssung nutzen (Helm, Schnallen, Sohle). Vor dem ersten Stockeinsatz ab Blue King/Queen am Skilift Vogelbüel wiederholen: «Schlaufen weg am Lift».",
+     "sicherheit": "Verantwortung früh abgeben: Kinder holen und versorgen ihr Material und die Hilfsmittel am Ende der Lektion selbst.",
+     "fragen": [
+      {
+       "q": "Warum nimmst du am Lift die Hände aus den Stockschlaufen?",
+       "a": "Damit man nirgends hängen bleibt und den Stock im Notfall loslassen kann."
+      },
+      {
+       "q": "Wie oft wird die Bindung im Sportgeschäft geprüft?",
+       "a": "Mindestens einmal pro Jahr."
+      }
+     ]
+    }
+   ],
+   "entdecke": [
+    {
+     "id": "blue-entdecke-1",
+     "name": "Scher- und Treppenschritte (1 Ski)",
+     "kurz": "Mit nur einem Ski kurze Anstiege: seitlich wie auf einer Treppe oder vorwärts mit den Spitzen nach aussen. Ski nach ein paar Minuten wechseln.",
+     "ziel": "Die Kinder steigen selbstständig im Scher- und im Treppenschritt auf.",
+     "situation": "Lernpark, flaches Gelände, das leicht ansteigt",
+     "uebungen": [
+      "Prince/Princess – «Treppen-Kletterer»: quer zum flachen Hang stehen, mit dem Bergski eine kleine Stufe hoch, den Fuss nachziehen (5–8 Schritte).",
+      "King/Queen – «Enten-Bergsteiger»: mit einem Ski die Spitze weit nach aussen stellen, Innenkante in den Schnee drücken und etwa 10 m hochsteigen.",
+      "Star – «Gipfel-Staffel»: unten Treppenschritte, oben im Scherschritt bis zur Fahne, danach Seite wechseln.",
+      "«Einbein-Pinguin»: mit einem angeschnallten Ski im offenen V bergauf gehen, der freie Schuh stösst ab. Nach ein paar Metern Ski wechseln.",
+      "«Schatzsuche am Mini-Hügel»: oben liegen Ringe; mit einem Ski hochsteigen, etwas holen und im Flachen zurückgleiten.",
+      "Am Boden liegende Stangen seitwärts übersteigen."
+     ],
+     "bilder": [
+      "«Wenn kein Lift da ist, sind deine Beine der Motor.»",
+      "«Auf der Treppe liegt der Ski waagrecht wie eine Stufe, bei der Ente zeigen die Spitzen nach aussen.»"
+     ],
+     "fehler": [
+      {
+       "f": "Der Ski rutscht zurück oder zeigt bergab.",
+       "k": "Flacheres Gelände, kleinere Schritte, Kante deutlicher aufstellen: «Dein Ski liegt waagrecht wie eine Stufe!»"
+      }
+     ],
+     "stufen": [
+      {
+       "stufe": "Blue Prince/Princess",
+       "text": "Treppenschritt seitlich im ganz Flachen (1 Ski)"
+      },
+      {
+       "stufe": "Blue King/Queen",
+       "text": "Scherschritt (V-Stellung) bergauf im Anstieg"
+      },
+      {
+       "stufe": "Blue Star",
+       "text": "Wechsel zwischen Treppen- und Scherschritt, Mini-Staffel"
+      }
+     ],
+     "frutt": "Im Fruttli-Land am Rand neben dem Zauberteppich gibt es leicht steigendes Gelände für kurze Aufstiege mit einem Ski. Zurück zum Start bringt die Kinder der Zauberteppich.",
+     "sicherheit": "Kurze Anstiege (8–12 m), beide Beine gleichmässig schulen, genügend Abstand, damit niemand über den freien Schuh fährt.",
+     "weiter": "Vorbereitung auf das Kernziel Blue Prince/Princess «Aufsteigen mit Scher- und Treppenschritten»."
+    },
+    {
+     "id": "blue-entdecke-2",
+     "name": "Schrägfahren (mit Lernhilfen)",
+     "kurz": "Parallel quer zum Hang gleiten, zuerst mit Hilfe (Seil, Reifen, gezogene Linie), Spur läuft im Flachen oder Gegenhang aus.",
+     "ziel": "Die Kinder fahren am Hang parallel schräg, möglichst nach beiden Seiten auf den Bergkanten, mit Lernhilfen.",
+     "situation": "Leichte, gut präparierte Piste",
+     "uebungen": [
+      "Prince/Princess – «Zug-Fahrt»: auf flacher blauer Piste entlang einer gezogenen Linie oder mit Reifen etwa 15 m schräg hinübergleiten.",
+      "King/Queen – «Spuren-Künstler»: nach links und rechts schräg fahren und prüfen, ob zwei saubere parallele Striche entstehen.",
+      "Star – «Flamingo-Schrägfahrt»: in der Schrägfahrt kurz das Bergski-Ende anheben, am Rand sauber bremsen.",
+      "«Seilbahn-Fahrt»: Die Lehrperson fährt seitlich mit und hält ein kurzes Seil oder einen Reifen.",
+      "Hütchen-Gasse quer zum Hang abstecken und parallel durchgleiten.",
+      "In der Schrägfahrt einen Gegenstand werfen und fangen."
+     ],
+     "bilder": [
+      "«Beide Ski sind wie zwei Schienen eines Zugs quer über den Hang.»",
+      "«Knie küsst den Berg.»"
+     ],
+     "fehler": [
+      {
+       "f": "Ski öffnen sich zum Pflug oder rutschen talwärts ab.",
+       "k": "Spur flacher anlegen, Knie zum Hang kippen. «Beide Ski sind Zwillinge und fahren nebeneinander auf Schienen!»"
+      }
+     ],
+     "stufen": [
+      {
+       "stufe": "Blue Prince/Princess",
+       "text": "Kurzes Schrägfahren auf einer Seite mit Seil oder Reifen"
+      },
+      {
+       "stufe": "Blue King/Queen",
+       "text": "Schrägfahren nach beiden Seiten auf den Bergkanten"
+      },
+      {
+       "stufe": "Blue Star",
+       "text": "Schrägfahren mit Balance-Aufgaben und Zielstopp"
+      }
+     ],
+     "frutt": "Auf der Piste 17 Vogelbüel (blau) im flacheren unteren Abschnitt quer zum Hang üben; mit dem Skilift Vogelbüel geht es bequem wieder hoch. Als Vorbereitung im Fruttli-Land auf leicht abfallendem Gelände.",
+     "sicherheit": "Vor dem Queren nach oben schauen. Beide Richtungen üben, Spur im Flachen oder Gegenhang auslaufen lassen.",
+     "weiter": "Vorstufe zum Kernziel Blue King/Queen «Schrägfahren» (ohne Lernhilfen)."
+    },
+    {
+     "id": "blue-entdecke-3",
+     "name": "Wellen absorbieren (drücken)",
+     "kurz": "Auf der Welle klein werden, in der Mulde die Beine strecken – die Ski bleiben am Schnee. Zuerst das Tempo kontrollieren.",
+     "ziel": "Die Kinder befahren Wellen und Mulden sicher, ohne dass die Ski vom Schnee abheben.",
+     "situation": "Kleine Schneewellen und Sprünge, Pistenränder, Magic-Park-Elemente",
+     "uebungen": [
+      "Prince/Princess – «Kleine Kugel»: ruhig auf eine sanfte Welle zufahren, leicht tief gehen, Hände vorne, ohne Abheben darüberrollen.",
+      "King/Queen – «Kopf bleibt auf Linie»: über 2–3 kleine Wellen, der Kopf bleibt auf gleicher Höhe, die Beine arbeiten.",
+      "Star – «Pumptrack im Schnee»: mehrere Wellen hintereinander parallel aktiv drücken.",
+      "«Magnet-Ski»: Die Ski sind magnetisch und lösen sich nie vom Schnee.",
+      "«Wellen-Zug»: mit Abstand hinter der Lehrperson durch einfache Wellen gleiten und das Beugen und Strecken nachahmen."
+     ],
+     "bilder": [
+      "«Deine Beine sind weiche Federn wie beim Mountainbike.»",
+      "«Auf der Welle klein wie ein Zwerg, in der Mulde gross wie ein Riese!»"
+     ],
+     "fehler": [
+      {
+       "f": "Kind hebt ungewollt ab und landet in Rücklage.",
+       "k": "Tempo verringern, tiefer in die Grundposition gehen."
+      },
+      {
+       "f": "Kind streckt sich auf der Kuppe.",
+       "k": "«Auf der Welle klein, in der Mulde gross!»"
+      }
+     ],
+     "stufen": [
+      {
+       "stufe": "Blue Prince/Princess",
+       "text": "Eine einzelne flache Welle tief und ruhig überfahren"
+      },
+      {
+       "stufe": "Blue King/Queen",
+       "text": "Aktiv beugen auf der Welle, strecken im Tal"
+      },
+      {
+       "stufe": "Blue Star",
+       "text": "Wellenbahn flüssig drücken ohne Abheben"
+      }
+     ],
+     "frutt": "Kleine natürliche Wellen oder Pistenränder an der Piste 17 Vogelbüel oder am Rand des Fruttli-Lands nutzen. Vorher prüfen, ob die Wellen für die Gruppe sanft genug sind.",
+     "sicherheit": "Elemente vorher gemeinsam anschauen, einzeln mit klarem Startsignal einfahren lassen, Auslauf freihalten.",
+     "weiter": "Vorstufe zum Wellen- und Muldenfahren, das in der Red League Kernziel ist."
+    },
+    {
+     "id": "blue-entdecke-4",
+     "name": "Fahren mit Umsteigen und Tricks",
+     "kurz": "In ruhiger Falllinie mit flachem Auslauf Gleichgewicht spielen: Ski anheben, einbeinig gleiten, gross und klein werden.",
+     "ziel": "Die Kinder machen in der Falllinie sichere, kontrollierte Gleichgewichtsübungen mit und ohne Lernhilfen.",
+     "situation": "Leicht geneigtes Gelände mit Auslauf (optional Gegenhang)",
+     "uebungen": [
+      "Prince/Princess – «Riesen-Schritte»: geradeaus fahren und abwechselnd einen Ski leicht anheben und aufsetzen.",
+      "King/Queen – «Storch im Schnee»: von Hütchen zu Hütchen (3–5 m) auf einem Ski gleiten, dann umsteigen.",
+      "Star – «Trick-Parcours»: Arme weit wie ein Flugzeug, tief in die Hocke, kurz einbeinig, am Schluss zwei kleine Hopser.",
+      "Gegensätze fahren: vor/zurück, breit/schmal, gebeugt/gestreckt; Gegenstände aufheben, werfen und fangen.",
+      "«Zwerg und Riese»: unter einem Seil klein machen, danach gross strecken.",
+      "Wer kann am längsten auf einem Bein fahren?"
+     ],
+     "bilder": [
+      "«Du bist ein Schnee-Akrobat: Die Ski gleiten, und du marschierst darauf.»",
+      "«Trag ein Tablett vor dir – Hände nach vorne.»"
+     ],
+     "fehler": [
+      {
+       "f": "Rücklage beim Anheben eines Skis oder beim Tiefgehen.",
+       "k": "Hände nach vorne, Schienbein an der Schuhzunge spüren."
+      },
+      {
+       "f": "Oberkörper wackelt.",
+       "k": "«Dein Kopf fährt ruhig wie eine Kamera.»"
+      }
+     ],
+     "stufen": [
+      {
+       "stufe": "Blue Prince/Princess",
+       "text": "Ruhiges «Stampfen» in flacher Falllinie"
+      },
+      {
+       "stufe": "Blue King/Queen",
+       "text": "Rhythmisches Umsteigen und einbeiniges Gleiten"
+      },
+      {
+       "stufe": "Blue Star",
+       "text": "Kombinierte Balance-Tricks und kleine Hopser"
+      }
+     ],
+     "frutt": "Im Fruttli-Land eine gerade Falllinie mit flachem Auslauf oder leichtem Gegenhang wählen; wenn kein flaches Startgelände da ist, vom Teppich starten.",
+     "sicherheit": "Flaches, übersichtliches Gelände mit sicherem Auslauf, damit die Kinder ohne Bremsangst ausprobieren. Genügend Abstand.",
+     "weiter": "Passt zum Kernziel Blue Star «Pflugschwingen mit Gleichgewichtstricks»."
+    },
+    {
+     "id": "blue-entdecke-5",
+     "name": "Falllinienfahren Switch in V-Stellung",
+     "kurz": "Rückwärts in breiter V-Stellung, Blick über die Schulter. Nur auf breiter, freier, flacher Piste, Bereich hinter der Gruppe absichern.",
+     "ziel": "Die Kinder fahren kontrolliert rückwärts in der Falllinie in V-Stellung.",
+     "situation": "Lernpark, leichte, breite Piste",
+     "uebungen": [
+      "Prince/Princess – «Rückwärts-Parken»: einen kleinen Gegenhang hochfahren, anhalten und rückwärts im breiten V herunterrollen.",
+      "King/Queen – «Rückspiegel-Fahrt»: rückwärts losgleiten, über die Schulter schauen und mit grösserem V sanft bremsen.",
+      "Star – «Switch-Check»: 20–30 m rückwärts, einmal über die linke und einmal über die rechte Schulter schauen, vor einer Linie bremsen.",
+      "«Rückwärts-Spiegel»: Die Lehrperson fährt vorwärts vor dem Kind und gibt Handzeichen.",
+      "«Rückwärts-Einparken»: rückwärts in eine breite «Garage» aus zwei Hütchen gleiten und bremsen.",
+      "«Schulterblick-Detektiv»: rückwärts über die Schulter schauen und die Farbe eines Gegenstands rufen."
+     ],
+     "bilder": [
+      "«Rückwärtsfahren heisst Switch – und sieht richtig cool aus!»",
+      "«Rückspiegel an: Schau über deine Schulter!»"
+     ],
+     "fehler": [
+      {
+       "f": "Kind schaut nur nach vorne und sieht nicht, wohin es fährt.",
+       "k": "Schulterblick einführen: «Was steht hinter dir?»"
+      },
+      {
+       "f": "Ski laufen parallel zusammen, Kind wird zu schnell.",
+       "k": "Flaches Gelände, kurze Strecken (10–15 m), V offen halten."
+      }
+     ],
+     "stufen": [
+      {
+       "stufe": "Blue Prince/Princess",
+       "text": "Kurzes Rückwärtsrollen am Gegenhang im V"
+      },
+      {
+       "stufe": "Blue King/Queen",
+       "text": "Switch in der Falllinie mit Schulterblick und Stopp"
+      },
+      {
+       "stufe": "Blue Star",
+       "text": "Längere Switch-Fahrt mit Blickwechsel links/rechts"
+      }
+     ],
+     "frutt": "Im flachen Bereich des Fruttli-Lands mit leichtem Gegenhang beginnen; für längere Switch-Fahrten einen breiten, ruhigen Abschnitt der Piste 17 Vogelbüel am Rand nutzen.",
+     "sicherheit": "Nur auf sehr breiter, freier, flacher Piste oder im abgesicherten Lernpark.",
+     "weiter": "Vorstufe zum Kernziel Blue Star «Richtungsänderungen Switch in V-Stellung»."
+    },
+    {
+     "id": "blue-entdecke-6",
+     "name": "Schwingen in einfachen Parcours",
+     "kurz": "Kurven um Hütchen, Bürsten oder Tore. Parcours leicht versetzt und rund stecken, Blick zum übernächsten Hütchen.",
+     "ziel": "Die Kinder fahren sicher und kontrolliert durch Parcours und halten dabei verschiedene Vorgaben ein.",
+     "situation": "Verschiedene Parcours, z. B. Ministangenwald, leichte Piste",
+     "uebungen": [
+      "Prince/Princess – «Hütchen-Slalom»: 5–6 weit gesteckte Hütchen mit grossen, runden Schwüngen umfahren.",
+      "King/Queen – «Stangenwald-Flow»: durch einen regelmässig gesteckten Ministangenwald fahren, Tempo kontrollieren.",
+      "Star – «Blue-Star-Challenge»: weite Tore, enge Ministangen, eine kleine Welle und Zielbremsen kombinieren.",
+      "Parcours mit Schlupftoren oder Tunnelslalom mit leichten Richtungsänderungen.",
+      "«Farben-Kommando»: rote Markierungen rechts, blaue links umfahren.",
+      "«Rhythmus-Zug»: mit Abstand hinter der Lehrperson fahren und Rhythmus übernehmen."
+     ],
+     "bilder": [
+      "«Die Piste wird zu deiner Abenteuerstrecke.»",
+      "«Wo der Blick hingeht, fahren die Ski hin!»"
+     ],
+     "fehler": [
+      {
+       "f": "Kind wird von Tor zu Tor schneller.",
+       "k": "Tore seitlich stärker versetzen, jedes Tor rund umfahren lassen."
+      },
+      {
+       "f": "Kurve wird zu spät eingeleitet.",
+       "k": "«Früh schauen, früh drehen.»"
+      }
+     ],
+     "stufen": [
+      {
+       "stufe": "Blue Prince/Princess",
+       "text": "Breite Hütchen-Gasse mit grossen Kurven"
+      },
+      {
+       "stufe": "Blue King/Queen",
+       "text": "Rhythmischer Ministangenwald mit klarer Linie"
+      },
+      {
+       "stufe": "Blue Star",
+       "text": "Abwechslungsreicher Kombi-Parcours, flüssig gefahren"
+      }
+     ],
+     "frutt": "Auf der Piste 17 Vogelbüel am Pistenrand einen Ministangenwald stecken; mit dem Skilift Vogelbüel sind viele Wiederholungen möglich. Für die Prince-Stufe reichen Hütchen im Fruttli-Land.",
+     "sicherheit": "Parcours nicht direkt in die Falllinie stecken. Start- und Sammelzone seitlich ausserhalb der Spur festlegen.",
+     "weiter": "Passt zu den Kernzielen «Pflugdrehen» und «Pflugschwingen»."
+    },
+    {
+     "id": "blue-entdecke-7",
+     "name": "Selbstständiges Aufstehen im flachen Gelände und am Hang",
+     "kurz": "Ski quer zum Hang unter den Körper, Hände stützen, nach vorne über die Knie kommen und hochdrücken. Kinder nicht einfach hochziehen.",
+     "ziel": "Die Kinder stehen im flachen Gelände und am Hang selbstständig auf.",
+     "situation": "Flaches Gelände, leichte, gut präparierte Piste",
+     "uebungen": [
+      "Prince/Princess – «Boxenstopp im Flachen»: Ski parallel, Füsse zum Gesäss ziehen, neben der Hüfte abstützen und hochdrücken.",
+      "King/Queen – «Hang-Trick»: am Hang die Ski unterhalb des Körpers quer stellen, bergseitig abdrücken.",
+      "Star – «Beide-Seiten-Check»: je einmal nach links und rechts am Hang hinlegen und flüssig aufstehen.",
+      "«Schildkröte dreht sich um»: auf dem Rücken liegend seitlich abrollen, Ski ordnen, aufstehen.",
+      "«Aufsteh-Challenge»: auf Handzeichen hinsetzen und ohne Hilfe aufstehen – sauber statt schnell."
+     ],
+     "bilder": [
+      "«Umfallen ist kein Problem – du hast einen schlauen Trick!»",
+      "«Ski ins Tal, Nase nach vorne, und zack stehst du!»"
+     ],
+     "fehler": [
+      {
+       "f": "Ski zeigen bergab, Kind rutscht beim Aufstehen weg.",
+       "k": "Ski konsequent quer zum Hang drehen lassen."
+      },
+      {
+       "f": "Ski liegen bergwärts über dem Körper.",
+       "k": "Auf den Rücken rollen, Beine hochnehmen und Ski talwärts schwenken."
+      }
+     ],
+     "stufen": [
+      {
+       "stufe": "Blue Prince/Princess",
+       "text": "Selbstständig im Flachen aufstehen"
+      },
+      {
+       "stufe": "Blue King/Queen",
+       "text": "Am leichten Hang Ski talwärts quer drehen und aufstehen"
+      },
+      {
+       "stufe": "Blue Star",
+       "text": "Zügig aufstehen nach links und rechts am Hang"
+      }
+     ],
+     "frutt": "Im flachen Auslauf des Fruttli-Lands das Aufstehen im Flachen üben; für das Aufstehen am Hang einen sanften, übersichtlichen Abschnitt am Rand der Piste 17 Vogelbüel wählen.",
+     "sicherheit": "Geduld haben und Kinder zuerst selbst versuchen lassen. Gestürzte Kinder am Pistenrand sichern."
+    }
+   ],
+   "parcours": [
+    {
+     "id": "blue-parcours-1",
+     "level": "blue-prince",
+     "name": "Parcours Blue Prince/Princess",
+     "titel": "Fruttli-Abenteuer-Parcours",
+     "gelaende": "Fruttli-Land (Vogelbüel)",
+     "stationen": [
+      "Aufsteigen im Scher- und Treppenschritt",
+      "Umsteigen und Balance in der Falllinie",
+      "Gleiten und Bremsen im Pflug, Zielbremsen im markierten Feld",
+      "Pflugdrehen-Slalom um Hütchen"
+     ],
+     "ideen": [
+      "Als Abschluss einer Lektion oder Woche und als Standortbestimmung für den Aufstieg.",
+      "Material: Hütchen, Stangen oder Seile zum Übersteigen, Markierungen für das Zielbremsen."
+     ],
+     "beobachten": [
+      "Aufsteigen: selbstständig, ohne Lernhilfen, Ski kreuzen sich nicht.",
+      "Gleiten und Bremsen: Tempo selbst reguliert, sicherer Stopp, keine Rücklage.",
+      "Pflugdrehen: runde Schwünge aneinandergereiht, ohne anzuhalten."
+     ]
+    },
+    {
+     "id": "blue-parcours-2",
+     "level": "blue-king",
+     "name": "Parcours Blue King/Queen",
+     "titel": "Vogelbüel-Technik- und Wellen-Parcours",
+     "gelaende": "Piste 17 Vogelbüel",
+     "stationen": [
+      "Schrägfahren auf den Bergkanten",
+      "Wellen",
+      "Pflugschwingen im Ministangenwald",
+      "Mini-Sprung"
+     ],
+     "ideen": [
+      "Verbindet die Kernziele mit dem Ministangenwald aus dem Entdeckerpfad.",
+      "Aufbau am Pistenrand, Start- und Sammelzone seitlich ausserhalb der Spur."
+     ],
+     "beobachten": [
+      "Schrägfahren: parallel auf beiden Bergkanten, beidseitig, ohne Abrutschen.",
+      "Wellen und Mini-Sprung: Tempo vorher kontrolliert, parallel und sicher gelandet.",
+      "Pflugschwingen: kleiner Pflug in der Kurve, parallele Schrägfahrt dazwischen."
+     ]
+    },
+    {
+     "id": "blue-parcours-3",
+     "level": "blue-star",
+     "name": "Parcours Blue Star",
+     "titel": "Erzegg-Kombi- und Switch-Challenge",
+     "gelaende": "Piste 11 Erzegg (blau) bzw. Piste 1 Bonistock – Frutt (blau)",
+     "stationen": [
+      "Seitrutsch-Korridor beidseitig nahe der Falllinie",
+      "Pflugschwingen mit Trick in der parallelen Schrägfahrt",
+      "180°-Drehung zur Switch-Fahrt",
+      "Switch-Slalom in V-Stellung um Hütchen",
+      "Rückwärts kontrolliert bremsen vor dem Ziel"
+     ],
+     "ideen": [
+      "Material: Stangen, Hütchen, Start-/Zielmarkierung, Korridor-Stangen.",
+      "Varianten: einzeln, zu zweit oder in der Kolonne; Zeitmessung optional."
+     ],
+     "beobachten": [
+      "Seitrutschen: beidseitig, parallel, kontrolliert.",
+      "Pflugschwingen mit Tricks: Trick erst in der parallelen Schrägfahrt.",
+      "Switch: Schulterblick, V-Stellung bleibt offen."
+     ],
+     "sicherheit": "Switch-Abschnitt nur bei freier, übersichtlicher Piste; die Lehrperson sichert den Bereich hinter den Kindern. Seitrutsch-Korridor auf kompaktem Schnee.",
+     "frutt": "Auf der Piste 11 Erzegg (blau) aufbauen, erreichbar mit der Sesselbahn Erzegg ab Distelboden; alternativ auf der Piste 1 Bonistock – Frutt (blau). Einen breiten, wenig befahrenen Abschnitt am Pistenrand wählen."
+    }
+   ],
+   "info": "Einfache / blaue Piste. Dazu Platzunterricht, Lernpark, flaches bis leicht abfallendes Gelände."
+  },
+  {
+   "id": "red",
+   "name": "Red League",
+   "farbe": "red",
+   "levels": [
+    {
+     "id": "red-prince",
+     "name": "Red Prince & Princess",
+     "punkte": [
+      {
+       "name": "Wellen- und Muldenfahren",
+       "id": "red-prince-1"
+      },
+      {
+       "name": "Bremsen parallel",
+       "id": "red-prince-2"
+      },
+      {
+       "name": "Parallelschwingen (gerutscht)",
+       "id": "red-prince-3"
+      }
+     ]
+    },
+    {
+     "id": "red-king",
+     "name": "Red King & Queen",
+     "punkte": [
+      {
+       "name": "Kurzschwingen",
+       "id": "red-king-1"
+      },
+      {
+       "name": "Sicher springen und landen",
+       "id": "red-king-2"
+      },
+      {
+       "name": "Parallelschwingen mit verschiedenen Radien",
+       "id": "red-king-3"
+      }
+     ]
+    },
+    {
+     "id": "red-star",
+     "name": "Red Star",
+     "punkte": [
+      {
+       "name": "Pflugschwingen Switch",
+       "id": "red-star-1"
+      },
+      {
+       "name": "Einbeinschwingen auf dem Innen- und Aussenski",
+       "id": "red-star-2"
+      },
+      {
+       "name": "Kurzschwingen auf mittelschwerer Piste",
+       "id": "red-star-3"
+      }
+     ]
+    }
+   ],
+   "weiss": [
+    {
+     "name": "Richtlinien in Snowparks",
+     "id": "red-weiss-1"
+    },
+    {
+     "name": "Der Schnee und seine Beschaffenheiten",
+     "id": "red-weiss-2"
+    },
+    {
+     "name": "Berge und Umwelt",
+     "id": "red-weiss-3"
+    }
+   ],
+   "entdecke": [
+    {
+     "name": "Bremsen parallel aus Schrägfahrt",
+     "id": "red-entdecke-1"
+    },
+    {
+     "name": "Schlittschuhschritt in der Ebene",
+     "id": "red-entdecke-2"
+    },
+    {
+     "name": "Bogentreten bergwärts",
+     "id": "red-entdecke-3"
+    },
+    {
+     "name": "Einbeinschwingen bergwärts auf dem Innen- und Aussenski",
+     "id": "red-entdecke-4"
+    },
+    {
+     "name": "Walzer",
+     "id": "red-entdecke-5"
+    },
+    {
+     "name": "Parallelschwingen im Stangencouloir",
+     "id": "red-entdecke-6"
+    },
+    {
+     "name": "Fifty/Fifty über Box",
+     "id": "red-entdecke-7"
+    }
+   ]
+  },
+  {
+   "id": "rookie",
+   "name": "Academy Rookie",
+   "farbe": "academy",
+   "wissenVon": "academy",
+   "levels": [
+    {
+     "id": "rookie",
+     "name": "Rookie",
+     "punkte": [
+      {
+       "name": "Kurzschwingen mit Stockeinsatz auf schwerer Piste",
+       "id": "rookie-1"
+      },
+      {
+       "name": "Carveschwung auf breiter, einfacher Piste",
+       "id": "rookie-2"
+      },
+      {
+       "name": "Parallelschwingen in unpräpariertem Schnee",
+       "id": "rookie-3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "academy",
+   "name": "Swiss Snow Academy",
+   "farbe": "academy",
+   "untertitel": "Freestyle, Freeride oder Race?",
+   "levels": [
+    {
+     "id": "academy-freestyle",
+     "name": "Freestyle",
+     "punkte": [
+      {
+       "name": "Parallelschwung Switch",
+       "id": "academy-freestyle-1"
+      },
+      {
+       "name": "Box 90°on/off",
+       "id": "academy-freestyle-2"
+      },
+      {
+       "name": "Straight Air mit Grab",
+       "id": "academy-freestyle-3"
+      },
+      {
+       "name": "Air Tricks 180° oder 360°",
+       "id": "academy-freestyle-4"
+      },
+      {
+       "name": "Pistentricks 180° und Schweden 180°",
+       "id": "academy-freestyle-5"
+      },
+      {
+       "name": "Rotation auf Box oder Rail",
+       "id": "academy-freestyle-6"
+      },
+      {
+       "name": "Skicross",
+       "id": "academy-freestyle-7"
+      }
+     ]
+    },
+    {
+     "id": "academy-freeride",
+     "name": "Freeride",
+     "punkte": [
+      {
+       "name": "Parallelschwung «off-piste» mit Radiuswechsel",
+       "id": "academy-freeride-1"
+      },
+      {
+       "name": "Kurzschwung in Buckel",
+       "id": "academy-freeride-2"
+      },
+      {
+       "name": "Spurenbilder / Powder 8",
+       "id": "academy-freeride-3"
+      },
+      {
+       "name": "Air Trick über Powderkicker / Geländesprünge",
+       "id": "academy-freeride-4"
+      },
+      {
+       "name": "Linien und Haltepunkte wählen",
+       "id": "academy-freeride-5"
+      },
+      {
+       "name": "Gestalterischer Off-Piste Run",
+       "id": "academy-freeride-6"
+      },
+      {
+       "name": "LVS Challenge",
+       "id": "academy-freeride-7"
+      }
+     ]
+    },
+    {
+     "id": "academy-race",
+     "name": "Race",
+     "punkte": [
+      {
+       "name": "Parallelschwung Race",
+       "id": "academy-race-1"
+      },
+      {
+       "name": "Carveschwungvarianten",
+       "id": "academy-race-2"
+      },
+      {
+       "name": "Kurzschwungvarianten",
+       "id": "academy-race-3"
+      },
+      {
+       "name": "Kurzschwung Race",
+       "id": "academy-race-4"
+      },
+      {
+       "name": "Hocksprung",
+       "id": "academy-race-5"
+      },
+      {
+       "name": "Racetechnik in vorgegebenem Parcours",
+       "id": "academy-race-6"
+      },
+      {
+       "name": "Training Riesenslalom oder Slalom",
+       "id": "academy-race-7"
+      }
+     ]
+    }
+   ],
+   "weiss": [
+    {
+     "name": "Handhabung und Einsatz des LVS",
+     "id": "academy-weiss-1"
+    },
+    {
+     "name": "Einstieg in die Lawinenkunde",
+     "id": "academy-weiss-2"
+    },
+    {
+     "name": "Wie werde ich Schneesportlehrperson?",
+     "id": "academy-weiss-3"
+    }
+   ],
+   "entdecke": [
+    {
+     "name": "Carveschwung bergwärts",
+     "id": "academy-entdecke-1"
+    },
+    {
+     "name": "Springen Straights",
+     "id": "academy-entdecke-2"
+    },
+    {
+     "name": "Parallelschwung Switch bergwärts",
+     "id": "academy-entdecke-3"
+    },
+    {
+     "name": "Bogentreten in S - Form",
+     "id": "academy-entdecke-4"
+    }
+   ]
+  }
+ ]
+}
