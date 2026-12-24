@@ -2,10 +2,23 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.2.0-test",
+  "appVersion": "0.2.1-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
+  {
+   "name": "Skischule Notfall-Handy",
+   "nummer": "078 866 11 77",
+   "tel": "+41788661177",
+   "hinweis": "Bei Notfällen zuerst anrufen",
+   "hervor": true
+  },
+  {
+   "name": "Skischulbüro",
+   "nummer": "041 669 11 77",
+   "tel": "+41416691177",
+   "hinweis": "falls das Handy nicht erreichbar ist"
+  },
   {
    "name": "Rettung / SOS Melchsee-Frutt",
    "nummer": "041 669 70 90",
@@ -25,11 +38,6 @@
    "name": "Polizei",
    "nummer": "117",
    "tel": "117"
-  },
-  {
-   "name": "Skischulbüro",
-   "nummer": "041 669 11 77",
-   "tel": "+41416691177"
   }
  ],
  "leagues": [

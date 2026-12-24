@@ -4,7 +4,7 @@ Hilfsmittel für die Skilehrerinnen und Skilehrer der Skischule Melchsee-Frutt, 
 
 > Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports
 
-Stand: Version 0.2.0-test. Alle Levels und Pfade (Kids Village, Blue League, Red League, Academy Rookie, Swiss Snow Academy) sind mit Inhalten gefüllt: Übungen und Spielformen, bei «Ich weiss» zusätzlich Erklärung, «Kurz gemerkt» und Quiz, bei «Ich entdecke» der Aufbau in Stufen. Die Blue League enthält zusätzlich 3 Parcours.
+Stand: Version 0.2.1-test. Alle Levels und Pfade (Kids Village, Blue League, Red League, Academy Rookie, Swiss Snow Academy) sind mit Inhalten gefüllt: Übungen und Spielformen, bei «Ich weiss» zusätzlich Erklärung, «Kurz gemerkt» und Quiz, bei «Ich entdecke» der Aufbau in Stufen. Die Blue League enthält zusätzlich 3 Parcours.
 
 ## Aufbau der Dateien
 

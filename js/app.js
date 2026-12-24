@@ -386,7 +386,8 @@
     var h = krumen([{ name: "Übersicht", href: "#/" }, { name: "Notfall" }]);
     h += '<h1>Notfall</h1><p class="lead">Tippe auf eine Nummer, um anzurufen.</p><ul class="notfall-liste">';
     D.notfall.forEach(function (n) {
-      h += '<li><a href="tel:' + esc(n.tel) + '"><span class="n-name">' + esc(n.name) + '</span><span class="n-nr">' + esc(n.nummer) + "</span></a></li>";
+      h += '<li' + (n.hervor ? ' class="n-wichtig"' : "") + '><a href="tel:' + esc(n.tel) + '"><span class="n-name">' + esc(n.name) +
+        (n.hinweis ? '<small class="n-hinweis">' + esc(n.hinweis) + "</small>" : "") + '</span><span class="n-nr">' + esc(n.nummer) + "</span></a></li>";
     });
     h += "</ul>";
     h += '<p class="info-box">Unfallstelle sichern, Erste Hilfe leisten und den Standort möglichst genau angeben (Piste, Lift, nächster Punkt).</p>';

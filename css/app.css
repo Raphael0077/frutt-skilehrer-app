@@ -196,6 +196,16 @@ details.abschnitt > .detail-inhalt { padding: 0 16px 14px; }
 .notfall-liste { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
 .notfall-liste a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 72px; padding: 12px 18px; border-radius: var(--radius); background: #c62828; color: #fff; text-decoration: none; box-shadow: var(--schatten); }
 .notfall-liste .n-name { font-size: 19px; font-weight: 700; }
+.notfall-liste .n-hinweis { display: block; font-size: 15px; font-weight: 600; opacity: .95; margin-top: 2px; }
+.notfall-liste .n-wichtig a { background: #8e1414; border: 3px solid #ffd54f; }
+.notfall-liste .n-wichtig .n-name { font-size: 21px; }
+.notfall-liste .n-wichtig .n-hinweis { font-weight: 800; }
+.notfall-liste .n-name { flex: 1 1 auto; min-width: 0; }
+@media (max-width: 420px) {
+  .notfall-liste .n-wichtig a, .notfall-liste .n-wichtig + li a { flex-wrap: wrap; }
+  .notfall-liste .n-wichtig .n-name, .notfall-liste .n-wichtig + li .n-name { flex-basis: 100%; }
+  .notfall-liste .n-wichtig .n-nr, .notfall-liste .n-wichtig + li .n-nr { margin-left: auto; font-size: 28px; }
+}
 .notfall-liste .n-nr { font-size: 24px; font-weight: 800; white-space: nowrap; }
 
 /* Feedback-Liste */
