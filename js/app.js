@@ -67,7 +67,14 @@
 
   /* ---------- Start ---------- */
   function startSeite() {
-    var h = '<div class="start-kopf"><h1>League-Übersicht</h1><p class="lead">Tippe auf ein Level oder auf «Entdecken und Wissen».</p></div><div class="uebersicht">';
+    var h = '<div class="start-kopf"><h1>League-Übersicht</h1><p class="lead">Wähle einen Bereich oder tippe direkt auf ein Level.</p></div>';
+    h += '<nav class="bereich-knoepfe" aria-label="Bereiche">';
+    D.leagues.forEach(function (lg) {
+      var ziel = lg.id === "kids" || lg.id === "rookie" ? "#/level/" + lg.levels[0].id : "#/bereich/" + lg.id;
+      h += '<a class="bereich-knopf ' + lg.farbe + '" href="' + ziel + '"><span>' + esc(lg.name) + (lg.untertitel ? "<small>" + esc(lg.untertitel) + "</small>" : "") + '</span><span class="pfeil" aria-hidden="true">›</span></a>';
+    });
+    h += "</nav>";
+    h += '<h2 class="start-zwischen">Alle Levels</h2><div class="uebersicht">';
     D.leagues.forEach(function (lg) {
       var w = lg._wissen;
       var hatWissen = (w.weiss && w.weiss.length) || (w.entdecke && w.entdecke.length);
@@ -89,6 +96,45 @@
     return h;
   }
 
+  /* ---------- Bereich: Übersicht einer League ---------- */
+  function bereichSeite(id) {
+    var lg = D.leagues.filter(function (x) { return x.id === id; })[0];
+    if (!lg) return nichtGefunden();
+    var w = lg._wissen;
+    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: lg.name }]);
+    h += '<div class="level-banner ' + lg.farbe + '"><p class="league-name">Bereich</p><h1>' + esc(lg.name) + "</h1>" + (lg.untertitel ? "<p>" + esc(lg.untertitel) + "</p>" : "") + "</div>";
+    h += '<div class="pfad-titel"><h2>Levels · Ich kann</h2></div><ul class="punkt-liste">';
+    lg.levels.forEach(function (lv, i) {
+      h += '<li><a class="punkt-karte ' + lg.farbe + '" href="#/level/' + lv.id + '"><span class="nr" aria-hidden="true">' + (i + 1) + '</span><span class="name">' + esc(lv.name) + '</span><span class="pfeil" aria-hidden="true">›</span></a></li>';
+    });
+    h += "</ul>";
+    if (lg.id === "academy") h += '<a class="parcours-link" href="#/level/rookie"><span>Academy Rookie · Ich kann</span><span aria-hidden="true">›</span></a>';
+    if ((w.weiss && w.weiss.length) || (w.entdecke && w.entdecke.length)) {
+      h += '<div class="pfad-titel"><h2>Entdecken und Wissen</h2></div><div class="pfad-knoepfe">';
+      if (w.weiss && w.weiss.length) h += '<a class="pfad-knopf ' + lg.farbe + '" href="#/pfad/' + w.id + '/weiss"><strong>Ich weiss</strong><small>' + w.weiss.length + " Themen</small></a>";
+      if (w.entdecke && w.entdecke.length) h += '<a class="pfad-knopf ' + lg.farbe + '" href="#/pfad/' + w.id + '/entdecke"><strong>Ich entdecke</strong><small>' + w.entdecke.length + " Skills</small></a>";
+      h += "</div>";
+    }
+    if (lg.info) h += '<p class="info-box">' + esc(lg.info) + "</p>";
+    return h;
+  }
+
+  /* ---------- Offizielle Seite / Videos ---------- */
+  function offiziellLink(url, text) {
+    if (!url || !/^https:\/\//.test(url)) return "";
+    return '<p class="offiziell-link"><a href="' + esc(url) + '" target="_blank" rel="noopener"><span aria-hidden="true">↗ </span>' + esc(text) + ' <small>(Swiss Snowsports, öffnet neuen Tab)</small></a></p>';
+  }
+  function videoBox(p) {
+    var vids = (p.videos || []).filter(function (v) { return /^https:\/\//.test(v.url); });
+    if (!vids.length) return "";
+    var h = '<div class="video-box">';
+    vids.forEach(function (v) {
+      h += '<a class="video-link" href="' + esc(v.url) + '" target="_blank" rel="noopener"><span class="video-symbol" aria-hidden="true">▶</span><span class="video-text"><strong>Lernvideo ansehen</strong><small>' + esc(v.titel || p.name) + " · Quelle: " + esc(v.quelle || "Swiss Snowsports") + "</small></span></a>";
+    });
+    h += '<p class="video-offline"' + (navigator.onLine ? " hidden" : "") + ">Hinweis: Für Lernvideos brauchst du eine Internetverbindung.</p>";
+    return h + "</div>";
+  }
+
   /* ---------- League: Entdecken und Wissen ---------- */
   function leagueSeite(id) {
     var lg = D.leagues.filter(function (x) { return x.id === id; })[0];
@@ -107,6 +153,7 @@
     });
     if (lg.id === "academy") h += '<li><a class="parcours-link" href="#/level/rookie"><span>Academy Rookie · Ich kann</span><span aria-hidden="true">›</span></a></li>';
     h += "</ul>";
+    h += offiziellLink(lg.offiziell, "Offizielle Seite «Entdecken & Wissen» ansehen");
     return h;
   }
 
@@ -142,6 +189,7 @@
     var pc = (lg.parcours || []).filter(function (x) { return x.level === lv.id; })[0];
     if (pc) h += '<a class="parcours-link" href="#/parcours/' + pc.id + '"><span>' + esc(pc.name) + ": " + esc(pc.titel) + '</span><span aria-hidden="true">›</span></a>';
     if (lg.info) h += '<p class="info-box">' + esc(lg.info) + "</p>";
+    if (lv.offiziell && lv.punkte.some(function (x) { return !(x.videos && x.videos.length); })) h += offiziellLink(lv.offiziell, "Offizielle Seite zu diesem Level ansehen");
     return h;
   }
 
@@ -154,6 +202,7 @@
     h += punktListe(lg[pfad], lg.farbe);
     var anderer = pfad === "weiss" ? "entdecke" : "weiss";
     if (lg[anderer] && lg[anderer].length) h += '<a class="parcours-link" href="#/pfad/' + lg.id + "/" + anderer + '"><span>' + (anderer === "weiss" ? "Ich weiss" : "Ich entdecke") + '</span><span aria-hidden="true">›</span></a>';
+    h += offiziellLink(lg.offiziell, "Offizielle Seite «Entdecken & Wissen» ansehen");
     return h;
   }
 
@@ -178,6 +227,7 @@
     }
     var h = krumen(teile);
     h += '<div class="punkt-kopf ' + farbe + '"><p class="pfad-name">' + esc(p.ort) + " · " + esc(p.pfad) + " · " + p.nr + " von " + p.gruppe.length + "</p><h1>" + esc(p.name) + "</h1></div>";
+    h += videoBox(p);
 
     if (!hatInhalt(p)) {
       h += '<div class="folgt-box"><p><strong>Die Inhalte zu diesem Punkt folgen noch.</strong> Deine Ideen und Wünsche für diesen Punkt kannst du unten gleich eintragen.</p></div>';
@@ -406,6 +456,7 @@
     var query = hash.indexOf("?") >= 0 ? new URLSearchParams(hash.split("?")[1]) : new URLSearchParams();
     var html, titel = D.meta.titel;
     if (!teile.length) { html = startSeite(); }
+    else if (teile[0] === "bereich") { html = bereichSeite(teile[1]); }
     else if (teile[0] === "league") { html = leagueSeite(teile[1]); }
     else if (teile[0] === "level") { html = levelSeite(teile[1]); }
     else if (teile[0] === "pfad") { html = pfadSeite(teile[1], teile[2]); }
@@ -420,6 +471,7 @@
     var zurueck = document.getElementById("zurueck");
     zurueck.hidden = !teile.length;
     zurueck.href = zurueckZiel(teile);
+    leisteAktualisieren(teile);
 
     var h1 = APP.querySelector("h1");
     document.title = (h1 ? h1.textContent + " · " : "") + titel + " · Testversion";
@@ -468,9 +520,95 @@
     return "#/";
   }
 
+  /* ---------- Feste League-Leiste mit Übersicht ---------- */
+  var LEISTE = document.getElementById("league-leiste");
+  var UEB_KNOPF = document.getElementById("uebersicht-knopf");
+  var UEB = document.getElementById("league-uebersicht");
+  function lgId(id) { return D.leagues.filter(function (x) { return x.id === id; })[0] || null; }
+  function leagueVonRoute(teile) {
+    var lg = null, ort = "", aktuell = null;
+    if (teile[0] === "bereich" || teile[0] === "league") { lg = lgId(teile[1]); aktuell = "#/" + teile[0] + "/" + teile[1]; ort = teile[0] === "league" ? "Entdecken und Wissen" : "Übersicht"; }
+    else if (teile[0] === "pfad") { lg = lgId(teile[1]); aktuell = "#/pfad/" + teile[1] + "/" + teile[2]; ort = teile[2] === "weiss" ? "Ich weiss" : "Ich entdecke"; }
+    else if (teile[0] === "level") {
+      D.leagues.forEach(function (l) { l.levels.forEach(function (x) { if (x.id === teile[1]) { lg = l; ort = (x.name !== l.name ? x.name + " · " : "") + "Ich kann"; } }); });
+      aktuell = "#/level/" + teile[1];
+    } else if (teile[0] === "punkt") {
+      var p = IDX[teile[1]];
+      if (p) {
+        lg = p.league; aktuell = "#/punkt/" + p.id;
+        ort = (p.level ? (p.level.name !== lg.name ? p.level.name + " · " : "") + "Ich kann" : p.pfad) + " · " + p.name;
+      }
+    } else if (teile[0] === "parcours") {
+      D.leagues.forEach(function (l) { (l.parcours || []).forEach(function (x) { if (x.id === teile[1]) { lg = l; ort = (x.levelObj ? x.levelObj.name + " · " : "") + x.name; } }); });
+      aktuell = "#/parcours/" + teile[1];
+    }
+    return { lg: lg, ort: ort, aktuell: aktuell };
+  }
+  function uebersichtHtml(lg, aktuell) {
+    var w = lg._wissen;
+    function a(href, text) {
+      var ist = href === aktuell;
+      return '<a href="' + href + '"' + (ist ? ' aria-current="page"' : "") + ">" + esc(text) + (ist ? '<span class="hier">du bist hier</span>' : "") + "</a>";
+    }
+    var h = '<div class="ueb-kopf"><strong>' + esc(lg.name) + ': ganze League</strong><button type="button" class="ueb-zu" id="ueb-zu" aria-label="Übersicht schliessen">✕</button></div><div class="ueb-inhalt">';
+    lg.levels.forEach(function (lv) {
+      h += '<div class="ueb-gruppe"><p class="ueb-titel">' + a("#/level/" + lv.id, (lv.name !== lg.name ? lv.name + " · " : "") + "Ich kann") + "</p><ol>";
+      lv.punkte.forEach(function (p) { h += "<li>" + a("#/punkt/" + p.id, p.name) + "</li>"; });
+      h += "</ol>";
+      (lg.parcours || []).filter(function (x) { return x.level === lv.id; }).forEach(function (pc) { h += '<p class="ueb-extra">' + a("#/parcours/" + pc.id, pc.name) + "</p>"; });
+      h += "</div>";
+    });
+    if (lg.id === "rookie") h += '<div class="ueb-gruppe"><p class="ueb-titel">' + a("#/league/academy", "Swiss Snow Academy · Entdecken und Wissen") + "</p></div>";
+    [["weiss", "Ich weiss"], ["entdecke", "Ich entdecke"]].forEach(function (pair) {
+      var arr = w[pair[0]] || [];
+      if (!arr.length) return;
+      h += '<div class="ueb-gruppe"><p class="ueb-titel">' + a("#/pfad/" + w.id + "/" + pair[0], pair[1] + (w !== lg ? " (" + w.name + ")" : "")) + "</p><ol>";
+      arr.forEach(function (p) { h += "<li>" + a("#/punkt/" + p.id, p.name) + "</li>"; });
+      h += "</ol></div>";
+    });
+    if (lg.id === "academy") h += '<div class="ueb-gruppe"><p class="ueb-titel">' + a("#/level/rookie", "Academy Rookie · Ich kann") + "</p></div>";
+    return h + "</div>";
+  }
+  function hoeheSetzen() {
+    var oben = document.getElementById("oben");
+    if (oben) document.documentElement.style.setProperty("--oben-h", oben.offsetHeight + "px");
+  }
+  function uebersichtSetzen(offen) {
+    UEB.hidden = !offen;
+    UEB_KNOPF.setAttribute("aria-expanded", offen ? "true" : "false");
+  }
+  function leisteAktualisieren(teile) {
+    var s = leagueVonRoute(teile);
+    document.body.className = document.body.className.replace(/\s*league-\w+/g, "");
+    uebersichtSetzen(false);
+    var home = document.querySelector(".home-knopf");
+    if (!teile.length) home.setAttribute("aria-current", "page"); else home.removeAttribute("aria-current");
+    if (!s.lg) { LEISTE.hidden = true; hoeheSetzen(); return; }
+    var lg = s.lg;
+    document.body.classList.add("league-" + lg.farbe);
+    LEISTE.hidden = false;
+    LEISTE.className = "league-leiste " + lg.farbe;
+    document.getElementById("standort").innerHTML = "<strong>" + esc(lg.name) + "</strong>" + (s.ort ? '<span class="standort-ort">' + esc(s.ort) + "</span>" : "");
+    UEB.innerHTML = uebersichtHtml(lg, s.aktuell);
+    var zu = document.getElementById("ueb-zu");
+    if (zu) zu.addEventListener("click", function () { uebersichtSetzen(false); UEB_KNOPF.focus(); });
+    hoeheSetzen();
+  }
+  UEB_KNOPF.addEventListener("click", function () { uebersichtSetzen(UEB.hidden); });
+  UEB.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a") : null;
+    if (!a) return;
+    uebersichtSetzen(false);
+    if (a.getAttribute("href") === location.hash) window.scrollTo(0, 0);
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !UEB.hidden) { uebersichtSetzen(false); UEB_KNOPF.focus(); } });
+  window.addEventListener("resize", hoeheSetzen);
+
   /* ---------- Netz / Updates ---------- */
   function netzAnzeigen() {
     document.getElementById("netz-hinweis").hidden = navigator.onLine;
+    document.querySelectorAll(".video-offline").forEach(function (x) { x.hidden = navigator.onLine; });
+    hoeheSetzen();
   }
   window.addEventListener("online", function () {
     netzAnzeigen();

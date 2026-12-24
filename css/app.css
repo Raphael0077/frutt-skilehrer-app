@@ -266,3 +266,91 @@ h1, h2, .kachel span, .krumen { overflow-wrap: break-word; }
 .fehler-liste strong, .stufen-liste strong { display: block; }
 .fehler-liste span, .stufen-liste span { display: block; }
 .stufen-tipp { margin: 10px 0 0; }
+
+/* ===== 0.3.0: fester Kopf mit League-Leiste, Home, Bereichs-Knöpfe, Lernvideos ===== */
+.oben { position: sticky; top: 0; z-index: 20; }
+.oben .kopf { position: static; }
+html { scroll-padding-top: calc(var(--oben-h, 60px) + 8px); }
+[id] { scroll-margin-top: calc(var(--oben-h, 60px) + 8px); }
+.home-knopf[aria-current="page"] { background: rgba(255,255,255,.32); }
+
+body.league-kids .kopf { background: var(--kids); color: #17300a; }
+body.league-blue .kopf { background: var(--blue); }
+body.league-red .kopf { background: var(--red); }
+body.league-academy .kopf { background: var(--academy); }
+body.league-kids .kopf .zurueck, body.league-kids .kopf .kopf-knopf:not(.notfall-knopf) { background: rgba(0,0,0,.10); color: #17300a; }
+body.league-kids .kopf .marke-symbol path:first-child { fill: #17300a; }
+body.league-kids .kopf .marke-symbol path:last-child { fill: #eef7e4; }
+body.league-kids .kopf .home-knopf[aria-current="page"] { background: rgba(0,0,0,.2); }
+
+.league-leiste { border-top: 1px solid rgba(255,255,255,.25); box-shadow: 0 2px 6px rgba(0,0,0,.18); color: #fff; position: relative; }
+.league-leiste.kids { background: var(--kids); color: #17300a; border-top-color: rgba(0,0,0,.12); }
+.league-leiste.blue { background: var(--blue); }
+.league-leiste.red { background: var(--red); }
+.league-leiste.academy { background: var(--academy); }
+.league-leiste-innen { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 8px; padding: 5px 12px; min-height: 46px; }
+.standort { margin: 0; flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.2; }
+.standort strong { font-size: 15px; }
+.standort-ort { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.uebersicht-knopf { flex: none; display: flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 12px; border-radius: 10px; border: 2px solid currentColor; background: rgba(255,255,255,.16); color: inherit; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.league-leiste.kids .uebersicht-knopf { background: rgba(255,255,255,.45); }
+.uebersicht-knopf[aria-expanded="true"] .uk-pfeil { transform: rotate(180deg); }
+.uk-pfeil { display: inline-block; }
+
+.league-uebersicht { position: absolute; left: 0; right: 0; top: 100%; background: var(--karte); color: var(--text); box-shadow: 0 8px 18px rgba(0,0,0,.25); max-height: calc(100vh - var(--oben-h, 110px) - 12px); max-height: calc(100dvh - var(--oben-h, 110px) - 12px); overflow-y: auto; border-bottom: 4px solid var(--blue); }
+.league-leiste.kids .league-uebersicht { border-bottom-color: var(--kids); }
+.league-leiste.red .league-uebersicht { border-bottom-color: var(--red); }
+.league-leiste.academy .league-uebersicht { border-bottom-color: var(--academy); }
+.ueb-kopf { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 10px 14px 4px; font-size: 18px; }
+.ueb-zu { width: 42px; height: 42px; border-radius: 10px; border: 2px solid var(--rand); background: #fff; font-size: 18px; cursor: pointer; }
+.ueb-inhalt { max-width: 1100px; margin: 0 auto; padding: 4px 14px 16px; display: grid; grid-template-columns: 1fr; gap: 6px 22px; }
+.ueb-gruppe { border-top: 1px solid #e3e7eb; padding-top: 6px; }
+.ueb-titel { margin: 0 0 2px; font-weight: 800; }
+.ueb-gruppe ol { margin: 0; padding-left: 26px; }
+.ueb-gruppe li { margin: 0; }
+.ueb-gruppe a, .ueb-extra a { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 36px; padding: 2px 6px; color: var(--text); text-decoration: none; border-radius: 8px; }
+.ueb-titel a { color: var(--blue-dunkel); }
+.ueb-gruppe a[aria-current="page"] { background: #fff3c4; font-weight: 800; outline: 2px solid #e0b000; }
+.ueb-extra { margin: 2px 0 0; font-size: 16px; }
+.hier { font-size: 12px; font-weight: 700; color: #5c4500; background: #ffe58a; border-radius: 999px; padding: 1px 8px; }
+
+/* Start: Bereichs-Knöpfe */
+.bereich-knoepfe { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 20px; }
+.bereich-knopf { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 68px; padding: 12px 18px; border-radius: var(--radius); color: #fff; text-decoration: none; font-size: 22px; font-weight: 800; box-shadow: var(--schatten); border: 2px solid rgba(0,0,0,.10); }
+.bereich-knopf small { display: block; font-size: 14px; font-weight: 600; opacity: .95; }
+.bereich-knopf .pfeil { font-size: 30px; line-height: 1; opacity: .85; }
+.bereich-knopf.kids { background: var(--kids); color: #17300a; }
+.bereich-knopf.blue { background: var(--blue); }
+.bereich-knopf.red { background: var(--red); }
+.bereich-knopf.academy { background: var(--academy); }
+.start-zwischen { font-size: 20px; margin: 0 2px 10px; color: var(--text-leise); }
+
+/* Lernvideo und offizielle Seite */
+.video-box { margin: -4px 0 14px; }
+.video-link { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 10px 14px; border-radius: 14px; background: #fff; border: 2px solid #c62828; color: var(--text); text-decoration: none; box-shadow: var(--schatten); }
+.video-symbol { flex: none; width: 42px; height: 42px; border-radius: 50%; background: #c62828; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 18px; padding-left: 3px; }
+.video-text { display: flex; flex-direction: column; min-width: 0; }
+.video-text strong { font-size: 19px; color: #a31d1d; }
+.video-text small { font-size: 14px; color: var(--text-leise); overflow-wrap: break-word; }
+.video-offline { margin: 6px 2px 0; font-size: 15px; font-weight: 600; color: #5c4500; background: #fff3cd; border-radius: 8px; padding: 6px 10px; }
+.offiziell-link { margin: 18px 2px 0; }
+.offiziell-link a { font-weight: 700; }
+.offiziell-link small { font-weight: 400; color: var(--text-leise); }
+
+@media (min-width: 800px) {
+  .bereich-knoepfe { grid-template-columns: repeat(5, 1fr); }
+  .bereich-knopf { flex-direction: column; justify-content: center; text-align: center; min-height: 110px; font-size: 19px; }
+  .bereich-knopf .pfeil { display: none; }
+  .ueb-inhalt { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 560px) {
+  .kopf-innen { gap: 6px; padding: 6px 8px; }
+  .kopf-nav { gap: 4px; }
+  .kopf-knopf { padding: 0 9px; }
+  .zurueck { width: 42px; }
+  .marke-symbol { width: 28px; height: 28px; }
+}
+@media (max-width: 380px) {
+  .uebersicht-knopf span:first-child { font-size: 14px; }
+  .marke-text strong { font-size: 15px; }
+}
