@@ -67,14 +67,7 @@
 
   /* ---------- Start ---------- */
   function startSeite() {
-    var h = '<div class="start-kopf"><h1>League-Übersicht</h1><p class="lead">Wähle einen Bereich oder tippe direkt auf ein Level.</p></div>';
-    h += '<nav class="bereich-knoepfe" aria-label="Bereiche">';
-    D.leagues.forEach(function (lg) {
-      var ziel = lg.id === "kids" || lg.id === "rookie" ? "#/level/" + lg.levels[0].id : "#/bereich/" + lg.id;
-      h += '<a class="bereich-knopf ' + lg.farbe + '" href="' + ziel + '"><span>' + esc(lg.name) + (lg.untertitel ? "<small>" + esc(lg.untertitel) + "</small>" : "") + '</span><span class="pfeil" aria-hidden="true">›</span></a>';
-    });
-    h += "</nav>";
-    h += '<h2 class="start-zwischen">Alle Levels</h2><div class="uebersicht">';
+    var h = '<div class="start-kopf"><h1>League-Übersicht</h1><p class="lead">Tippe auf ein Level («Ich kann») oder auf «Ich weiss» bzw. «Ich entdecke».</p></div><div class="uebersicht">';
     D.leagues.forEach(function (lg) {
       var w = lg._wissen;
       var hatWissen = (w.weiss && w.weiss.length) || (w.entdecke && w.entdecke.length);
@@ -83,39 +76,20 @@
       h += '<div class="league-raster' + (hatWissen ? "" : " ohne-wissen") + '"><div class="level-spalte">';
       lg.levels.forEach(function (lv) {
         var label = lv.kurz ? lv.kurz : lv.name;
-        h += '<a class="kachel" href="#/level/' + lv.id + '"><span>' + esc(label) + '</span><span class="pfeil" aria-hidden="true">›</span></a>';
+        h += '<a class="kachel level-kachel" href="#/level/' + lv.id + '"><span class="kachel-text"><span>' + esc(label) + '</span><small class="kann-marke">Ich kann</small></span><span class="pfeil" aria-hidden="true">›</span></a>';
       });
       h += "</div>";
       if (hatWissen) {
-        h += '<a class="kachel wissen" href="#/league/' + w.id + '"><span>Entdecken<br>und Wissen</span><small>' + esc(w.name) + "</small></a>";
+        h += '<div class="wissen-spalte">';
+        [["weiss", "Ich weiss"], ["entdecke", "Ich entdecke"]].forEach(function (pair) {
+          if (w[pair[0]] && w[pair[0]].length) h += '<a class="kachel wissen" href="#/pfad/' + w.id + '/' + pair[0] + '"><span>' + pair[1] + '</span><small>' + w[pair[0]].length + (pair[0] === "weiss" ? " Themen" : " Skills") + (w !== lg ? "<br>" + esc(w.name) : "") + "</small></a>";
+        });
+        h += "</div>";
       }
       h += "</div></section>";
     });
     h += "</div>";
     h += '<div class="start-extra"><a class="extra-knopf" href="#/suche">Suche</a><a class="extra-knopf notfall" href="#/notfall">Notfall-Nummern</a></div>';
-    return h;
-  }
-
-  /* ---------- Bereich: Übersicht einer League ---------- */
-  function bereichSeite(id) {
-    var lg = D.leagues.filter(function (x) { return x.id === id; })[0];
-    if (!lg) return nichtGefunden();
-    var w = lg._wissen;
-    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: lg.name }]);
-    h += '<div class="level-banner ' + lg.farbe + '"><p class="league-name">Bereich</p><h1>' + esc(lg.name) + "</h1>" + (lg.untertitel ? "<p>" + esc(lg.untertitel) + "</p>" : "") + "</div>";
-    h += '<div class="pfad-titel"><h2>Levels · Ich kann</h2></div><ul class="punkt-liste">';
-    lg.levels.forEach(function (lv, i) {
-      h += '<li><a class="punkt-karte ' + lg.farbe + '" href="#/level/' + lv.id + '"><span class="nr" aria-hidden="true">' + (i + 1) + '</span><span class="name">' + esc(lv.name) + '</span><span class="pfeil" aria-hidden="true">›</span></a></li>';
-    });
-    h += "</ul>";
-    if (lg.id === "academy") h += '<a class="parcours-link" href="#/level/rookie"><span>Academy Rookie · Ich kann</span><span aria-hidden="true">›</span></a>';
-    if ((w.weiss && w.weiss.length) || (w.entdecke && w.entdecke.length)) {
-      h += '<div class="pfad-titel"><h2>Entdecken und Wissen</h2></div><div class="pfad-knoepfe">';
-      if (w.weiss && w.weiss.length) h += '<a class="pfad-knopf ' + lg.farbe + '" href="#/pfad/' + w.id + '/weiss"><strong>Ich weiss</strong><small>' + w.weiss.length + " Themen</small></a>";
-      if (w.entdecke && w.entdecke.length) h += '<a class="pfad-knopf ' + lg.farbe + '" href="#/pfad/' + w.id + '/entdecke"><strong>Ich entdecke</strong><small>' + w.entdecke.length + " Skills</small></a>";
-      h += "</div>";
-    }
-    if (lg.info) h += '<p class="info-box">' + esc(lg.info) + "</p>";
     return h;
   }
 
@@ -197,7 +171,7 @@
     var lg = D.leagues.filter(function (x) { return x.id === lid; })[0];
     if (!lg || (pfad !== "weiss" && pfad !== "entdecke") || !lg[pfad]) return nichtGefunden();
     var name = pfad === "weiss" ? "Ich weiss" : "Ich entdecke";
-    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: lg.name, href: "#/league/" + lg.id }, { name: name }]);
+    var h = krumen([{ name: "Übersicht", href: "#/" }, { name: lg.name }, { name: name }]);
     h += '<div class="level-banner ' + lg.farbe + '"><p class="league-name">' + esc(lg.name) + "</p><h1>" + name + "</h1></div>";
     h += punktListe(lg[pfad], lg.farbe);
     var anderer = pfad === "weiss" ? "entdecke" : "weiss";
@@ -222,8 +196,8 @@
       teile.push({ name: p.level.name, href: "#/level/" + p.level.id });
       teile.push({ name: "Ich kann" });
     } else {
-      teile.push({ name: lg.name, href: "#/league/" + lg.id });
-      teile.push({ name: p.pfad });
+      teile.push({ name: lg.name });
+      teile.push({ name: p.pfad, href: "#/pfad/" + lg.id + "/" + (p.pfad === "Ich weiss" ? "weiss" : "entdecke") });
     }
     var h = krumen(teile);
     h += '<div class="punkt-kopf ' + farbe + '"><p class="pfad-name">' + esc(p.ort) + " · " + esc(p.pfad) + " · " + p.nr + " von " + p.gruppe.length + "</p><h1>" + esc(p.name) + "</h1></div>";
@@ -456,8 +430,12 @@
     var query = hash.indexOf("?") >= 0 ? new URLSearchParams(hash.split("?")[1]) : new URLSearchParams();
     var html, titel = D.meta.titel;
     if (!teile.length) { html = startSeite(); }
-    else if (teile[0] === "bereich") { html = bereichSeite(teile[1]); }
-    else if (teile[0] === "league") { html = leagueSeite(teile[1]); }
+    else if (teile[0] === "league") {
+      var zl = D.leagues.filter(function (x) { return x.id === teile[1]; })[0];
+      if (zl && zl.wissenVon) zl = lgId(zl.wissenVon);
+      location.replace(zl ? "#/pfad/" + zl.id + "/" + (zl.weiss && zl.weiss.length ? "weiss" : "entdecke") : "#/");
+      return;
+    }
     else if (teile[0] === "level") { html = levelSeite(teile[1]); }
     else if (teile[0] === "pfad") { html = pfadSeite(teile[1], teile[2]); }
     else if (teile[0] === "punkt") { html = punktSeite(teile[1]); }
@@ -516,7 +494,7 @@
       D.leagues.forEach(function (lg) { (lg.parcours || []).forEach(function (x) { if (x.id === teile[1]) ziel = "#/level/" + x.level; }); });
       return ziel;
     }
-    if (teile[0] === "pfad") return "#/league/" + teile[1];
+    if (teile[0] === "pfad") return "#/";
     return "#/";
   }
 
@@ -527,8 +505,8 @@
   function lgId(id) { return D.leagues.filter(function (x) { return x.id === id; })[0] || null; }
   function leagueVonRoute(teile) {
     var lg = null, ort = "", aktuell = null;
-    if (teile[0] === "bereich" || teile[0] === "league") { lg = lgId(teile[1]); aktuell = "#/" + teile[0] + "/" + teile[1]; ort = teile[0] === "league" ? "Entdecken und Wissen" : "Übersicht"; }
-    else if (teile[0] === "pfad") { lg = lgId(teile[1]); aktuell = "#/pfad/" + teile[1] + "/" + teile[2]; ort = teile[2] === "weiss" ? "Ich weiss" : "Ich entdecke"; }
+
+    if (teile[0] === "pfad") { lg = lgId(teile[1]); aktuell = "#/pfad/" + teile[1] + "/" + teile[2]; ort = teile[2] === "weiss" ? "Ich weiss" : "Ich entdecke"; }
     else if (teile[0] === "level") {
       D.leagues.forEach(function (l) { l.levels.forEach(function (x) { if (x.id === teile[1]) { lg = l; ort = (x.name !== l.name ? x.name + " · " : "") + "Ich kann"; } }); });
       aktuell = "#/level/" + teile[1];
@@ -558,7 +536,7 @@
       (lg.parcours || []).filter(function (x) { return x.level === lv.id; }).forEach(function (pc) { h += '<p class="ueb-extra">' + a("#/parcours/" + pc.id, pc.name) + "</p>"; });
       h += "</div>";
     });
-    if (lg.id === "rookie") h += '<div class="ueb-gruppe"><p class="ueb-titel">' + a("#/league/academy", "Swiss Snow Academy · Entdecken und Wissen") + "</p></div>";
+    if (lg.id === "rookie") h += '<div class="ueb-gruppe"><p class="ueb-titel">' + a("#/pfad/academy/weiss", "Swiss Snow Academy · Ich weiss") + " · " + a("#/pfad/academy/entdecke", "Ich entdecke") + "</p></div>";
     [["weiss", "Ich weiss"], ["entdecke", "Ich entdecke"]].forEach(function (pair) {
       var arr = w[pair[0]] || [];
       if (!arr.length) return;

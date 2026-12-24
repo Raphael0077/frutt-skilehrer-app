@@ -354,3 +354,9 @@ body.league-kids .kopf .home-knopf[aria-current="page"] { background: rgba(0,0,0
   .uebersicht-knopf span:first-child { font-size: 14px; }
   .marke-text strong { font-size: 15px; }
 }
+
+/* ===== 0.3.1: Startseite ohne Bereichsknöpfe, «Ich weiss» / «Ich entdecke» getrennt, Level als «Ich kann» ===== */
+.kachel.level-kachel .kachel-text { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
+.kann-marke { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: .02em; color: var(--blue-dunkel); background: #e3edf7; border-radius: 999px; padding: 1px 10px; }
+.wissen-spalte { display: flex; flex-direction: column; gap: 8px; }
+.wissen-spalte .kachel.wissen { flex: 1 1 0; min-height: 58px; }
