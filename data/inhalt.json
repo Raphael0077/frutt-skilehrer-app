@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.2.1-test",
+  "appVersion": "0.3.0-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -86,7 +86,14 @@
         }
        ],
        "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) üben. Den leichten Aufstieg neben dem Zauberteppich Fruttli-Land als kleine «Aufstiegs-Treppe» nutzen – mit Teppich als griffiger Hilfe.",
-       "sicherheit": "Immer ohne Skistöcke unterrichten; ausreichend Platz zwischen den Kindern einplanen, damit niemand auf fremde Ski tritt."
+       "sicherheit": "Immer ohne Skistöcke unterrichten; ausreichend Platz zwischen den Kindern einplanen, damit niemand auf fremde Ski tritt.",
+       "videos": [
+        {
+         "titel": "Gehen, Aufsteigen, Wenden",
+         "url": "https://www.youtube.com/watch?v=Qop6nh1BQds",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "kids-2",
@@ -123,7 +130,14 @@
         }
        ],
        "frutt": "Im Fruttli-Land (Vogelbüel) einen leicht geneigten Bereich mit flachem Auslauf wählen. Der Zauberteppich Fruttli-Land und der Kinderlift Fruttli-Land bringen die Kinder ohne langes Aufsteigen zurück.",
-       "sicherheit": "Absolut sicheres, flach auslaufendes Gelände (ideal mit leichtem Gegenhang) wählen, damit auch ohne perfektes Bremsen nichts passiert."
+       "sicherheit": "Absolut sicheres, flach auslaufendes Gelände (ideal mit leichtem Gegenhang) wählen, damit auch ohne perfektes Bremsen nichts passiert.",
+       "videos": [
+        {
+         "titel": "Falllinienfahren parallel und bremsen",
+         "url": "https://www.youtube.com/watch?v=ElbgmcikbXk",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "kids-3",
@@ -160,9 +174,17 @@
         }
        ],
        "frutt": "Im Fruttli-Land (Vogelbüel) eine breite, sanft gebogene Gasse anlegen, die im flachen Auslauf endet. Rückweg mit dem Zauberteppich oder dem Kinderlift Fruttli-Land.",
-       "sicherheit": "Beide Richtungen (links und rechts) gleichmässig üben; Lernhilfen wie Reifen, Teppiche oder breite Hütchen-Gassen gezielt einsetzen."
+       "sicherheit": "Beide Richtungen (links und rechts) gleichmässig üben; Lernhilfen wie Reifen, Teppiche oder breite Hütchen-Gassen gezielt einsetzen.",
+       "videos": [
+        {
+         "titel": "Richtungsänderungen aus Falllinie",
+         "url": "https://www.youtube.com/watch?v=G2P3miBfETw",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/kids-village/ich-kann"
     }
    ],
    "weiss": [
@@ -605,7 +627,8 @@
      "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) üben, abseits der Spur von Zauberteppich und Kinderlift, damit niemand im Weg sitzt.",
      "sicherheit": "Hinfallen von Anfang an als etwas völlig Normales und Lustiges vermitteln – nimmt Angst und fördert Eigenständigkeit."
     }
-   ]
+   ],
+   "offiziell": "https://swiss-snow-league.ch/league/ski/kids-village/wissen-entdecken"
   },
   {
    "id": "blue",
@@ -651,7 +674,14 @@
         }
        ],
        "frutt": "Im Fruttli-Land (Vogelbüel) am leicht steigenden Rand neben dem Zauberteppich kurze Aufstiegsstrecken markieren. Wer oben ist, fährt über die leichte Abfahrt zurück oder nimmt den Zauberteppich.",
-       "sicherheit": "Aufstiege kurz und motivierend halten (max. 10–15 m), damit die Kinder nicht ermüden. Genügend Seitenabstand lassen, falls ein Kind abrutscht."
+       "sicherheit": "Aufstiege kurz und motivierend halten (max. 10–15 m), damit die Kinder nicht ermüden. Genügend Seitenabstand lassen, falls ein Kind abrutscht.",
+       "videos": [
+        {
+         "titel": "Aufsteigen mit Scher- und Treppenschritten",
+         "url": "https://www.youtube.com/watch?v=wcxOZeY9QV8",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "blue-prince-2",
@@ -688,7 +718,14 @@
         }
        ],
        "frutt": "Im Fruttli-Land die flache bis leicht abfallende Zone mit Auslauf für die Pizza-Ampel und das Zielbremsen nutzen; Start vom Teppich, Rückweg über den Zauberteppich.",
-       "sicherheit": "Ohne Skistöcke arbeiten. Falls kein flaches Startgelände vorhanden ist, einen Teppich als sichere Startfläche nutzen. Auslaufzone immer freihalten."
+       "sicherheit": "Ohne Skistöcke arbeiten. Falls kein flaches Startgelände vorhanden ist, einen Teppich als sichere Startfläche nutzen. Auslaufzone immer freihalten.",
+       "videos": [
+        {
+         "titel": "Gleiten und Bremsen im Pflug",
+         "url": "https://www.youtube.com/watch?v=K95pQjpavdI",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "blue-prince-3",
@@ -725,9 +762,17 @@
         }
        ],
        "frutt": "Auf der Piste 17 Vogelbüel (blau) mit dem Skilift Vogelbüel lassen sich Pflugdrehen gut wiederholen; breite, übersichtliche Abschnitte wählen, Einstieg im unteren, flacheren Teil.",
-       "sicherheit": "Piste muss leicht, übersichtlich und kompakt präpariert sein. Genügend seitlichen Raum nutzen, damit die Schwünge rund ausgefahren werden können."
+       "sicherheit": "Piste muss leicht, übersichtlich und kompakt präpariert sein. Genügend seitlichen Raum nutzen, damit die Schwünge rund ausgefahren werden können.",
+       "videos": [
+        {
+         "titel": "Pflugdrehen",
+         "url": "https://www.youtube.com/watch?v=tDdY5pDvVss",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/blue-league/prince-princess"
     },
     {
      "id": "blue-king",
@@ -768,7 +813,14 @@
         }
        ],
        "frutt": "Auf der Piste 17 Vogelbüel (blau) eine leicht abfallende Querlinie am Pistenrand ziehen, die im flachen Bereich ausläuft; Rückweg mit dem Skilift Vogelbüel. Bei wenig Betrieb auch die breiten Abschnitte der Piste 11 Erzegg.",
-       "sicherheit": "Beide Richtungen (links und rechts schrägfahren) konsequent gleich oft üben. Beim Queren der Piste immer zuerst nach oben schauen (FIS-Regeln)."
+       "sicherheit": "Beide Richtungen (links und rechts schrägfahren) konsequent gleich oft üben. Beim Queren der Piste immer zuerst nach oben schauen (FIS-Regeln).",
+       "videos": [
+        {
+         "titel": "Schrägfahren",
+         "url": "https://www.youtube.com/watch?v=En3EzldkqNI",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "blue-king-2",
@@ -805,7 +857,14 @@
         }
        ],
        "frutt": "Kleine natürliche Wellen, Geländekanten oder Pistenränder an der Piste 17 Vogelbüel nutzen. Grössere Sprünge und Park-Elemente erst nach gemeinsamer Besichtigung und nur, wenn sie für die Gruppe geeignet sind.",
-       "sicherheit": "Elemente vorab gemeinsam besichtigen, einzeln auf Handzeichen starten lassen und Landezone/Auslauf immer vollständig freihalten."
+       "sicherheit": "Elemente vorab gemeinsam besichtigen, einzeln auf Handzeichen starten lassen und Landezone/Auslauf immer vollständig freihalten.",
+       "videos": [
+        {
+         "titel": "Befahren von einfachen Wellen und Sprüngen",
+         "url": "https://www.youtube.com/watch?v=VgyGJDFZZIo",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "blue-king-3",
@@ -842,9 +901,17 @@
         }
        ],
        "frutt": "Breite Abschnitte der Piste 17 Vogelbüel (blau) eignen sich für runde Pflugschwünge; mit dem Skilift Vogelbüel sind viele Wiederholungen möglich. Für längere Abfahrten die Piste 11 Erzegg (blau) mit der Sesselbahn Erzegg.",
-       "sicherheit": "Breite, kompakte blaue Piste wählen; sowohl ohne als auch zunehmend mit Skistöcken (noch ohne Pflicht zum aktiven Stockeinsatz) üben."
+       "sicherheit": "Breite, kompakte blaue Piste wählen; sowohl ohne als auch zunehmend mit Skistöcken (noch ohne Pflicht zum aktiven Stockeinsatz) üben.",
+       "videos": [
+        {
+         "titel": "Pflugschwingen",
+         "url": "https://www.youtube.com/watch?v=oAY7iGVJDi4",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/blue-league/king-queen"
     },
     {
      "id": "blue-star",
@@ -885,7 +952,14 @@
         }
        ],
        "frutt": "Einen kompakten, mittelsteilen und ruhigen Abschnitt am Rand der Piste 17 Vogelbüel oder der Piste 11 Erzegg wählen; vorher prüfen, ob Hangneigung und Schnee passen und der Bereich wenig befahren ist.",
-       "sicherheit": "Kompakten, mittelsteilen und übersichtlichen Hangabschnitt wählen; Kinder seitlich versetzt üben lassen und immer beide Seiten (links und rechts bergwärts) trainieren."
+       "sicherheit": "Kompakten, mittelsteilen und übersichtlichen Hangabschnitt wählen; Kinder seitlich versetzt üben lassen und immer beide Seiten (links und rechts bergwärts) trainieren.",
+       "videos": [
+        {
+         "titel": "Seitrutschen",
+         "url": "https://www.youtube.com/watch?v=68nfzeL9KI0",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "blue-star-2",
@@ -922,7 +996,14 @@
         }
        ],
        "frutt": "Im flachen Bereich des Fruttli-Lands einsteigen; für den Switch-Slalom einen breiten, ruhigen und flachen Abschnitt der Piste 17 Vogelbüel am Pistenrand markieren.",
-       "sicherheit": "Absolute Priorität hat die Sicherheit: nur auf breiter, flacher, komplett freier Piste oder im Lernpark durchführen; Skilehrer sichert den Raum ab."
+       "sicherheit": "Absolute Priorität hat die Sicherheit: nur auf breiter, flacher, komplett freier Piste oder im Lernpark durchführen; Skilehrer sichert den Raum ab.",
+       "videos": [
+        {
+         "titel": "Richtungsänderungen Switch in V-Stellung",
+         "url": "https://www.youtube.com/watch?v=g1w0pOdJyM8",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "blue-star-3",
@@ -959,9 +1040,17 @@
         }
        ],
        "frutt": "Auf der Piste 11 Erzegg (blau, Sesselbahn Erzegg ab Distelboden) gibt es längere, abwechslungsreiche Abschnitte für Kolonnenfahrten mit Tricks. Alternativ die Piste 1 Bonistock – Frutt (blau) oder die Piste 17 Vogelbüel.",
-       "sicherheit": "Abwechslungsreich organisieren (Einzel-, Partner- und Kolonnenfahren) und schrittweise von leichter, breiter Piste in leicht coupiertes Gelände steigern."
+       "sicherheit": "Abwechslungsreich organisieren (Einzel-, Partner- und Kolonnenfahren) und schrittweise von leichter, breiter Piste in leicht coupiertes Gelände steigern.",
+       "videos": [
+        {
+         "titel": "Pflugschwingen mit Gleichgewichtstricks",
+         "url": "https://www.youtube.com/watch?v=M_b2pwCy1EI",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/blue-league/star"
     }
    ],
    "weiss": [
@@ -1629,7 +1718,8 @@
      "frutt": "Auf der Piste 11 Erzegg (blau) aufbauen, erreichbar mit der Sesselbahn Erzegg ab Distelboden; alternativ auf der Piste 1 Bonistock – Frutt (blau). Einen breiten, wenig befahrenen Abschnitt am Pistenrand wählen."
     }
    ],
-   "info": "Einfache / blaue Piste. Dazu Platzunterricht, Lernpark, flaches bis leicht abfallendes Gelände."
+   "info": "Einfache / blaue Piste. Dazu Platzunterricht, Lernpark, flaches bis leicht abfallendes Gelände.",
+   "offiziell": "https://swiss-snow-league.ch/league/ski/blue-league/wissen-entdecken"
   },
   {
    "id": "red",
@@ -1675,7 +1765,14 @@
         }
        ],
        "frutt": "Wellenmuldenbahn bei der Piste 17 Vogelbüel nutzen; kleine natürliche Wellen, Pistenränder oder Geländekanten am Rand der Piste 17 Vogelbüel (blau) eignen sich für den Einstieg.",
-       "sicherheit": "Wellenbahn einzeln und mit genügend Abstand befahren; vorab auf harte oder vereiste Stellen kontrollieren."
+       "sicherheit": "Wellenbahn einzeln und mit genügend Abstand befahren; vorab auf harte oder vereiste Stellen kontrollieren.",
+       "videos": [
+        {
+         "titel": "Wellen- und Muldenfahren",
+         "url": "https://www.youtube.com/watch?v=bR5tYW4NlRQ",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "red-prince-2",
@@ -1712,7 +1809,14 @@
         }
        ],
        "frutt": "Auf der Piste 17 Vogelbüel (blau) am Pistenrand einen übersichtlichen Abschnitt mit Bremslinie markieren; mit dem Skilift Vogelbüel sind viele Wiederholungen möglich.",
-       "sicherheit": "Sicherheitsabstand nach unten und zur Seite garantieren; Kinder nie direkt aufeinander zufahren und abbremsen lassen."
+       "sicherheit": "Sicherheitsabstand nach unten und zur Seite garantieren; Kinder nie direkt aufeinander zufahren und abbremsen lassen.",
+       "videos": [
+        {
+         "titel": "Bremsen parallel",
+         "url": "https://www.youtube.com/watch?v=nxXz078WPI0",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "red-prince-3",
@@ -1749,9 +1853,17 @@
         }
        ],
        "frutt": "Breite Abschnitte der Piste 17 Vogelbüel (blau) für runde Parallelschwünge; für längere Abfahrten die Piste 11 Erzegg – Distelboden (blau, Sesselbahn Erzegg ab Distelboden) oder die Piste 1 Bonistock – Melchsee-Frutt (blau).",
-       "sicherheit": "Gleichmässige, gut präparierte Piste wählen; Skistöcke gehören dazu, ihr Einsatz fliesst aber in diesem Level noch nicht in die Bewertung ein."
+       "sicherheit": "Gleichmässige, gut präparierte Piste wählen; Skistöcke gehören dazu, ihr Einsatz fliesst aber in diesem Level noch nicht in die Bewertung ein.",
+       "videos": [
+        {
+         "titel": "Parallelschwingen (gerutscht)",
+         "url": "https://www.youtube.com/watch?v=NbPqeJnHYhY",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/red-league/prince-princess"
     },
     {
      "id": "red-king",
@@ -1792,7 +1904,14 @@
         }
        ],
        "frutt": "Kompakte, leichte Abschnitte der Piste 11 Erzegg – Distelboden (blau) oder der Piste 17 Vogelbüel (blau); kurze Etappen mit Sammelplatz am Pistenrand.",
-       "sicherheit": "Kompakte, übersichtliche leichte Piste wählen; kurze Etappen fahren, damit Rhythmus und Technik sauber bleiben."
+       "sicherheit": "Kompakte, übersichtliche leichte Piste wählen; kurze Etappen fahren, damit Rhythmus und Technik sauber bleiben.",
+       "videos": [
+        {
+         "titel": "Kurzschwingen",
+         "url": "https://www.youtube.com/watch?v=yIgoJnK-_6k",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "red-king-2",
@@ -1829,7 +1948,14 @@
         }
        ],
        "frutt": "Im Fruttpark (ab Wintersaison 2026/27 im Gebiet Balmeregg) auf der Small Line mit kleinen Kickern beginnen; Parköffnungsstatus vorher prüfen und die SKUS-Parkregeln wiederholen.",
-       "sicherheit": "Vorab immer Besichtigungslauf durchführen, Absprung und Landung auf Zustand prüfen, einzeln mit klarem Startsignal springen lassen."
+       "sicherheit": "Vorab immer Besichtigungslauf durchführen, Absprung und Landung auf Zustand prüfen, einzeln mit klarem Startsignal springen lassen.",
+       "videos": [
+        {
+         "titel": "Sicher springen und landen",
+         "url": "https://www.youtube.com/watch?v=exHs76-SF9g",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "red-king-3",
@@ -1866,9 +1992,17 @@
         }
        ],
        "frutt": "Mittelschwere Abschnitte der Piste 15 Balmeregg (rot) oder der Piste 13 (Erzegg); grosse Radien auf breiten Teilen der Piste 11 Erzegg – Distelboden (blau).",
-       "sicherheit": "Mittelschwere, ausreichend breite Piste mit wechselndem Gelände oder Schneearten wählen; bei grossen Radien konsequent nach oben absichern."
+       "sicherheit": "Mittelschwere, ausreichend breite Piste mit wechselndem Gelände oder Schneearten wählen; bei grossen Radien konsequent nach oben absichern.",
+       "videos": [
+        {
+         "titel": "Parallelschwingen mit verschiedenen Radien",
+         "url": "https://www.youtube.com/watch?v=CIZ-0NMSBSA",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/red-league/king-queen"
     },
     {
      "id": "red-star",
@@ -1909,7 +2043,14 @@
         }
        ],
        "frutt": "Breiten, ruhigen und flachen Abschnitt der Piste 17 Vogelbüel (blau) oder den flachen Auslauf der Piste 11 Erzegg – Distelboden nutzen, möglichst am Rand und bei wenig Betrieb.",
-       "sicherheit": "Nur auf sehr breiter, freier, flacher und gut präparierter Piste durchführen; Skilehrer übernimmt aktive Raumabsicherung."
+       "sicherheit": "Nur auf sehr breiter, freier, flacher und gut präparierter Piste durchführen; Skilehrer übernimmt aktive Raumabsicherung.",
+       "videos": [
+        {
+         "titel": "Pflugschwingen Switch",
+         "url": "https://www.youtube.com/watch?v=QvxJM0yMQnQ",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "red-star-2",
@@ -1946,7 +2087,14 @@
         }
        ],
        "frutt": "Flacher, gut präparierter Abschnitt der Piste 17 Vogelbüel (blau) oder der Piste 11 Erzegg – Distelboden (blau) bei wenig Betrieb.",
-       "sicherheit": "Flachen, ebenen, gut präparierten Abschnitt ohne Eisplatten wählen; beide Beine gleich intensiv trainieren."
+       "sicherheit": "Flachen, ebenen, gut präparierten Abschnitt ohne Eisplatten wählen; beide Beine gleich intensiv trainieren.",
+       "videos": [
+        {
+         "titel": "Einbeinschwingen auf dem Innen- und Aussenski",
+         "url": "https://www.youtube.com/watch?v=mtzMMHVuDS8",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "red-star-3",
@@ -1983,9 +2131,17 @@
         }
        ],
        "frutt": "Kompakte Abschnitte der mittelschweren Piste 15 Balmeregg (rot, Skilift Balmeregg) oder der Piste 13 (Erzegg).",
-       "sicherheit": "Kompakte, mittelschwere Piste wählen; kurze, qualitativ hochwertige Abschnitte mit klaren Sammelpunkten am Pistenrand."
+       "sicherheit": "Kompakte, mittelschwere Piste wählen; kurze, qualitativ hochwertige Abschnitte mit klaren Sammelpunkten am Pistenrand.",
+       "videos": [
+        {
+         "titel": "Kurzschwingen auf mittelschwerer Piste",
+         "url": "https://www.youtube.com/watch?v=LANTv-5HvwU",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/red-league/star"
     }
    ],
    "weiss": [
@@ -2577,7 +2733,8 @@
      "frutt": "Auf der Fruttpark Small Line eine einfache, breite Box nutzen. Vorher gemeinsam die SKUS-Parkregeln wiederholen.",
      "sicherheit": "Unbedingt mit einer breiten, bodennahen Beginner-/Butter-Box starten; SKUS-Parkregeln (einzeln starten, Ausfahrt frei) strikt einhalten."
     }
-   ]
+   ],
+   "offiziell": "https://swiss-snow-league.ch/league/ski/red-league/wissen-entdecken"
   },
   {
    "id": "rookie",
@@ -2624,7 +2781,14 @@
         }
        ],
        "frutt": "Für den Einstieg die mittelschweren Pisten 15 Balmeregg (Skilift Balmeregg) oder Piste 13 (Erzegg) bzw. 14 Täli (Sesselbahn Erzegg) nutzen. Den Steilhang erst steigern, wenn Rhythmus und Stockeinsatz sitzen – z. B. auf der schweren Piste 16 Balmeregg Steilhang oder 2 Paradiesli (Gebiet Bonistock).",
-       "sicherheit": "Steile, coupierte Abschnitte in kurze Etappen von 8–12 Schwüngen unterteilen; Sammelpunkte immer seitlich am übersichtlichen Pistenrand wählen."
+       "sicherheit": "Steile, coupierte Abschnitte in kurze Etappen von 8–12 Schwüngen unterteilen; Sammelpunkte immer seitlich am übersichtlichen Pistenrand wählen.",
+       "videos": [
+        {
+         "titel": "Kurzschwingen mit Stockeinsatz auf schwerer Piste",
+         "url": "https://www.youtube.com/watch?v=WwXRInE5b8w",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "rookie-2",
@@ -2661,7 +2825,14 @@
         }
        ],
        "frutt": "Breite, einfache Abschnitte der Piste 11 Erzegg (Sesselbahn Erzegg ab Distelboden) oder der Piste 1 Bonistock – Frutt eignen sich für weite Carveschwünge. Morgens ist die Piste meist kompakter und griffiger; bei viel Betrieb Randzeiten wählen.",
-       "sicherheit": "Unbedingt eine breite, wenig befahrene blaue Piste mit griffigem Schnee wählen – beim Carven werden grosse Pistenbreiten beansprucht (FIS-Regeln strikt beachten!)."
+       "sicherheit": "Unbedingt eine breite, wenig befahrene blaue Piste mit griffigem Schnee wählen – beim Carven werden grosse Pistenbreiten beansprucht (FIS-Regeln strikt beachten!).",
+       "videos": [
+        {
+         "titel": "Carveschwung auf breiter, einfacher Piste",
+         "url": "https://www.youtube.com/watch?v=QVHu6JVncQc",
+         "quelle": "Swiss Snowsports"
+        }
+       ]
       },
       {
        "id": "rookie-3",
@@ -2700,7 +2871,8 @@
        "frutt": "Gesicherte, unpräparierte Randbereiche an breiten Pisten wählen – z. B. am Rand der Piste 11 Erzegg oder 15 Balmeregg, sofern die Verhältnisse es zulassen.",
        "sicherheit": "Ausschliesslich gesicherte, unpräparierte Pisten oder direkt angrenzende, lawinensichere Bereiche nutzen. Vorab Schneeart prüfen und klare Haltepunkte festlegen."
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/swiss-snow-academy/rookie"
     }
    ]
   },
@@ -2973,7 +3145,8 @@
        "frutt": "Im Gebiet Vogelbüel gibt es den Fruttli-Cross (mit Steilwandkurve und kleinen Hügeln) sowie eine Fun-Slope und Wellen & Mulden – geeignet für Flow- und Pump-Übungen. Für Park-Elemente den Fruttpark im Gebiet Balmeregg nutzen.",
        "sicherheit": "Startabstand strikt einhalten; bei Sturz eines Fahrers sofort warnen und Strecke rasch an den Rand verlassen."
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/swiss-snow-academy/freeride-freestyle-race"
     },
     {
      "id": "academy-freeride",
@@ -3238,7 +3411,8 @@
        "frutt": "LVS-Übung auf einer gesicherten, ebenen Schneefläche abseits des Pistenbetriebs durchführen.",
        "sicherheit": "LVS, Sonde und Schaufel für alle bereitstellen; Übung nur im sicheren Trainingsfeld oder auf einer offiziellen LVS-Trainingsanlage durchführen."
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/swiss-snow-academy/freeride-freestyle-race"
     },
     {
      "id": "academy-race",
@@ -3503,7 +3677,8 @@
        "frutt": "Für Kurs-Training die als Renn- bzw. Trainingspiste bezeichneten Pisten 12 Erzegg – Rennpiste und Piste 13 (Erzegg) (Sesselbahn Erzegg) prüfen; Absperrung und Nutzung mit den Sportbahnen bzw. der Skischulleitung abstimmen.",
        "sicherheit": "Abgesperrte Trainingspiste nutzen, Helm obligatorisch (bei Kippstangen-Slalom Schienbein-/Kinnschutz je nach Material), klares Startprozedere einhalten."
       }
-     ]
+     ],
+     "offiziell": "https://swiss-snow-league.ch/league/ski/swiss-snow-academy/freeride-freestyle-race"
     }
    ],
    "weiss": [
@@ -3940,7 +4115,8 @@
      "frutt": "Flache bis leicht abfallende Abschnitte am unteren Teil der Piste 17 Vogelbüel oder auf der Piste 11 Erzegg; ideal als Aufwärm- und Technik-Drill am Morgen.",
      "sicherheit": "Flache, breite Piste ohne Querverkehr wählen; hervorragende koordinative Vorbereitung für dynamisches Kurzschwingen und Race."
     }
-   ]
+   ],
+   "offiziell": "https://swiss-snow-league.ch/league/ski/swiss-snow-academy/wissen-entdecken"
   }
  ]
 }
