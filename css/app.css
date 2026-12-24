@@ -33,7 +33,7 @@ a { color: var(--blue-dunkel); }
 .marke { display: flex; align-items: center; gap: 8px; color: #fff; text-decoration: none; flex: 1; min-width: 0; }
 .marke-symbol { width: 34px; height: 34px; flex: none; }
 .marke-text { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
-.marke-text strong { font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.marke-text strong { font-size: 17px; overflow-wrap: break-word; }
 .marke-text small { font-size: 13px; opacity: .9; }
 .zurueck { flex: none; width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; border-radius: 12px; color: #fff; text-decoration: none; font-size: 36px; line-height: 1; background: rgba(255,255,255,.14); }
 .kopf-nav { display: flex; gap: 6px; }
@@ -291,7 +291,7 @@ body.league-kids .kopf .home-knopf[aria-current="page"] { background: rgba(0,0,0
 .league-leiste-innen { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 8px; padding: 5px 12px; min-height: 46px; }
 .standort { margin: 0; flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.2; }
 .standort strong { font-size: 15px; }
-.standort-ort { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.standort-ort { font-size: 14px; font-weight: 600; overflow-wrap: break-word; }
 .uebersicht-knopf { flex: none; display: flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 12px; border-radius: 10px; border: 2px solid currentColor; background: rgba(255,255,255,.16); color: inherit; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
 .league-leiste.kids .uebersicht-knopf { background: rgba(255,255,255,.45); }
 .uebersicht-knopf[aria-expanded="true"] .uk-pfeil { transform: rotate(180deg); }
