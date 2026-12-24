@@ -429,6 +429,7 @@
     var teile = hash.split("?")[0].split("/").filter(Boolean).map(decodeURIComponent);
     var query = hash.indexOf("?") >= 0 ? new URLSearchParams(hash.split("?")[1]) : new URLSearchParams();
     var html, titel = D.meta.titel;
+    if (teile[0] === "bereich") { location.replace("#/"); return; }
     if (!teile.length) { html = startSeite(); }
     else if (teile[0] === "league") {
       var zl = D.leagues.filter(function (x) { return x.id === teile[1]; })[0];

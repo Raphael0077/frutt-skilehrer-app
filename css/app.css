@@ -359,4 +359,10 @@ body.league-kids .kopf .home-knopf[aria-current="page"] { background: rgba(0,0,0
 .kachel.level-kachel .kachel-text { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
 .kann-marke { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: .02em; color: var(--blue-dunkel); background: #e3edf7; border-radius: 999px; padding: 1px 10px; }
 .wissen-spalte { display: flex; flex-direction: column; gap: 8px; }
-.wissen-spalte .kachel.wissen { flex: 1 1 0; min-height: 58px; }
+.wissen-spalte .kachel.wissen { flex: 1 0 auto; min-height: 58px; padding: 8px 8px; }
+.wissen-spalte .kachel.wissen span { overflow-wrap: normal; hyphens: manual; }
+.league-raster { grid-template-columns: 1.35fr 1fr; }
+@media (min-width: 800px) { .league-raster { grid-template-columns: 1.6fr 1fr; } }
+@media (max-width: 420px) { .league-raster { grid-template-columns: 1.2fr 1fr; } .wissen-spalte .kachel.wissen { font-size: 17px; } }
+.wissen-spalte .kachel.wissen > span { overflow-wrap: normal; word-break: normal; hyphens: none; }
+@media (max-width: 420px) { .league-raster { grid-template-columns: 1fr 1.05fr; } .wissen-spalte .kachel.wissen { font-size: 16px; } .wissen-spalte .kachel.wissen small { font-size: 13px; } }
