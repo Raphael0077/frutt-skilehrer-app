@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.2-test",
+  "appVersion": "0.3.3-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -63,7 +63,7 @@
          "text": "Im flachen Gelände rund um ein Hütchen oder einen Ring kleine Sternschritte machen, bis die Kinder eine komplette «Sonne» mit Strahlen in den Schnee gezeichnet haben (links und rechts herum)."
         },
         {
-         "name": "Pinguin-Marsch zum Zauberteppich",
+         "name": "Pinguin-Marsch zur Startlinie",
          "text": "Im flachen bis ganz leicht ansteigenden Gelände selbstständig im kleinen V-Schritt oder Treppenschritt (mit Teppich- oder Hütchen-Hilfe) zur Startlinie marschieren."
         },
         {
@@ -85,7 +85,7 @@
          "k": "Teppich/Matte als griffige Lernhilfe nutzen oder Skispitzen deutlicher zum V öffnen."
         }
        ],
-       "frutt": "Im flachen Bereich des Fruttli-Lands üben. Den leichten Aufstieg neben dem Zauberteppich Fruttli-Land als kleine «Aufstiegs-Treppe» nutzen – mit Teppich als griffiger Hilfe.",
+       "frutt": "Im flachen Bereich des Fruttli-Lands üben. Den leichten Aufstieg neben dem Kinderlift Fruttli-Land als kleine «Aufstiegs-Treppe» nutzen – mit Teppich als griffiger Hilfe.",
        "sicherheit": "Immer ohne Skistöcke unterrichten; ausreichend Platz zwischen den Kindern einplanen, damit niemand auf fremde Ski tritt.",
        "videos": [
         {
@@ -129,7 +129,7 @@
          "k": "Deutliche optische Markierung (farbige Linie/Hütchen) setzen: «Ab dem roten Hütchen Pizza machen!»"
         }
        ],
-       "frutt": "Im Fruttli-Land einen leicht geneigten Bereich mit flachem Auslauf wählen. Der Zauberteppich Fruttli-Land und der Kinderlift Fruttli-Land bringen die Kinder ohne langes Aufsteigen zurück.",
+       "frutt": "Im Fruttli-Land einen leicht geneigten Bereich mit flachem Auslauf wählen. Der Kinderlift Fruttli-Land bringt die Kinder ohne langes Aufsteigen zurück.",
        "sicherheit": "Absolut sicheres, flach auslaufendes Gelände (ideal mit leichtem Gegenhang) wählen, damit auch ohne perfektes Bremsen nichts passiert.",
        "videos": [
         {
@@ -249,7 +249,7 @@
        "k": "Niemanden zum Antworten drängen – gemeinsam im Chor rufen oder Bewegungen nachmachen lassen."
       }
      ],
-     "frutt": "Im Fruttli-Land einen ruhigen Platz abseits von Zauberteppich und Kinderlift wählen. Die Snowli-Geschichte passt gut zum Kennenlernen des Fruttli-Lands: «Hier ist Snowlis Schneedorf!»",
+     "frutt": "Im Fruttli-Land einen ruhigen Platz abseits vom Kinderlift wählen. Die Snowli-Geschichte passt gut zum Kennenlernen des Fruttli-Lands: «Hier ist Snowlis Schneedorf!»",
      "sicherheit": "Windgeschützten, sonnigen Platz im Kids Village wählen und Blickrichtung der Kinder weg von der Sonne ausrichten.",
      "links": [
       {
@@ -267,7 +267,7 @@
      "uebungen": [
       {
        "name": "Entdecker-Rundgang im Lernpark",
-       "text": "Gemeinsam zu Fuss oder mit Ski das Kids Village ablaufen und wichtige Fixpunkte zeigen: Sammelplatz, Förderband/Zauberteppich, Kinderlift, WC, Skischul-Hütte und Pistenrand."
+       "text": "Gemeinsam zu Fuss oder mit Ski das Kids Village ablaufen und wichtige Fixpunkte zeigen: Sammelplatz, Kinderlift, WC, Skischul-Hütte und Pistenrand."
       },
       {
        "name": "Pistenplan-Schatzkarte",
@@ -282,7 +282,6 @@
       "Eine Entdeckungsreise durch unser Skigebiet",
       "Ein Skigebiet ist wie ein riesiger Winter-Spielplatz am Berg. Damit wir uns nicht verirren und immer wissen, wo es langgeht, gibt es dort verschiedene Orte, bunte Wegweiser und fleissige Helfer, die uns den Berg hinaufbringen.",
       "Wie kommen wir den Berg hinauf? Unsere Lifte",
-      "Zauberteppich (Förderband): Wie eine fahrende Strasse im Schnee! Du stellst dich einfach mit beiden Skiern gerade drauf und fährst gemütlich nach oben.",
       "Teller- und Bügellift: Ein kleiner Teller oder ein Bügel zieht dich sanft den Hang hinauf, während deine Skier schön auf dem Schnee bleiben.",
       "Sessellift: Wie eine fliegende Bank in der Luft! Man setzt sich hin, der Sicherheitsbügel geht zu, und man schwebt über den Schnee.",
       "Gondel und Luftseilbahn: Kleine oder grosse Kabinen, in denen du deine Skier vorher ausziehst und ganz gemütlich nach oben fährst.",
@@ -297,7 +296,7 @@
       "Pistenrettung: Freundliche Helferinnen und Helfer mit einem weissen Kreuz auf rotem Grund – sie helfen sofort, wenn jemand sich wehgetan hat."
      ],
      "gemerkt": [
-      "Im Skigebiet bringen uns Zauberteppich, Tellerlift, Sessellift oder Gondel nach oben.",
+      "Im Skigebiet bringen uns Kinderlift, Tellerlift, Sessellift oder Gondel nach oben.",
       "Blau ist leicht, Rot ist mittel, Schwarz ist sehr steil – wir starten auf leichten blauen Pisten.",
       "Wir bleiben immer bei unserer Skilehrperson und zwischen den Pisten-Stangen."
      ],
@@ -307,8 +306,8 @@
        "a": "Blau – wie der freundliche Himmel!"
       },
       {
-       "q": "Auf welchem Lift stehst du einfach mit den Skiern auf einem fahrenden Band?",
-       "a": "Auf dem Zauberteppich (Förderband)."
+       "q": "Welcher Lift bringt dich im Fruttli-Land wieder nach oben?",
+       "a": "Der Kinderlift Fruttli-Land."
       },
       {
        "q": "Wofür stehen die farbigen Stangen am Rand der Piste?",
@@ -329,7 +328,7 @@
        "k": "Als «Eisenbahn» hintereinander gehen oder Seil mit Griffschlaufen nutzen."
       }
      ],
-     "frutt": "Im Fruttli-Land die beiden Kinderlifte zeigen: den Zauberteppich Fruttli-Land und den Kinderlift Fruttli-Land.",
+     "frutt": "Im Fruttli-Land den Kinderlift Fruttli-Land zeigen.",
      "sicherheit": "Ideal am ersten Halbtag direkt nach dem Kennenlernen durchführen; schafft Vertrauen und Orientierung für Kinder und Eltern."
     },
     {
@@ -402,7 +401,7 @@
        "k": "Ausreichend Abstand zwischen den Kindern schaffen (jedes Kind hat sein eigenes «Ski-Häuschen»)."
       }
      ],
-     "frutt": "Im Fruttli-Land vor der ersten Fahrt am Seil kurz prüfen: Beide Bindungen haben «KLICK» gemacht, Stopper sind frei. So starten alle Kinder sicher. Diese Kinder gehen noch nicht an den Zauberteppich, höchstens ans Seil.",
+     "frutt": "Im Fruttli-Land vor der ersten Fahrt am Seil kurz prüfen: Beide Bindungen haben «KLICK» gemacht, Stopper sind frei. So starten alle Kinder sicher. Diese Kinder gehen höchstens ans Seil.",
      "sicherheit": "Bei ganz kleinen Kindern beim ersten Mal aktiv helfen, aber sofort einzelne Teilschritte (z. B. Ferse herunterdrücken) selbst ausführen lassen."
     }
    ],
@@ -459,7 +458,7 @@
       }
      ],
      "stufentipp": "Organisation: Ganz flacher, griffiger Platz. Häufiger Fehler: Kinder heben den Ski-Fuss hoch statt zu gleiten → Korrektur: «Dein Ski schläft fest auf dem Schnee und darf nicht aufwachen!»",
-     "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) neben dem Zauberteppich üben; wer fertig ist, stellt den zweiten Ski wieder an und fährt mit dem Zauberteppich zurück.",
+     "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) neben dem Kinderlift üben; wer fertig ist, stellt den zweiten Ski wieder an und fährt mit dem Kinderlift Fruttli-Land zurück.",
      "sicherheit": "Absolut flaches Gelände wählen; weiche Lernhilfen (Matten, Ringe, Seile) als motivierende Stationen auslegen."
     },
     {
@@ -514,7 +513,7 @@
       }
      ],
      "stufentipp": "Organisation: Kinder im Halbkreis aufstellen, damit alle dich sehen. Häufiger Fehler: Spitzen kreuzen sich → Korrektur: Einen kleinen Schaumstoffball oder ein Hütchen als Abstandshalter zeigen.",
-     "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) auf einem Teppich oder griffigen Platz üben – ideal als Spiel zwischen zwei Fahrten mit dem Zauberteppich.",
+     "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) auf einem Teppich oder griffigen Platz üben – ideal als Spiel zwischen zwei Fahrten mit dem Kinderlift Fruttli-Land.",
      "sicherheit": "Auf rutschfreier, flacher Fläche oder Teppich einführen, bevor es überhaupt an die erste leichte Neigung geht."
     },
     {
@@ -569,7 +568,7 @@
       }
      ],
      "stufentipp": "Sicherheit: Immer Gelände mit natürlichem Auslauf oder Gegenhang wählen! Häufiger Fehler: Rücklage vor Angst → Korrektur: «Schienbeine kuscheln vorne am Skischuh!»",
-     "frutt": "Im Fruttli-Land (Vogelbüel) einen leicht geneigten, auslaufenden Bereich wählen; der Zauberteppich bringt die Kinder schnell zurück nach oben.",
+     "frutt": "Im Fruttli-Land (Vogelbüel) einen leicht geneigten, auslaufenden Bereich wählen; der Kinderlift Fruttli-Land bringt die Kinder schnell zurück nach oben.",
      "sicherheit": "Auslaufzone immer absolut frei halten; Kinder einzeln starten lassen, bis das vordere Kind den Auslauf verlassen hat."
     },
     {
@@ -616,7 +615,7 @@
       },
       {
        "stufe": "Stufe 2: Festigen",
-       "text": "Ziel: Ohne fremde Hände mithilfe von Lernhilfen hochkommen. Übung: «Kissen-Start»: Sich an einem weichen Würfel, Zauberteppich-Rand oder gespannten Seil selbstständig hochziehen. Darauf achten: Füsse nahe zum Po ziehen, Oberkörper weit nach vorne über die Skischuhe bringen."
+       "text": "Ziel: Ohne fremde Hände mithilfe von Lernhilfen hochkommen. Übung: «Kissen-Start»: Sich an einem weichen Würfel, Teppich-Rand oder gespannten Seil selbstständig hochziehen. Darauf achten: Füsse nahe zum Po ziehen, Oberkörper weit nach vorne über die Skischuhe bringen."
       },
       {
        "stufe": "Stufe 3: Spiel & Variation",
@@ -624,7 +623,7 @@
       }
      ],
      "stufentipp": "Methodik: Aufstehen schon am 1. Tag spielerisch üben – das nimmt Kindern sofort die Angst vor Stürzen! Nicht einfach an den Armen hochreissen, sondern das Kind aktiv mithelfen lassen.",
-     "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) üben, abseits der Spur von Zauberteppich und Kinderlift, damit niemand im Weg sitzt.",
+     "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) üben, abseits der Spur des Kinderlifts, damit niemand im Weg sitzt.",
      "sicherheit": "Hinfallen von Anfang an als etwas völlig Normales und Lustiges vermitteln – nimmt Angst und fördert Eigenständigkeit."
     }
    ],
