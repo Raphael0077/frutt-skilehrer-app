@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.1-test",
+  "appVersion": "0.3.2-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -85,7 +85,7 @@
          "k": "Teppich/Matte als griffige Lernhilfe nutzen oder Skispitzen deutlicher zum V öffnen."
         }
        ],
-       "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) üben. Den leichten Aufstieg neben dem Zauberteppich Fruttli-Land als kleine «Aufstiegs-Treppe» nutzen – mit Teppich als griffiger Hilfe.",
+       "frutt": "Im flachen Bereich des Fruttli-Lands üben. Den leichten Aufstieg neben dem Zauberteppich Fruttli-Land als kleine «Aufstiegs-Treppe» nutzen – mit Teppich als griffiger Hilfe.",
        "sicherheit": "Immer ohne Skistöcke unterrichten; ausreichend Platz zwischen den Kindern einplanen, damit niemand auf fremde Ski tritt.",
        "videos": [
         {
@@ -129,7 +129,7 @@
          "k": "Deutliche optische Markierung (farbige Linie/Hütchen) setzen: «Ab dem roten Hütchen Pizza machen!»"
         }
        ],
-       "frutt": "Im Fruttli-Land (Vogelbüel) einen leicht geneigten Bereich mit flachem Auslauf wählen. Der Zauberteppich Fruttli-Land und der Kinderlift Fruttli-Land bringen die Kinder ohne langes Aufsteigen zurück.",
+       "frutt": "Im Fruttli-Land einen leicht geneigten Bereich mit flachem Auslauf wählen. Der Zauberteppich Fruttli-Land und der Kinderlift Fruttli-Land bringen die Kinder ohne langes Aufsteigen zurück.",
        "sicherheit": "Absolut sicheres, flach auslaufendes Gelände (ideal mit leichtem Gegenhang) wählen, damit auch ohne perfektes Bremsen nichts passiert.",
        "videos": [
         {
@@ -143,7 +143,7 @@
        "id": "kids-3",
        "name": "Richtungsänderungen aus Falllinie",
        "kurz": "Der Blick führt: «Augen und Bauch schauen zuerst zum neuen Ziel.» Sanft auf den äusseren Fuss verlagern, ruhig und zentral bleiben.",
-       "ziel": "Die Kinder ändern mit Lernhilfen leicht die Richtung, parallel oder im Pflug.",
+       "ziel": "Die Kinder ändern mit Lernhilfen leicht die Richtung im Pflug.",
        "situation": "Lernpark, leicht geneigtes, auslaufendes Gelände (optional mit Gegenhang)",
        "uebungen": [
         {
@@ -152,7 +152,7 @@
         },
         {
          "name": "Teppich-Kurve / Hütchen-Bogen",
-         "text": "Eine breite, sanft gebogene Gasse aus weichen Hütchen und Matten legen. Das Kind folgt in paralleler Stellung oder im Pflug dem Bogen bis zum sicheren Stillstand."
+         "text": "Eine breite, sanft gebogene Gasse aus weichen Hütchen und Matten legen. Das Kind folgt im Pflug dem Bogen bis zum sicheren Stillstand."
         },
         {
          "name": "Flugzeug-Pilot",
@@ -161,7 +161,7 @@
        ],
        "bilder": [
         "Blick führt die Bewegung: «Augen und Bauch schauen zuerst zum neuen Ziel.»",
-        "Sanfte Gewichtsverlagerung auf den äusseren Fuss (bei Pflug oder parallel), ruhige zentrale Position."
+        "Sanfte Gewichtsverlagerung auf den äusseren Fuss (im Pflug), ruhige zentrale Position."
        ],
        "fehler": [
         {
@@ -173,7 +173,7 @@
          "k": "Kürzere Anfahrt wählen und Richtungsänderung erst in eine Richtung, dann in die andere Richtung üben."
         }
        ],
-       "frutt": "Im Fruttli-Land (Vogelbüel) eine breite, sanft gebogene Gasse anlegen, die im flachen Auslauf endet. Rückweg mit dem Zauberteppich oder dem Kinderlift Fruttli-Land.",
+       "frutt": "Im Fruttli-Land eine breite, sanft gebogene Gasse anlegen, die im flachen Auslauf endet. Rückweg mit dem Kinderlift Fruttli-Land.",
        "sicherheit": "Beide Richtungen (links und rechts) gleichmässig üben; Lernhilfen wie Reifen, Teppiche oder breite Hütchen-Gassen gezielt einsetzen.",
        "videos": [
         {
@@ -249,7 +249,7 @@
        "k": "Niemanden zum Antworten drängen – gemeinsam im Chor rufen oder Bewegungen nachmachen lassen."
       }
      ],
-     "frutt": "Im Fruttli-Land (Vogelbüel) einen ruhigen Platz abseits von Zauberteppich und Kinderlift wählen. Die Snowli-Geschichte passt gut zum Kennenlernen des Fruttli-Lands: «Hier ist Snowlis Schneedorf!»",
+     "frutt": "Im Fruttli-Land einen ruhigen Platz abseits von Zauberteppich und Kinderlift wählen. Die Snowli-Geschichte passt gut zum Kennenlernen des Fruttli-Lands: «Hier ist Snowlis Schneedorf!»",
      "sicherheit": "Windgeschützten, sonnigen Platz im Kids Village wählen und Blickrichtung der Kinder weg von der Sonne ausrichten.",
      "links": [
       {
@@ -329,7 +329,7 @@
        "k": "Als «Eisenbahn» hintereinander gehen oder Seil mit Griffschlaufen nutzen."
       }
      ],
-     "frutt": "Im Fruttli-Land (Vogelbüel) die beiden Kinderlifte zeigen: den Zauberteppich Fruttli-Land und den Kinderlift Fruttli-Land. Vom Vogelbüel aus sieht man gut die Bergstation und das Gebiet Richtung Melchsee-Frutt.",
+     "frutt": "Im Fruttli-Land die beiden Kinderlifte zeigen: den Zauberteppich Fruttli-Land und den Kinderlift Fruttli-Land.",
      "sicherheit": "Ideal am ersten Halbtag direkt nach dem Kennenlernen durchführen; schafft Vertrauen und Orientierung für Kinder und Eltern."
     },
     {
@@ -390,7 +390,7 @@
      ],
      "bilder": [
       "Immer im Flachen an- und ausziehen; zuerst Schnee unter der Skischuhsohle wegklopfen.",
-      "Stopper-Funktion erklären: «Wenn der Ski auf dem Bauch liegt, hält er; liegt er umgekehrt, rutscht er davon.»"
+      "Stopper-Funktion erklären: «Wenn der Ski auf dem Bauch liegt, hält er; liegt er umgekehrt, rutscht er nicht davon.»"
      ],
      "fehler": [
       {
@@ -402,7 +402,7 @@
        "k": "Ausreichend Abstand zwischen den Kindern schaffen (jedes Kind hat sein eigenes «Ski-Häuschen»)."
       }
      ],
-     "frutt": "Im Fruttli-Land vor dem ersten Einstieg auf den Zauberteppich Fruttli-Land kurz prüfen: Beide Bindungen haben «KLICK» gemacht, Stopper sind frei. So starten alle Kinder sicher auf das Förderband.",
+     "frutt": "Im Fruttli-Land vor der ersten Fahrt am Seil kurz prüfen: Beide Bindungen haben «KLICK» gemacht, Stopper sind frei. So starten alle Kinder sicher. Diese Kinder gehen noch nicht an den Zauberteppich, höchstens ans Seil.",
      "sicherheit": "Bei ganz kleinen Kindern beim ersten Mal aktiv helfen, aber sofort einzelne Teilschritte (z. B. Ferse herunterdrücken) selbst ausführen lassen."
     }
    ],
