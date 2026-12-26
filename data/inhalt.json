@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.3-test",
+  "appVersion": "0.3.4-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -458,7 +458,7 @@
       }
      ],
      "stufentipp": "Organisation: Ganz flacher, griffiger Platz. Häufiger Fehler: Kinder heben den Ski-Fuss hoch statt zu gleiten → Korrektur: «Dein Ski schläft fest auf dem Schnee und darf nicht aufwachen!»",
-     "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) neben dem Kinderlift üben; wer fertig ist, stellt den zweiten Ski wieder an und fährt mit dem Kinderlift Fruttli-Land zurück.",
+     "frutt": "Im flachen Bereich des Fruttli-Lands neben dem Kinderlift üben; wer fertig ist, stellt den zweiten Ski wieder an und fährt mit dem Kinderlift Fruttli-Land zurück.",
      "sicherheit": "Absolut flaches Gelände wählen; weiche Lernhilfen (Matten, Ringe, Seile) als motivierende Stationen auslegen."
     },
     {
@@ -513,7 +513,7 @@
       }
      ],
      "stufentipp": "Organisation: Kinder im Halbkreis aufstellen, damit alle dich sehen. Häufiger Fehler: Spitzen kreuzen sich → Korrektur: Einen kleinen Schaumstoffball oder ein Hütchen als Abstandshalter zeigen.",
-     "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) auf einem Teppich oder griffigen Platz üben – ideal als Spiel zwischen zwei Fahrten mit dem Kinderlift Fruttli-Land.",
+     "frutt": "Im flachen Bereich des Fruttli-Lands auf einem Teppich oder griffigen Platz üben – ideal als Spiel zwischen zwei Fahrten mit dem Kinderlift Fruttli-Land.",
      "sicherheit": "Auf rutschfreier, flacher Fläche oder Teppich einführen, bevor es überhaupt an die erste leichte Neigung geht."
     },
     {
@@ -568,7 +568,7 @@
       }
      ],
      "stufentipp": "Sicherheit: Immer Gelände mit natürlichem Auslauf oder Gegenhang wählen! Häufiger Fehler: Rücklage vor Angst → Korrektur: «Schienbeine kuscheln vorne am Skischuh!»",
-     "frutt": "Im Fruttli-Land (Vogelbüel) einen leicht geneigten, auslaufenden Bereich wählen; der Kinderlift Fruttli-Land bringt die Kinder schnell zurück nach oben.",
+     "frutt": "Im Fruttli-Land einen leicht geneigten, auslaufenden Bereich wählen; der Kinderlift Fruttli-Land bringt die Kinder schnell zurück nach oben.",
      "sicherheit": "Auslaufzone immer absolut frei halten; Kinder einzeln starten lassen, bis das vordere Kind den Auslauf verlassen hat."
     },
     {
@@ -623,7 +623,7 @@
       }
      ],
      "stufentipp": "Methodik: Aufstehen schon am 1. Tag spielerisch üben – das nimmt Kindern sofort die Angst vor Stürzen! Nicht einfach an den Armen hochreissen, sondern das Kind aktiv mithelfen lassen.",
-     "frutt": "Im flachen Bereich des Fruttli-Lands (Vogelbüel) üben, abseits der Spur des Kinderlifts, damit niemand im Weg sitzt.",
+     "frutt": "Im flachen Bereich des Fruttli-Lands üben, abseits der Spur des Kinderlifts, damit niemand im Weg sitzt.",
      "sicherheit": "Hinfallen von Anfang an als etwas völlig Normales und Lustiges vermitteln – nimmt Angst und fördert Eigenständigkeit."
     }
    ],
