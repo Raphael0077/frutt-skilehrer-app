@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.6-test",
+  "appVersion": "0.3.7-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -950,7 +950,7 @@
          "k": "Kanten langsamer lösen («Schnee sanft streicheln»), Oberkörper nicht in den Berg legen."
         }
        ],
-       "frutt": "Einen kompakten, mittelsteilen und ruhigen Abschnitt am Rand der Piste 17 Vogelbüel oder der Piste 11 Erzegg wählen; vorher prüfen, ob Hangneigung und Schnee passen und der Bereich wenig befahren ist.",
+       "frutt": "Erster Abschnitt der Piste 17 Vogelbüel oder der Piste 11 Erzegg (oberster Abschnitt nach Strasse) wählen; vorher prüfen, ob Hangneigung und Schnee passen und der Bereich wenig befahren ist.",
        "sicherheit": "Kompakten, mittelsteilen und übersichtlichen Hangabschnitt wählen; Kinder seitlich versetzt üben lassen und immer beide Seiten (links und rechts bergwärts) trainieren.",
        "videos": [
         {
