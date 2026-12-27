@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.8-test",
+  "appVersion": "0.3.9-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -1107,7 +1107,7 @@
      "gemerkt": [
       "Wer vor dir fährt, hat immer Vortritt – du wählst deine Spur mit genügend Abstand.",
       "Vor jedem Losfahren zuerst nach oben schauen; Pausen machen wir immer gut sichtbar am Pistenrand.",
-      "Bei einem Unfall helfen wir sofort und holen bei Bedarf die Pistenrettung oder Erwachsene."
+      "Tempo jederzeit im Griff haben und dem Schnee und Wetter anpassen."
      ],
      "fragen": [
       {
