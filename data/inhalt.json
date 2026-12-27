@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.9-test",
+  "appVersion": "0.3.10-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -1148,8 +1148,8 @@
      "situation": "Platzunterricht",
      "uebungen": [
       {
-       "name": "Trockenübung Teller- & Bügellift",
-       "text": "Im Flachen mit einem Skistock oder Seil das Annehmen des Bügels an Hüfte/Oberschenkel simulieren. Kinder spüren den Unterschied zwischen «sich ziehen lassen» und «sich daraufsetzen»."
+       "name": "Trockenübung Bügellift",
+       "text": "Beim Vogelbüel-Lift mit den Übungsbügeln im Flachen das Annehmen des Bügels an Hüfte/Oberschenkel üben. Kinder spüren den Unterschied zwischen «sich ziehen lassen» und «sich daraufsetzen»."
       },
       {
        "name": "Mini-Sessellift im Schnee",
@@ -1157,16 +1157,16 @@
       },
       {
        "name": "Was mache ich, wenn...? (Notfall-Check)",
-       "text": "Kurze Frage-Antwort-Runde: Was tun bei Sturz am Schlepplift? (Sofort aus der Spur!) Was tun, wenn etwas herunterfällt? (Nicht nachspringen, Liftpersonal informieren.) Wie verhalte ich mich in der Gondel? (Ruhig sitzen, Türen frei.)"
+       "text": "Kurze Frage-Antwort-Runde: Was tun bei Sturz am Schlepplift? (Sofort aus der Spur und am Seitenrand auf den Skilehrer warten.) Was tun, wenn etwas herunterfällt? (Nicht nachspringen, Skilehrer informieren.) Wie verhalte ich mich in der Gondel? (Ruhig sitzen, Türen frei.)"
       }
      ],
      "erklaerung": [
       "Sicher nach oben – so meisterst du jeden Lift",
       "Jeder Lift funktioniert ein bisschen anders. Mit ein paar einfachen Tricks klappt das Einsteigen, Fahren und Aussteigen ganz entspannt – und das Liftpersonal hilft dir immer gerne, wenn du kurz Bescheid sagst!",
       "Zauberteppich: Einsteigen: Skier parallel halten, ruhig aufs Band gleiten und gerade stehen bleiben. Während der Fahrt: Nicht herumhüpfen oder nach hinten laufen. Locker in den Knien bleiben. Aussteigen: Am Ende einfach geradeaus heruntergleiten und sofort zur Seite fahren.",
-      "Teller- & Bügellift: Einsteigen: Stöcke in eine Hand (Schlaufen weg!). Nach hinten schauen, Teller zwischen die Beine oder Bügel hinter den Po nehmen – nicht draufsetzen! Während der Fahrt: Skier parallel in der Spur halten, locker stehen, kein Slalom fahren. Blick nach vorne. Aussteigen: Bei der «Ausstieg»-Tafel Bügel/Teller ruhig loslassen (nicht schnalzen lassen!) und seitlich aus der Spur fahren.",
+      "Bügellift: Einsteigen: Stöcke in eine Hand (Schlaufen weg!). Nach hinten schauen, Bügel hinter den Po nehmen – nicht draufsetzen! Während der Fahrt: Skier parallel in der Spur halten, locker stehen, kein Slalom fahren. Blick nach vorne. Aussteigen: Bei der «Ausstieg»-Tafel Bügel ruhig loslassen (nicht schnalzen lassen!) und seitlich aus der Spur fahren.",
       "Sessellift: Einsteigen: Rucksack abnehmen und nach vorne nehmen! Stöcke in eine Hand. Auf die Linie fahren, nach hinten schauen, hinsetzen. Während der Fahrt: Sicherheitsbügel sofort schliessen, Skier auf die Fussstütze, nicht schaukeln und nichts fallen lassen. Aussteigen: Bügel erst kurz vor dem Ausstieg beim Schild öffnen, Skispitzen hoch, aufstehen, geradeaus abfahren und Platz machen.",
-      "Gondelbahn: Einsteigen: Skier vorher ausziehen, ordentlich in den Köcher draussen stecken oder fest halten, ruhig einsteigen. Während der Fahrt: Ruhig sitzen oder stehen bleiben, nicht gegen Türen lehnen, nicht hüpfen. Aussteigen: Warten bis die Türen ganz offen sind, nacheinander aussteigen und Skier erst abseits des Eingangs anziehen."
+      "Gondelbahn: Einsteigen: Skier vorher ausziehen, gut festhalten, mit in die Gondel nehmen und ruhig einsteigen. Während der Fahrt: Ruhig sitzen oder stehen bleiben, nicht gegen Türen lehnen, nicht hüpfen. Aussteigen: Warten bis die Türen ganz offen sind, nacheinander aussteigen und Skier erst abseits des Eingangs anziehen."
      ],
      "gemerkt": [
       "Beim Schlepplift stehen bleiben und nie draufsetzen – beim Sessellift Rucksack nach vorne und Bügel zu!",
@@ -1179,7 +1179,7 @@
        "a": "Ich ziehe ihn ab und halte ihn vorne auf dem Schoss, damit ich gut sitze und nicht hängenbleibe."
       },
       {
-       "q": "Warum darfst du dich beim Teller- oder Bügellift nicht hinsetzen?",
+       "q": "Warum darfst du dich beim Bügellift nicht hinsetzen?",
        "a": "Weil der Bügel dich ziehen soll – wenn du dich draufsetzt, fällst du um."
       },
       {
@@ -1193,7 +1193,7 @@
      ],
      "fehler": [
       {
-       "f": "Kind setzt sich auf den Teller oder klammert sich am Seil fest",
+       "f": "Kind setzt sich auf den Bügel oder klammert sich am Seil fest",
        "k": "Locker auf beiden Ski stehen lassen, Hände entspannt am Bügel/Stange halten."
       },
       {
