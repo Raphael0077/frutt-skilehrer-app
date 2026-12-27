@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.15-test",
+  "appVersion": "0.3.16-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -1594,7 +1594,7 @@
       },
       {
        "stufe": "Blue King/Queen",
-       "text": "Ziel: Rhythmisches Schwingen im Ministangenwald (Bürsten/Kippstangen). Übung: «Stangenwald-Flow»: Durch einen regelmässig gesteckten Ministangenwald fahren – rund um jede Stange steuern, Tempo kontrollieren. Darauf achten: Beide Skier möglichst parallel durch die Kurve führen, Aussenski sauber belasten."
+       "text": "Ziel: Rhythmisches Schwingen im Ministangenwald (Bürsten/Kippstangen). Übung: «Stangenwald-Flow»: Durch einen regelmässig gesteckten Ministangenwald fahren – rund um jede Stange steuern, Tempo kontrollieren. Darauf achten: Mit ruhigen, runden Pflugschwüngen um jede Stange steuern und den Aussenski sauber belasten."
       },
       {
        "stufe": "Blue Star",
