@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.4-test",
+  "appVersion": "0.3.5-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -672,7 +672,7 @@
          "k": "Spitzen leicht bergwärts orientieren und den Blick auf eine horizontale Linie quer zum Hang richten."
         }
        ],
-       "frutt": "Im Fruttli-Land (Vogelbüel) am leicht steigenden Rand neben dem Zauberteppich kurze Aufstiegsstrecken markieren. Wer oben ist, fährt über die leichte Abfahrt zurück oder nimmt den Zauberteppich.",
+       "frutt": "Im Fruttli-Land am leicht steigenden Rand neben dem Zauberteppich kurze Aufstiegsstrecken markieren. Wer oben ist, fährt über die leichte Abfahrt zurück oder nimmt den Zauberteppich.",
        "sicherheit": "Aufstiege kurz und motivierend halten (max. 10–15 m), damit die Kinder nicht ermüden. Genügend Seitenabstand lassen, falls ein Kind abrutscht.",
        "videos": [
         {
@@ -1652,7 +1652,7 @@
      "level": "blue-prince",
      "name": "Parcours Blue Prince/Princess",
      "titel": "Fruttli-Abenteuer-Parcours",
-     "gelaende": "Fruttli-Land (Vogelbüel)",
+     "gelaende": "Fruttli-Land",
      "stationen": [
       "Aufsteigen im Scher- und Treppenschritt",
       "Umsteigen und Balance in der Falllinie",
