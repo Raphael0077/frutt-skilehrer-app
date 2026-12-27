@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.18-test",
+  "appVersion": "0.3.19-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -2005,7 +2005,7 @@
          "k": "Letzten grossen Schwung sauber quer zum Hang fertigfahren, bevor die engen Schwünge starten."
         }
        ],
-       "frutt": "Mittelschwere Abschnitte der Piste 15 Balmeregg (rot) oder der Piste 13 (Erzegg); grosse Radien auf breiten Teilen der Piste 11 Erzegg – Distelboden (blau).",
+       "frutt": "Mittelschwere Abschnitte der Pisten 12, 13 und 14 (Erzegg); grosse Radien auf breiten Teilen der Piste 11 Erzegg – Distelboden (blau).",
        "sicherheit": "Mittelschwere, ausreichend breite Piste mit wechselndem Gelände oder Schneearten wählen; bei grossen Radien konsequent nach oben absichern.",
        "videos": [
         {
