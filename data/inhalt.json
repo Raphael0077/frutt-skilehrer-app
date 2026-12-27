@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.5-test",
+  "appVersion": "0.3.6-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -793,8 +793,8 @@
          "text": "In der Schrägfahrt kurz den Bergski leicht anheben oder das Skiende kurz tippen, während der Talski sauber auf der Bergkante weiterläuft. Stärkt das Gefühl für Kantengriff und Talskibelastung."
         },
         {
-         "name": "Stock-Fenster / Talhand tief",
-         "text": "Mit Skistöcken (horizontal vor dem Körper gehalten) schrägfahren: Die Talhand bleibt minimal tiefer, der Oberkörper orientiert sich leicht talwärts, beide Ski laufen ruhig parallel über die Bergkanten."
+         "name": "Flugzeug-Flügel / Talhand zeigt ins Tal",
+         "text": "Die Arme locker wie Flugzeugflügel seitlich leicht nach vorne halten und schrägfahren: Die Talhand bleibt minimal tiefer und zeigt Richtung Tal, der Oberkörper orientiert sich leicht talwärts, beide Ski laufen ruhig parallel über die Bergkanten. Variante: Die Talhand tippt in der Schrägfahrt kurz ans Talknie."
         }
        ],
        "bilder": [
@@ -882,12 +882,12 @@
         },
         {
          "name": "Wellen-Rhythmus im Pflugschwingen",
-         "text": "Hinter dem Skilehrer in grossem Abstand flüssige Pflugschwünge aneinanderreihen; in jeder parallelen Schrägfahrt kurz in die Hände klatschen oder Stöcke parallel nach vorn richten, um das Beiziehen spürbar zu machen."
+         "text": "Hinter dem Skilehrer in grossem Abstand flüssige Pflugschwünge aneinanderreihen; in jeder parallelen Schrägfahrt kurz in die Hände klatschen, um das Beiziehen spürbar zu machen."
         }
        ],
        "bilder": [
         "Runde Auslösung im kleinen Pflug über bewusste Belastung des Aussenskis; im Anschluss fliessendes paralleles Beiziehen des Innenskis in die Schrägfahrt.",
-        "Zentrale, natürliche Grundposition mit ruhigem Oberkörper; Skistöcke (falls verwendet) locker seitlich vor dem Körper führen."
+        "Zentrale, natürliche Grundposition mit ruhigem Oberkörper; Hände locker seitlich vor dem Körper halten (ohne Stöcke)."
        ],
        "fehler": [
         {
@@ -900,7 +900,7 @@
         }
        ],
        "frutt": "Breite Abschnitte der Piste 17 Vogelbüel (blau) eignen sich für runde Pflugschwünge; mit dem Skilift Vogelbüel sind viele Wiederholungen möglich. Für längere Abfahrten die Piste 11 Erzegg (blau) mit der Sesselbahn Erzegg.",
-       "sicherheit": "Breite, kompakte blaue Piste wählen; sowohl ohne als auch zunehmend mit Skistöcken (noch ohne Pflicht zum aktiven Stockeinsatz) üben.",
+       "sicherheit": "Breite, kompakte blaue Piste wählen und ohne Skistöcke üben.",
        "videos": [
         {
          "titel": "Pflugschwingen",
