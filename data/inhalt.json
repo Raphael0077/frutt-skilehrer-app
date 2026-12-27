@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.19-test",
+  "appVersion": "0.3.20-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -2402,7 +2402,7 @@
      "stufen": [
       {
        "stufe": "Red Prince/Princess",
-       "text": "Ziel: Sauberes Andrehen und paralleles Stoppen auf der Schokoladenseite. Übung: «Soft-Stopp»: Aus ruhiger Schrägfahrt auf kompakter blauer Piste beide Skier gleichzeitig quer zur Fahrtrichtung drehen und weich abbremsen. Darauf achten: Beide Skier synchron drehen (kein Pflug!), Knie Richtung Berg kippen."
+       "text": "Ziel: Sauberes Andrehen und paralleles Stoppen auf beiden Seiten. Übung: «Soft-Stopp»: Aus ruhiger Schrägfahrt auf kompakter blauer Piste beide Skier gleichzeitig quer zur Fahrtrichtung drehen und weich abbremsen. Darauf achten: Beide Skier synchron drehen (kein Pflug!), Knie Richtung Berg kippen."
       },
       {
        "stufe": "Red King/Queen",
@@ -2579,7 +2579,7 @@
       }
      ],
      "stufentipp": "Methodik: Zuerst beide Skier angeschnallt lassen und nur 1 Ski leicht anheben (sicherer beim Abstützen im Notfall!). Bei Red Star können starke Fahrer als Bonus eine kurze Strecke tatsächlich mit nur 1 angeschnalltem Ski probieren.",
-     "frutt": "Auf einem flachen Abschnitt der Piste 17 Vogelbüel (blau) üben. Die Form bereitet das Red-Star-Kernziel «Einbeinschwingen auf dem Innen- und Aussenski» vor.",
+     "frutt": "Auf einem flachen Abschnitt der Piste 17 Vogelbüel (blau) oder der Piste 11 Erzegg (blau) üben. Die Form bereitet das Red-Star-Kernziel «Einbeinschwingen auf dem Innen- und Aussenski» vor.",
      "sicherheit": "Flachen, ebenen und sehr gut präparierten Pistenabschnitt wählen; pro Durchgang beide Beine (Aussenski und Innenski) ausbalanciert üben."
     },
     {
@@ -2689,7 +2689,7 @@
       }
      ],
      "stufentipp": "Organisation: Stangenabstände klar erkennbar stecken (z. B. rote/blaue Farben im Wechsel). Häufiger Fehler: Zu spät einlenken und aus dem Couloir rutschen → Korrektur: «Früh an der oberen Stange auslösen!»",
-     "frutt": "Am Rand der Piste 15 Balmeregg (rot) oder der Piste 13 (Erzegg) ein Couloir stecken – vorher die Pistenverhältnisse und den Betrieb prüfen.",
+     "frutt": "Auf der Rennpiste Vogelbüel (am Dienstagmorgen für die Skischule reserviert) ein Couloir stecken – vorher die Pistenverhältnisse und den Betrieb prüfen.",
      "sicherheit": "Weiche Kippstangen/Bürsten verwenden; Start- und Zielraum klar seitlich vom Parcours abgrenzen."
     },
     {
@@ -2731,11 +2731,7 @@
      ],
      "stufen": [
       {
-       "stufe": "Red Prince/Princess",
-       "text": "Ziel: SKUS-Check-Run und erstes gerades Gleiten über eine breite, flache Box. Übung: «Box-Check & Roll»: Zuerst neben der XS-Box vorbeifahren (Anfahrt/Ausfahrt prüfen), dann gerade, schulterbreit und ohne Kantenbewegung darüber gleiten. Darauf achten: Skier 100 % flach auf der Box (kein Aufkanten, kein Bremsen!), zentraler Stand, Arme locker vorne."
-      },
-      {
-       "stufe": "Red King/Queen",
+       "stufe": "Red King/Queen (möglich, aber kein Muss)",
        "text": "Ziel: Stabile Haltung über längere S-Box mit konsequentem Zielblick. Übung: «Laser-Blick»: Gerade auf die S-Box zufahren, während der ganzen Box-Länge fix ans Ende der Box schauen und sauber geradeaus abfahren. Darauf achten: Schulterbreite Position, Knie leicht gebeugt, Oberkörper ruhig – nicht nach hinten lehnen!"
       },
       {
