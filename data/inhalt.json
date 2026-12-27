@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.11-test",
+  "appVersion": "0.3.12-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -1327,7 +1327,7 @@
       }
      ],
      "stufentipp": "Organisation: Nur kurze Anstiege (8–12 m), sonst werden Kinder schnell müde. Häufiger Fehler: Ski zeigt bergab → Korrektur: «Dein Ski muss waagrecht liegen wie eine Stufe!»",
-     "frutt": "Im Fruttli-Land am Rand neben dem Zauberteppich gibt es leicht steigendes Gelände für kurze Aufstiege mit einem Ski. Zurück zum Start bringt die Kinder der Zauberteppich.",
+     "frutt": "Im Fruttli-Land gegenüber dem Zauberteppich gibt es leicht steigendes Gelände für kurze Aufstiege mit einem Ski.",
      "sicherheit": "Unbedingt beide Beine gleichmässig schulen (Ski nach 2–3 Minuten wechseln). Auf ausreichend Abstand achten, damit niemand über den freien Schuh fährt."
     },
     {
