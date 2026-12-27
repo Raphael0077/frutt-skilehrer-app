@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.12-test",
+  "appVersion": "0.3.13-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -1437,7 +1437,7 @@
       }
      ],
      "stufentipp": "Sicherheit: Zuerst Tempo kontrollieren – zu schnell führt zu unkontrolliertem Abheben! Häufiger Fehler: Kinder strecken sich auf der Kuppe statt zu beugen → Korrektur: «Knie zur Brust hochziehen!»",
-     "frutt": "Kleine natürliche Wellen oder Pistenränder an der Piste 17 Vogelbüel oder am Rand des Fruttli-Lands nutzen. Vorher prüfen, ob die Wellen für die Gruppe sanft genug sind.",
+     "frutt": "Wellenmuldenbahn oder Fruttlicross Vogelbüel ab Stufe Blue King nutzen. Blue Prince braucht noch keine Wellen zu fahren.",
      "sicherheit": "Elemente vorab gemeinsam besichtigen, einzeln mit klarem Startsignal einfahren lassen und Auslaufzone freihalten."
     },
     {
