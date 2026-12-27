@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.17-test",
+  "appVersion": "0.3.18-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -1866,7 +1866,7 @@
          "k": "Arme und Schultern ruhig vorn halten, Blick frühzeitig ins Tal bzw. zur nächsten Kurve richten."
         }
        ],
-       "frutt": "Breite Abschnitte der Piste 17 Vogelbüel (blau) für runde Parallelschwünge; für längere Abfahrten die Piste 11 Erzegg – Distelboden (blau, Sesselbahn Erzegg ab Distelboden) oder die Piste 1 Bonistock – Melchsee-Frutt (blau).",
+       "frutt": "Breite Abschnitte der Piste 17 Vogelbüel (blau) für runde Parallelschwünge; für längere Abfahrten die Piste 11 Erzegg – Distelboden (blau, Sesselbahn Erzegg ab Distelboden).",
        "sicherheit": "Gleichmässige, gut präparierte Piste wählen; Skistöcke gehören dazu, ihr Einsatz fliesst aber in diesem Level noch nicht in die Bewertung ein.",
        "videos": [
         {
