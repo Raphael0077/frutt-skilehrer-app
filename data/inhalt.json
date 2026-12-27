@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.10-test",
+  "appVersion": "0.3.11-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -282,7 +282,7 @@
       "Eine Entdeckungsreise durch unser Skigebiet",
       "Ein Skigebiet ist wie ein riesiger Winter-Spielplatz am Berg. Damit wir uns nicht verirren und immer wissen, wo es langgeht, gibt es dort verschiedene Orte, bunte Wegweiser und fleissige Helfer, die uns den Berg hinaufbringen.",
       "Wie kommen wir den Berg hinauf? Unsere Lifte",
-      "Teller- und Bügellift: Ein kleiner Teller oder ein Bügel zieht dich sanft den Hang hinauf, während deine Skier schön auf dem Schnee bleiben.",
+      "Bügellift: Ein Bügel zieht dich sanft den Hang hinauf, während deine Skier schön auf dem Schnee bleiben.",
       "Sessellift: Wie eine fliegende Bank in der Luft! Man setzt sich hin, der Sicherheitsbügel geht zu, und man schwebt über den Schnee.",
       "Gondel und Luftseilbahn: Kleine oder grosse Kabinen, in denen du deine Skier vorher ausziehst und ganz gemütlich nach oben fährst.",
       "Die Farben der Pisten – leicht, mittel oder ganz steil?",
@@ -296,7 +296,7 @@
       "Pistenrettung: Freundliche Helferinnen und Helfer mit einem weissen Kreuz auf rotem Grund – sie helfen sofort, wenn jemand sich wehgetan hat."
      ],
      "gemerkt": [
-      "Im Skigebiet bringen uns Kinderlift, Tellerlift, Sessellift oder Gondel nach oben.",
+      "Im Skigebiet bringen uns Kinderlift, Bügellift, Sessellift oder Gondel nach oben.",
       "Blau ist leicht, Rot ist mittel, Schwarz ist sehr steil – wir starten auf leichten blauen Pisten.",
       "Wir bleiben immer bei unserer Skilehrperson und zwischen den Pisten-Stangen."
      ],
@@ -1232,7 +1232,6 @@
       "Skistöcke: Sie helfen dir beim Gleichgewicht, beim Anschieben und beim Stockeinsatz. Wichtig: Spitzen immer nach unten halten, nie wie ein Schwert herumschwingen und am Lift die Schlaufen von den Handgelenken nehmen!",
       "Skihelm & Skibrille: Der Helm schützt deinen Kopf wie ein Schutzschild – er muss gut sitzen und der Kinnriemen immer geschlossen sein. Die Skibrille schützt deine Augen vor Sonne, Wind und Schnee (Gläser nie mit dem Handschuh zerkratzen!).",
       "Skischuhe & Kleidung: Skischuhe schliessen wir von unten nach oben – sie sitzen fest, aber drücken nicht. Darunter hilft das Zwiebelprinzip (mehrere dünne Schichten) plus warme, wasserdichte Handschuhe.",
-      "Unterrichtsmaterial: Hütchen, Tore, Seile oder Reifen im Skikurs gehören der Skischule. Wir fahren sauber darum herum, treten nicht absichtlich darauf und helfen beim Aufräumen mit!",
       "So pflegst du dein Material richtig",
       "Nach dem Skitag: Schnee von Skiern und Bindung abklopfen und die Skier trocken aufbewahren, damit die Stahlkanten nicht rosten.",
       "Skischuhe trocknen: Schnallen leicht schliessen (so behalten die Schuhe ihre Form) und über Nacht an einem warmen, luftigen Ort trocknen.",
@@ -1272,7 +1271,7 @@
       }
      ],
      "frutt": "Am Treffpunkt im Fruttli-Land den Material-Check als Begrüssung nutzen (Helm, Schnallen, Sohle). Vor dem ersten Stockeinsatz ab Blue King/Queen am Skilift Vogelbüel wiederholen: «Schlaufen weg am Lift».",
-     "sicherheit": "Verantwortung früh übertragen: Kinder holen und versorgen am Ende der Lektion ihr eigenes Material sowie Hütchen/Ringe selbstständig."
+     "sicherheit": "Verantwortung früh übertragen: Kinder holen und versorgen am Ende der Lektion ihr eigenes Material selbstständig."
     }
    ],
    "entdecke": [
