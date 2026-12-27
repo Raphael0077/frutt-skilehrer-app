@@ -235,6 +235,9 @@ details.abschnitt > .detail-inhalt { padding: 0 16px 14px; }
 /* Fuss */
 .fuss { max-width: 1100px; margin: 0 auto; padding: 16px 14px 28px; color: var(--text-leise); font-size: 14px; text-align: center; border-top: 1px solid var(--rand); }
 .fuss p { margin: 4px 0; }
+/* 0.3.24: Feedback-E-Mail in der Fusszeile */
+.fuss-mail a { font-weight: 600; display: inline-block; padding: 4px 2px; overflow-wrap: anywhere; }
+.fuss-version, .fuss-mail-label { white-space: nowrap; }
 
 /* PC */
 @media (min-width: 800px) {
