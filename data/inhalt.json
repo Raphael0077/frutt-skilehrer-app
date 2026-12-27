@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.7-test",
+  "appVersion": "0.3.8-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -1069,8 +1069,24 @@
        "text": "Zwei Kinder stellen eine Situation im Stand nach (z. B. mitten hinter einer Kuppe sitzen, von hinten eng überholen, ohne zu schauen losfahren). Die Gruppe zeigt Daumen hoch/runter und erklärt kurz, was besser ist."
       },
       {
-       "name": "3 goldene Kinder-Regeln auf dem Lift",
-       "text": "Während der Liftfahrt die wichtigsten Regeln kindergerecht wiederholen: Rücksicht auf andere, Tempo jederzeit im Griff haben, nur am übersichtlichen Pistenrand anhalten und vor dem Losfahren nach oben blicken."
+       "name": "3 goldene Kinder-Regeln",
+       "punkte": [
+        "Rücksicht auf andere.",
+        "Tempo jederzeit im Griff haben",
+        "Nur am übersichtlichen Pistenrand anhalten und vor dem Losfahren nach oben blicken"
+       ],
+       "medien": [
+        {
+         "name": "Geschichte (PDF)",
+         "url": "./media/geschichten/03-blue-league-3-goldene-regeln.pdf",
+         "art": "pdf"
+        },
+        {
+         "name": "Video",
+         "url": "./media/videos/03-blue-league-3-goldene-regeln.mp4",
+         "art": "video"
+        }
+       ]
       }
      ],
      "erklaerung": [

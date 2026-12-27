@@ -17,8 +17,21 @@
     if (!arr || !arr.length) return "";
     return '<ul class="uebungs-liste">' + arr.map(function (u) {
       if (typeof u === "string") return "<li>" + esc(u) + "</li>";
-      return "<li><strong class=\"uebung-name\">" + esc(u.name) + "</strong>" + (u.text ? '<span class="uebung-text">' + esc(u.text) + "</span>" : "") + "</li>";
+      var h = "<li><strong class=\"uebung-name\">" + esc(u.name) + "</strong>" + (u.text ? '<span class="uebung-text">' + esc(u.text) + "</span>" : "");
+        if (u.punkte && u.punkte.length) h += '<ul class="uebung-punkte">' + u.punkte.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+        h += medienKnoepfe(u.medien);
+        return h + "</li>";
     }).join("") + "</ul>";
+  }
+
+  /* Links zu Geschichte (PDF) und Video direkt in einem Übungs-Eintrag (nur eigene Dateien unter ./media/) */
+  function medienKnoepfe(arr) {
+    var m = (arr || []).filter(function (x) { return /^\.\/media\/[A-Za-z0-9._\/-]+$/.test(x.url) && x.url.indexOf("..") === -1; });
+    if (!m.length) return "";
+    return '<div class="uebung-medien">' + m.map(function (x) {
+      var video = x.art === "video";
+      return '<a class="medien-knopf' + (video ? " medien-video" : " medien-pdf") + '" href="' + esc(x.url) + '" target="_blank" rel="noopener"><span class="medien-symbol" aria-hidden="true">' + (video ? "▶" : "\uD83D\uDCD6") + "</span><span>" + esc(x.name) + "</span></a>";
+    }).join("") + "</div>";
   }
 
   function liste(arr, tag) {
@@ -368,7 +381,7 @@
   function suchText(p) {
     var teile = [p.name, p.ort, p.pfad, p.kurz, p.ziel, p.frutt, p.gelaende, p.sicherheit, p.situation, p.weiter, p.hinweis];
     ["bilder", "wissen", "erklaerung", "gemerkt", "stufentipp"].forEach(function (k) { if (p[k]) teile = teile.concat(p[k]); });
-    (p.uebungen || []).forEach(function (u) { if (typeof u === "string") teile.push(u); else teile.push(u.name, u.text); });
+    (p.uebungen || []).forEach(function (u) { if (typeof u === "string") teile.push(u); else { teile.push(u.name, u.text); if (u.punkte) teile = teile.concat(u.punkte); } });
     (p.stufen || []).forEach(function (x) { teile.push(x.stufe, x.text); });
     (p.fragen || []).forEach(function (x) { teile.push(x.q, x.a); });
     (p.fehler || []).forEach(function (f) { teile.push(f.f, f.k); });

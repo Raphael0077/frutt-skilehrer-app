@@ -1,6 +1,6 @@
 /* Service Worker: App offline nutzbar, Updates kommen zuverlässig an.
    Bei jeder Veröffentlichung VERSION erhöhen. */
-var VERSION = "0.3.7-test";
+var VERSION = "0.3.8-test";
 var CACHE = "bp-frutt-" + VERSION;
 var DATEIEN = [
   "./",
@@ -74,6 +74,7 @@ function cacheZuerst(req) {
 self.addEventListener("fetch", function (e) {
   var req = e.request;
   if (req.method !== "GET") return;                      // Feedback-POST nie abfangen
+  if (req.headers.has("range")) return;                   // Teil-Anfragen (Video auf iPhone/Android) direkt vom Netz
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;       // fremde Server nicht anfassen
   if (req.mode === "navigate" || req.destination === "document") { e.respondWith(netzZuerst(req)); return; }

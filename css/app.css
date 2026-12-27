@@ -366,3 +366,13 @@ body.league-kids .kopf .home-knopf[aria-current="page"] { background: rgba(0,0,0
 @media (max-width: 420px) { .league-raster { grid-template-columns: 1.2fr 1fr; } .wissen-spalte .kachel.wissen { font-size: 17px; } }
 .wissen-spalte .kachel.wissen > span { overflow-wrap: normal; word-break: normal; hyphens: none; }
 @media (max-width: 420px) { .league-raster { grid-template-columns: 1fr 1.05fr; } .wissen-spalte .kachel.wissen { font-size: 16px; } .wissen-spalte .kachel.wissen small { font-size: 13px; } }
+
+/* Punkte und Medien-Links (Geschichte PDF / Video) innerhalb eines Übungs-Eintrags */
+.uebung-punkte { margin: 4px 0 0; padding-left: 22px; list-style: disc; }
+.uebungs-liste .uebung-punkte li { background: none; border-left: 0; border-radius: 0; padding: 2px 0; }
+.uebung-punkte li::marker { color: #5b7390; }
+.uebung-medien { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.medien-knopf { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 8px 16px; border-radius: 12px; background: #fff; border: 2px solid #2b5d8a; color: #1f4a70; font-weight: 700; text-decoration: none; box-shadow: var(--schatten); }
+.medien-knopf.medien-video { border-color: #c62828; color: #a31d1d; }
+.medien-symbol { font-size: 18px; line-height: 1; }
+.medien-knopf:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
