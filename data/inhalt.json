@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.21-test",
+  "appVersion": "0.3.22-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -1277,6 +1277,11 @@
    "entdecke": [
     {
      "id": "blue-entdecke-1",
+     "stufenEignung": {
+      "prince": "ja",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Scher- und Treppenschritte (1 Ski)",
      "kurz": "Mit einem Ski aufsteigen: Treppenschritt quer zum Hang, Scherschritt im V auf der Innenkante.",
      "ziel": "Die Kinder steigen selbstständig im Scher- und Treppenschritt auf.",
@@ -1332,6 +1337,11 @@
     },
     {
      "id": "blue-entdecke-2",
+     "stufenEignung": {
+      "prince": "moeglich",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Schrägfahren (mit Lernhilfen)",
      "kurz": "Mit Lernhilfen schrägfahren: beide Ski parallel auf den Bergkanten, Talski trägt etwas mehr Gewicht.",
      "ziel": "Die Kinder fahren mit Lernhilfen schräg zum Hang parallel, möglichst beidseitig auf den Bergkanten.",
@@ -1387,6 +1397,11 @@
     },
     {
      "id": "blue-entdecke-3",
+     "stufenEignung": {
+      "prince": "nein",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Wellen absorbieren (drücken)",
      "kurz": "Wellen drücken: vor und auf dem Wellenkamm beugen, in der Mulde strecken – die Ski bleiben am Schnee.",
      "ziel": "Die Kinder fahren sicher über Wellen und Mulden, ohne dass die Ski vom Schnee abheben.",
@@ -1442,6 +1457,11 @@
     },
     {
      "id": "blue-entdecke-4",
+     "stufenEignung": {
+      "prince": "moeglich",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Fahren mit Umsteigen und Tricks",
      "kurz": "In der Falllinie umsteigen und Tricks zeigen, zentral und sportlich, Blick zum Auslauf.",
      "ziel": "Die Kinder machen in der Falllinie sichere Gleichgewichtsübungen, mit und ohne Lernhilfen.",
@@ -1497,6 +1517,11 @@
     },
     {
      "id": "blue-entdecke-5",
+     "stufenEignung": {
+      "prince": "nein",
+      "king": "moeglich",
+      "star": "ja"
+     },
      "name": "Falllinienfahren Switch in V-Stellung",
      "kurz": "Rückwärts in der Falllinie in V-Stellung: zentral bleiben, Schulterblick in Fahrtrichtung.",
      "ziel": "Die Kinder fahren rückwärts in der Falllinie kontrolliert in V-Stellung.",
@@ -1552,6 +1577,11 @@
     },
     {
      "id": "blue-entdecke-6",
+     "stufenEignung": {
+      "prince": "ja",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Schwingen in einfachen Parcours",
      "kurz": "Im einfachen Parcours schwingen: ein bis zwei Tore voraus schauen und die Kurven sauber ausfahren.",
      "ziel": "Die Kinder fahren sicher und kontrolliert durch Parcours mit verschiedenen Vorgaben, z. B. einen Stangenwald.",
@@ -1607,6 +1637,11 @@
     },
     {
      "id": "blue-entdecke-7",
+     "stufenEignung": {
+      "prince": "ja",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Selbstständiges Aufstehen im flachen Gelände und am Hang",
      "kurz": "Am Hang gilt: Ski quer zum Hang unter den Körper, Füsse ans Gesäss, Bergkanten drücken, dann nach vorn aufstehen.",
      "ziel": "Die Kinder stehen im flachen Gelände und am Hang selbstständig auf.",
@@ -2364,6 +2399,11 @@
    "entdecke": [
     {
      "id": "red-entdecke-1",
+     "stufenEignung": {
+      "prince": "ja",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Bremsen parallel aus Schrägfahrt",
      "kurz": "Aus der Schrägfahrt parallel bremsen: beide Ski gleichzeitig drehen und aufkanten, Gewicht leicht auf dem Talski.",
      "ziel": "Die Jugendlichen stoppen aus der Schrägfahrt beidseitig parallel und kontrolliert.",
@@ -2419,6 +2459,11 @@
     },
     {
      "id": "red-entdecke-2",
+     "stufenEignung": {
+      "prince": "ja",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Schlittschuhschritt in der Ebene",
      "kurz": "Schlittschuhschritt: im spitzen V seitlich über die Innenkante abstossen und auf dem anderen Ski gleiten.",
      "ziel": "Die Jugendlichen bewegen sich im flachen bis leicht steigenden Gelände im Schlittschuhschritt beschleunigend fort.",
@@ -2474,6 +2519,11 @@
     },
     {
      "id": "red-entdecke-3",
+     "stufenEignung": {
+      "prince": "ja",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Bogentreten bergwärts",
      "kurz": "Bogentreten bergwärts: jeden Schritt aktiv zur Kurveninnenseite setzen und das Gewicht ganz auf den neuen Ski bringen.",
      "ziel": "Die Jugendlichen treten Richtungsänderungen bergwärts mit ausscherenden Schritten, fast ohne Rutschen.",
@@ -2529,6 +2579,11 @@
     },
     {
      "id": "red-entdecke-4",
+     "stufenEignung": {
+      "prince": "ja",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Einbeinschwingen bergwärts auf dem Innen- und Aussenski",
      "kurz": "Schwungfächer auf einem Ski: zentral über dem Standbein, der angehobene Ski bleibt ruhig knapp über dem Schnee.",
      "ziel": "Die Jugendlichen fahren Schwungfächer bergwärts auf einem Ski.",
@@ -2584,6 +2639,11 @@
     },
     {
      "id": "red-entdecke-5",
+     "stufenEignung": {
+      "prince": "ja",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Walzer",
      "kurz": "Walzer: ganze 360°-Drehung, Ski bleiben flach am Schnee. Blick und Schultern führen die Drehung bis zum Ende.",
      "ziel": "Die Jugendlichen fahren fliessende Walzer nach links und rechts, möglichst parallel und mit ständigem Schneekontakt.",
@@ -2639,6 +2699,11 @@
     },
     {
      "id": "red-entdecke-6",
+     "stufenEignung": {
+      "prince": "moeglich",
+      "king": "ja",
+      "star": "ja"
+     },
      "name": "Parallelschwingen im Stangencouloir",
      "kurz": "Im Stangencouloir parallel schwingen: zwei Tore voraus schauen, rund aussteuern statt hart bremsen.",
      "ziel": "Die Jugendlichen fahren kontrollierte Parallelschwünge in vorgegebenen Räumen mit fliessenden Übergängen.",
@@ -2694,6 +2759,11 @@
     },
     {
      "id": "red-entdecke-7",
+     "stufenEignung": {
+      "prince": "nein",
+      "king": "moeglich",
+      "star": "ja"
+     },
      "name": "Fifty/Fifty über Box",
      "kurz": "Fifty/Fifty: parallel und schulterbreit, Ski ganz flach auf der Box, Blick ans Ende der Box.",
      "ziel": "Die Jugendlichen fahren längs und parallel über die Box.",
@@ -3931,6 +4001,11 @@
    "entdecke": [
     {
      "id": "academy-entdecke-1",
+     "stufenEignung": {
+      "freestyle": "moeglich",
+      "freeride": "ja",
+      "race": "ja"
+     },
      "name": "Carveschwung bergwärts",
      "kurz": "Carveschwung bergwärts: beide Ski über Fuss, Knie und Hüfte kippen, nicht mit den Fersen drehen. Druck auf dem Aussenski.",
      "ziel": "Die Jugendlichen fahren bergwärts geschnittene Schwünge (Schwungfächer).",
@@ -3986,6 +4061,11 @@
     },
     {
      "id": "academy-entdecke-2",
+     "stufenEignung": {
+      "freestyle": "ja",
+      "freeride": "ja",
+      "race": "moeglich"
+     },
      "name": "Springen Straights",
      "kurz": "Straight-Sprung: zentral anfahren, symmetrisch abspringen, gestreckte ruhige Luftlage, aktiv abfedern.",
      "ziel": "Die Jugendlichen springen einen klar erkennbaren Straight mit sicherer Vorbereitungs-, Absprung-, Flug- und Landephase.",
@@ -4041,6 +4121,11 @@
     },
     {
      "id": "academy-entdecke-3",
+     "stufenEignung": {
+      "freestyle": "ja",
+      "freeride": "moeglich",
+      "race": "nein"
+     },
      "name": "Parallelschwung Switch bergwärts",
      "kurz": "Parallelschwung rückwärts bergwärts: zentral über der Bindung, Blick über die kurveninnere Schulter.",
      "ziel": "Die Jugendlichen fahren beidseitig kontrollierte Parallelschwünge rückwärts bergwärts (Schwungfächer).",
@@ -4096,6 +4181,11 @@
     },
     {
      "id": "academy-entdecke-4",
+     "stufenEignung": {
+      "freestyle": "moeglich",
+      "freeride": "moeglich",
+      "race": "ja"
+     },
      "name": "Bogentreten in S - Form",
      "kurz": "Bogentreten in S-Form: seitlich abstossen, Gewicht ganz auf den neuen Aussenski, am Übergang kurz neutral umsteigen.",
      "ziel": "Die Jugendlichen ändern die Richtung mit ausscherenden Schritten, fast ohne Rutschen.",

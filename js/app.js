@@ -150,6 +150,83 @@
     return h;
   }
 
+  /* ---------- Stufen-Eignung für «Ich entdecke» (✓ Ja, ○ Möglich, ✕ Nein) ---------- */
+  var EIGNUNG_STUFEN = {
+    blue: [{ key: "prince", label: "Prince/Princess", kurz: "Prince" }, { key: "king", label: "King/Queen", kurz: "King" }, { key: "star", label: "Star", kurz: "Star" }],
+    red: [{ key: "prince", label: "Prince/Princess", kurz: "Prince" }, { key: "king", label: "King/Queen", kurz: "King" }, { key: "star", label: "Star", kurz: "Star" }],
+    academy: [{ key: "freestyle", label: "Freestyle", kurz: "Freestyle" }, { key: "freeride", label: "Freeride", kurz: "Freeride" }, { key: "race", label: "Race", kurz: "Race" }]
+  };
+  var EIGNUNG_TEXT = { ja: "Ja", moeglich: "Möglich", nein: "Nein" };
+  var EIGNUNG_ZEICHEN = { ja: "✓", moeglich: "○", nein: "✕" };
+  var eignungFilter = {};   // league-id -> gewählte Stufe (bleibt beim Zurücknavigieren erhalten)
+
+  function eignungStufen(lg, arr) {
+    var st = EIGNUNG_STUFEN[lg.id];
+    if (!st || !arr || !arr.some(function (p) { return p.stufenEignung; })) return null;
+    return st;
+  }
+  function eignungWert(p, key) {
+    var w = p.stufenEignung && p.stufenEignung[key];
+    return EIGNUNG_TEXT[w] ? w : null;
+  }
+  function eignungLegende(klasse) {
+    return '<p class="eignung-legende' + (klasse ? " " + klasse : "") + '" aria-label="Legende">' +
+      ["ja", "moeglich", "nein"].map(function (w) {
+        return '<span class="eignung-legende-teil"><span class="eignung-zeichen e-' + w + '" aria-hidden="true">' + EIGNUNG_ZEICHEN[w] + "</span> " + EIGNUNG_TEXT[w] + "</span>";
+      }).join('<span class="eignung-trenner" aria-hidden="true"> · </span>') + "</p>";
+  }
+  function eignungBadges(p, stufen, aktiv, lang) {
+    if (!p.stufenEignung) return "";
+    return '<span class="eignung-badges">' + stufen.map(function (st) {
+      var w = eignungWert(p, st.key);
+      if (!w) return "";
+      var name = lang ? st.label : st.kurz;
+      return '<span class="eignung-badge e-' + w + (aktiv === st.key ? " aktiv" : "") + '" title="' + esc(st.label + ": " + EIGNUNG_TEXT[w]) + '">' +
+        '<span class="eignung-stufe">' + esc(name) + '</span><span class="eignung-zeichen" aria-hidden="true">' + EIGNUNG_ZEICHEN[w] + '</span>' +
+        '<span class="nur-lesen">' + esc(st.label + ": " + EIGNUNG_TEXT[w]) + "</span></span>";
+    }).join("") + "</span>";
+  }
+  function eignungFilterLeiste(lg, stufen, aktiv) {
+    var knoepfe = [{ key: "alle", label: "Alle" }].concat(stufen);
+    return '<div class="eignung-filter" role="group" aria-label="Nach Stufe filtern" data-league="' + esc(lg.id) + '">' +
+      '<span class="eignung-filter-titel">Stufe:</span>' +
+      knoepfe.map(function (k) {
+        var an = (aktiv || "alle") === k.key;
+        return '<button type="button" class="eignung-filter-knopf' + (an ? " aktiv" : "") + '" data-stufe="' + esc(k.key) + '" aria-pressed="' + (an ? "true" : "false") + '">' + esc(k.label) + "</button>";
+      }).join("") + "</div>";
+  }
+  function eignungListe(lg, arr, farbe, stufen, aktiv) {
+    var sichtbar = arr, versteckt = 0;
+    if (aktiv && aktiv !== "alle") {
+      var ja = [], moeglich = [], rest = [];
+      arr.forEach(function (p) {
+        var w = eignungWert(p, aktiv);
+        if (w === "nein") versteckt++;
+        else if (w === "ja") ja.push(p);
+        else if (w === "moeglich") moeglich.push(p);
+        else rest.push(p);
+      });
+      sichtbar = ja.concat(moeglich, rest);
+    }
+    var h = '<ul class="punkt-liste">';
+    sichtbar.forEach(function (p) {
+      h += '<li><a class="punkt-karte ' + farbe + (p.stufenEignung ? " mit-eignung" : "") + '" href="#/punkt/' + p.id + '">' +
+        '<span class="nr" aria-hidden="true">' + p.nr + "</span>" +
+        '<span class="name">' + esc(p.name) + eignungBadges(p, stufen, aktiv && aktiv !== "alle" ? aktiv : null, false) + "</span>" +
+        (hatInhalt(p) ? "" : '<span class="mini-folgt">folgt</span>') +
+        '<span class="pfeil" aria-hidden="true">›</span></a></li>';
+    });
+    h += "</ul>";
+    if (versteckt) h += '<p class="eignung-hinweis">' + versteckt + (versteckt === 1 ? " Thema" : " Themen") + ' für diese Stufe ausgeblendet (✕)</p>';
+    return h;
+  }
+  function eignungDetail(p) {
+    var stufen = EIGNUNG_STUFEN[p.league.id];
+    if (!stufen || !p.stufenEignung || p.level) return "";
+    return '<div class="eignung-detail"><p class="eignung-detail-titel">Eignung nach Stufe</p>' +
+      eignungBadges(p, stufen, null, true) + eignungLegende("klein") + "</div>";
+  }
+
   function punktListe(arr, farbe) {
     var h = '<ul class="punkt-liste">';
     arr.forEach(function (p) {
@@ -192,7 +269,15 @@
     var name = pfad === "weiss" ? "Ich weiss" : "Ich entdecke";
     var h = krumen([{ name: "Übersicht", href: "#/" }, { name: lg.name }, { name: name }]);
     h += '<div class="level-banner ' + lg.farbe + '"><p class="league-name">' + esc(lg.name) + "</p><h1>" + name + "</h1></div>";
-    h += punktListe(lg[pfad], lg.farbe);
+    var stufen = pfad === "entdecke" ? eignungStufen(lg, lg[pfad]) : null;
+    if (stufen) {
+      var aktiv = "alle";   // Übersicht startet immer mit «Alle»
+      if (aktiv !== "alle" && !stufen.some(function (x) { return x.key === aktiv; })) aktiv = "alle";
+      h += '<div class="eignung-kopf">' + eignungLegende() + eignungFilterLeiste(lg, stufen, aktiv) + "</div>";
+      h += '<div id="eignung-liste">' + eignungListe(lg, lg[pfad], lg.farbe, stufen, aktiv) + "</div>";
+    } else {
+      h += punktListe(lg[pfad], lg.farbe);
+    }
     var anderer = pfad === "weiss" ? "entdecke" : "weiss";
     if (lg[anderer] && lg[anderer].length) h += '<a class="parcours-link" href="#/pfad/' + lg.id + "/" + anderer + '"><span>' + (anderer === "weiss" ? "Ich weiss" : "Ich entdecke") + '</span><span aria-hidden="true">›</span></a>';
     h += offiziellLink(lg.offiziell, "Offizielle Seite «Entdecken & Wissen» ansehen");
@@ -221,6 +306,7 @@
     var h = krumen(teile);
     h += '<div class="punkt-kopf ' + farbe + '"><p class="pfad-name">' + esc(p.ort) + " · " + esc(p.pfad) + " · " + p.nr + " von " + p.gruppe.length + "</p><h1>" + esc(p.name) + "</h1></div>";
     h += videoBox(p);
+    h += eignungDetail(p);
 
     if (!hatInhalt(p)) {
       h += '<div class="folgt-box"><p><strong>Die Inhalte zu diesem Punkt folgen noch.</strong> Deine Ideen und Wünsche für diesen Punkt kannst du unten gleich eintragen.</p></div>';
@@ -475,6 +561,24 @@
     document.title = (h1 ? h1.textContent + " · " : "") + titel + " · Testversion";
     if (letzteRoute !== null) { window.scrollTo(0, 0); APP.focus({ preventScroll: true }); }
     letzteRoute = hash;
+
+    var ef = APP.querySelector(".eignung-filter");
+    if (ef) ef.addEventListener("click", function (ev) {
+      var b = ev.target.closest ? ev.target.closest("button[data-stufe]") : null;
+      if (!b) return;
+      var lid = ef.getAttribute("data-league");
+      eignungFilter[lid] = b.getAttribute("data-stufe");
+      var lg2 = D.leagues.filter(function (x) { return x.id === lid; })[0];
+      var st2 = eignungStufen(lg2, lg2.entdecke);
+      document.getElementById("eignung-liste").innerHTML = eignungListe(lg2, lg2.entdecke, lg2.farbe, st2, eignungFilter[lid]);
+      ef.querySelectorAll("button[data-stufe]").forEach(function (x) {
+        var an = x.getAttribute("data-stufe") === eignungFilter[lid];
+        x.classList.toggle("aktiv", an);
+        x.setAttribute("aria-pressed", an ? "true" : "false");
+      });
+      var nb = ef.querySelector('button[data-stufe="' + eignungFilter[lid] + '"]');
+      if (nb) nb.focus({ preventScroll: true });
+    });
 
     var form = document.getElementById("fb-form");
     if (form) form.addEventListener("submit", function (ev) { ev.preventDefault(); feedbackAbsenden(form); });

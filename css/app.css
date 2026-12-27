@@ -377,3 +377,40 @@ body.league-kids .kopf .home-knopf[aria-current="page"] { background: rgba(0,0,0
 .medien-symbol { font-size: 18px; line-height: 1; }
 .medien-knopf:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
 .medien-knopf.medien-extern { border-color: #2b5d8a; color: #1f4a70; }
+
+/* Stufen-Eignung «Ich entdecke»: Legende, Filter und Badges (✓ Ja, ○ Möglich, ✕ Nein) */
+.nur-lesen { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.eignung-kopf { background: var(--karte); border: 2px solid var(--rand); border-radius: var(--radius); padding: 10px 12px; margin: 0 0 12px; }
+.eignung-legende { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 4px; margin: 0 0 8px; font-size: 15px; font-weight: 600; color: var(--text); }
+.eignung-legende.klein { margin: 8px 0 0; font-size: 14px; color: var(--text-leise); }
+.eignung-legende-teil { display: inline-flex; align-items: center; gap: 4px; }
+.eignung-legende .eignung-zeichen { font-weight: 800; }
+.eignung-legende .e-ja { color: #1d7a3a; }
+.eignung-legende .e-moeglich { color: #b86e00; }
+.eignung-legende .e-nein { color: #b3261e; }
+.eignung-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.eignung-filter-titel { font-size: 15px; font-weight: 700; color: var(--text-leise); margin-right: 2px; }
+.eignung-filter-knopf { min-height: 44px; padding: 6px 14px; border-radius: 999px; border: 2px solid var(--rand); background: #fff; color: var(--text); font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
+.eignung-filter-knopf.aktiv { background: var(--blue-dunkel); border-color: var(--blue-dunkel); color: #fff; }
+body.league-red .eignung-filter-knopf.aktiv { background: var(--red-dunkel); border-color: var(--red-dunkel); }
+body.league-academy .eignung-filter-knopf.aktiv { background: var(--academy-dunkel); border-color: var(--academy-dunkel); }
+.eignung-filter-knopf:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+.eignung-badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; font-weight: 600; }
+.eignung-badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; border: 1.5px solid transparent; font-size: 14px; line-height: 1.35; white-space: nowrap; position: relative; }
+.eignung-badge .eignung-zeichen { font-weight: 800; }
+.eignung-badge.e-ja { background: #e6f4ea; border-color: #9fd3ae; color: #155d2c; }
+.eignung-badge.e-moeglich { background: #fff4e0; border-color: #f0c27a; color: #8a5200; }
+.eignung-badge.e-nein { background: #f1f2f4; border-color: #d3d6da; color: #8c2f2a; }
+.eignung-badge.aktiv { box-shadow: 0 0 0 2px currentColor; }
+.eignung-hinweis { margin: 10px 2px 0; font-size: 15px; color: var(--text-leise); }
+.eignung-detail { background: var(--karte); border: 2px solid var(--rand); border-radius: var(--radius); padding: 10px 12px; margin: 0 0 14px; }
+.eignung-detail-titel { margin: 0 0 6px; font-size: 15px; font-weight: 700; color: var(--text-leise); }
+.eignung-detail .eignung-badges { margin-top: 0; }
+.eignung-detail .eignung-badge { font-size: 15px; padding: 3px 10px; }
+@media (max-width: 420px) {
+  .punkt-karte.mit-eignung { gap: 10px; padding-left: 10px; padding-right: 10px; }
+  .punkt-karte.mit-eignung .nr { width: 38px; height: 38px; font-size: 18px; }
+  .punkt-karte.mit-eignung .pfeil { font-size: 24px; }
+  #eignung-liste .eignung-badge { font-size: 13px; padding: 2px 6px; gap: 3px; }
+  #eignung-liste .eignung-badges { gap: 3px; }
+}
