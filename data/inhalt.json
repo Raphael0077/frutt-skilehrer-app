@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.13-test",
+  "appVersion": "0.3.14-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -1492,7 +1492,7 @@
       }
      ],
      "stufentipp": "Sicherheit: Genügend Abstand zwischen den Kindern lassen und Gelände mit sicherem Auslauf nutzen. Häufiger Fehler: Oberkörper wackelt wild hin und her → Korrektur: «Dein Kopf fährt wie auf einer ruhigen Kamera!»",
-     "frutt": "Im Fruttli-Land eine gerade Falllinie mit flachem Auslauf oder leichtem Gegenhang wählen; wenn kein flaches Startgelände da ist, vom Teppich starten.",
+     "frutt": "Im Fruttli-Land oder Vogelbüel eine gerade Falllinie mit flachem Auslauf oder leichtem Gegenhang wählen; wenn kein flaches Startgelände da ist, vom Teppich starten.",
      "sicherheit": "Zwingend flaches, übersichtliches Gelände mit sicherem Auslauf oder Gegenhang wählen, damit die Kinder ohne Bremsangst frei experimentieren können."
     },
     {
