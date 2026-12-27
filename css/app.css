@@ -28,18 +28,31 @@ a { color: var(--blue-dunkel); }
 [hidden] { display: none !important; }
 
 /* Kopf */
-.kopf { position: sticky; top: 0; z-index: 20; background: var(--blue-dunkel); color: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+/* 0.3.23: obere Kopfleiste immer mit Melchsee-Frutt-Bergpanorama, unabhängig von der League */
+.kopf {
+  position: sticky; top: 0; z-index: 20;
+  background-color: #0c1c34;
+  background-image:
+    linear-gradient(180deg, rgba(12, 28, 52, 0.50) 0%, rgba(12, 28, 52, 0.34) 55%, rgba(10, 22, 42, 0.56) 100%),
+    url("../media/kopf-melchsee-frutt.jpg");
+  background-size: cover;
+  background-position: center 50%;
+  background-repeat: no-repeat;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.42);
+  box-shadow: 0 2px 6px rgba(0,0,0,.2);
+}
 .kopf-innen { max-width: 1100px; margin: 0 auto; min-height: var(--kopf-h); display: flex; align-items: center; gap: 8px; padding: 6px 12px; }
 .marke { display: flex; align-items: center; gap: 8px; color: #fff; text-decoration: none; flex: 1; min-width: 0; }
 .marke-symbol { width: 34px; height: 34px; flex: none; }
 .marke-text { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
-.marke-text strong { font-size: 17px; overflow-wrap: break-word; }
-.marke-text small { font-size: 13px; opacity: .9; }
-.zurueck { flex: none; width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; border-radius: 12px; color: #fff; text-decoration: none; font-size: 36px; line-height: 1; background: rgba(255,255,255,.14); }
+.marke-text strong { font-size: 17px; overflow-wrap: break-word; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65); }
+.marke-text small { font-size: 13px; opacity: .95; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65); }
+.zurueck { flex: none; width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; border-radius: 12px; color: #fff; text-decoration: none; font-size: 36px; line-height: 1; background: rgba(10, 24, 46, 0.48); border: 1px solid rgba(255, 255, 255, 0.22); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65); }
 .kopf-nav { display: flex; gap: 6px; }
-.kopf-knopf { display: flex; align-items: center; gap: 6px; min-height: 46px; padding: 0 12px; border-radius: 12px; color: #fff; text-decoration: none; font-weight: 600; background: rgba(255,255,255,.14); }
+.kopf-knopf { display: flex; align-items: center; gap: 6px; min-height: 46px; padding: 0 12px; border-radius: 12px; color: #fff; text-decoration: none; font-weight: 600; background: rgba(10, 24, 46, 0.48); border: 1px solid rgba(255, 255, 255, 0.22); }
 .kopf-knopf svg { width: 24px; height: 24px; }
-.notfall-knopf { background: #c62828; }
+.notfall-knopf { background: #c62828; border-color: rgba(255, 255, 255, 0.35); color: #fff; }
 
 .netz-hinweis, .update-hinweis { padding: 10px 14px; text-align: center; font-weight: 600; }
 .netz-hinweis { background: #fff3cd; color: #5c4500; }
@@ -272,18 +285,12 @@ h1, h2, .kachel span, .krumen { overflow-wrap: break-word; }
 .oben .kopf { position: static; }
 html { scroll-padding-top: calc(var(--oben-h, 60px) + 8px); }
 [id] { scroll-margin-top: calc(var(--oben-h, 60px) + 8px); }
-.home-knopf[aria-current="page"] { background: rgba(255,255,255,.32); }
+.home-knopf[aria-current="page"] { background: rgba(10, 24, 46, 0.72); border-color: rgba(255, 255, 255, 0.55); }
 
-body.league-kids .kopf { background: var(--kids); color: #17300a; }
-body.league-blue .kopf { background: var(--blue); }
-body.league-red .kopf { background: var(--red); }
-body.league-academy .kopf { background: var(--academy); }
-body.league-kids .kopf .zurueck, body.league-kids .kopf .kopf-knopf:not(.notfall-knopf) { background: rgba(0,0,0,.10); color: #17300a; }
-body.league-kids .kopf .marke-symbol path:first-child { fill: #17300a; }
-body.league-kids .kopf .marke-symbol path:last-child { fill: #eef7e4; }
-body.league-kids .kopf .home-knopf[aria-current="page"] { background: rgba(0,0,0,.2); }
+/* League-Farben gelten nur für die untere League-Leiste, nicht für die Kopfleiste. */
+body.league-kids .kopf, body.league-blue .kopf, body.league-red .kopf, body.league-academy .kopf { color: #fff; }
 
-.league-leiste { border-top: 1px solid rgba(255,255,255,.25); box-shadow: 0 2px 6px rgba(0,0,0,.18); color: #fff; position: relative; }
+.league-leiste { border-top: 0; box-shadow: 0 2px 6px rgba(0,0,0,.18); color: #fff; position: relative; }
 .league-leiste.kids { background: var(--kids); color: #17300a; border-top-color: rgba(0,0,0,.12); }
 .league-leiste.blue { background: var(--blue); }
 .league-leiste.red { background: var(--red); }

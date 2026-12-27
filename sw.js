@@ -1,6 +1,6 @@
 /* Service Worker: App offline nutzbar, Updates kommen zuverlässig an.
    Bei jeder Veröffentlichung VERSION erhöhen. */
-var VERSION = "0.3.22-test";
+var VERSION = "0.3.23-test";
 var CACHE = "bp-frutt-" + VERSION;
 var DATEIEN = [
   "./",
@@ -14,7 +14,8 @@ var DATEIEN = [
   "./icons/icon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
-  "./icons/apple-touch-icon.png"
+  "./icons/apple-touch-icon.png",
+  "./media/kopf-melchsee-frutt.jpg"
 ];
 
 self.addEventListener("install", function (e) {
