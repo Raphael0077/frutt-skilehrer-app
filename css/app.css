@@ -376,3 +376,4 @@ body.league-kids .kopf .home-knopf[aria-current="page"] { background: rgba(0,0,0
 .medien-knopf.medien-video { border-color: #c62828; color: #a31d1d; }
 .medien-symbol { font-size: 18px; line-height: 1; }
 .medien-knopf:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+.medien-knopf.medien-extern { border-color: #2b5d8a; color: #1f4a70; }

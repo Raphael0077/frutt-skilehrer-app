@@ -24,13 +24,19 @@
     }).join("") + "</ul>";
   }
 
-  /* Links zu Geschichte (PDF) und Video direkt in einem Übungs-Eintrag (nur eigene Dateien unter ./media/) */
+  /* Links zu Geschichte (PDF), Video (eigene Dateien unter ./media/) oder offiziellen Webseiten (https://) */
   function medienKnoepfe(arr) {
-    var m = (arr || []).filter(function (x) { return /^\.\/media\/[A-Za-z0-9._\/-]+$/.test(x.url) && x.url.indexOf("..") === -1; });
+    var m = (arr || []).filter(function (x) {
+      if (typeof x.url !== "string") return false;
+      if (/^https:\/\/[A-Za-z0-9.-]+\//.test(x.url)) return true;
+      return /^\.\/media\/[A-Za-z0-9._\/-]+$/.test(x.url) && x.url.indexOf("..") === -1;
+    });
     if (!m.length) return "";
     return '<div class="uebung-medien">' + m.map(function (x) {
       var video = x.art === "video";
-      return '<a class="medien-knopf' + (video ? " medien-video" : " medien-pdf") + '" href="' + esc(x.url) + '" target="_blank" rel="noopener"><span class="medien-symbol" aria-hidden="true">' + (video ? "▶" : "\uD83D\uDCD6") + "</span><span>" + esc(x.name) + "</span></a>";
+      var extern = x.art === "link";
+      var symbol = video ? "▶" : (extern ? "↗" : "\uD83D\uDCD6");
+      return '<a class="medien-knopf' + (video ? " medien-video" : (extern ? " medien-extern" : " medien-pdf")) + '" href="' + esc(x.url) + '" target="_blank" rel="noopener"><span class="medien-symbol" aria-hidden="true">' + symbol + "</span><span>" + esc(x.name) + "</span></a>";
     }).join("") + "</div>";
   }
 
@@ -259,7 +265,7 @@
       if (p.gelaende) g += "<p><strong>Gelände:</strong> " + esc(p.gelaende) + "</p>";
       if (p.frutt) g += "<p>" + esc(p.frutt) + "</p>";
       h += abschnitt("Frutt-Tipp", g, false);
-      h += abschnitt("Sicherheit und Organisation", p.sicherheit ? "<p>" + esc(p.sicherheit) + "</p>" : "", false);
+      h += abschnitt("Sicherheit und Organisation", (p.sicherheit ? "<p>" + esc(p.sicherheit) + "</p>" : "") + medienKnoepfe(p.sicherheitLinks), false);
       h += abschnitt("Passt dazu", p.weiter ? "<p>" + esc(p.weiter) + "</p>" : "", false);
     }
 

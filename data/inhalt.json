@@ -2,7 +2,7 @@
  "meta": {
   "titel": "Snow League Melchsee-Frutt",
   "untertitel": "Hilfsmittel für Skilehrerinnen und Skilehrer",
-  "appVersion": "0.3.20-test",
+  "appVersion": "0.3.21-test",
   "hinweis": "Testversion · internes Hilfsmittel der Skischule Melchsee-Frutt · kein offizielles Produkt von Swiss Snowsports"
  },
  "notfall": [
@@ -3772,7 +3772,19 @@
      "uebungen": [
       {
        "name": "Lawinenbulletin-Check am Morgen",
-       "text": "Gemeinsam das aktuelle SLF-Lawinenbulletin (White Risk App / Website) lesen: Welche Gefahrenstufe (1–5) gilt heute? Welche Expositionen (Himmelsrichtungen) und Höhenlagen sind kritisch? Welches Lawinenproblem liegt vor?"
+       "text": "Gemeinsam das aktuelle SLF-Lawinenbulletin (White Risk App / Website) lesen: Welche Gefahrenstufe (1–5) gilt heute? Welche Expositionen (Himmelsrichtungen) und Höhenlagen sind kritisch? Welches Lawinenproblem liegt vor?",
+       "medien": [
+        {
+         "name": "SLF Lawinenbulletin (Schweiz)",
+         "url": "https://whiterisk.ch/de/conditions/bulletin",
+         "art": "link"
+        },
+        {
+         "name": "Lawinenbulletin Melchsee-Frutt (Region Melchtal)",
+         "url": "https://whiterisk.ch/de/conditions/bulletin?regionId=CH-2123",
+         "art": "link"
+        }
+       ]
       },
       {
        "name": "Die 3 Faktoren am Hang erkennen (3x3-Einstieg)",
@@ -3832,7 +3844,19 @@
        "k": "Klarstellen: Bereits befahrene Hänge sind kein Beweis für Sicherheit – eigene Einschätzung zählt."
       }
      ],
-     "sicherheit": "Kurz und konkret am aktuellen Tagesbulletin aufhängen; niemals ohne entsprechende Ausbildung und Ausrüstung in ungesichertes Steilgelände einfahren."
+     "sicherheit": "Kurz und konkret am aktuellen Tagesbulletin aufhängen; niemals ohne entsprechende Ausbildung und Ausrüstung in ungesichertes Steilgelände einfahren.",
+     "sicherheitLinks": [
+       {
+        "name": "SLF Lawinenbulletin (Schweiz)",
+        "url": "https://whiterisk.ch/de/conditions/bulletin",
+        "art": "link"
+       },
+       {
+        "name": "Lawinenbulletin Melchsee-Frutt (Region Melchtal)",
+        "url": "https://whiterisk.ch/de/conditions/bulletin?regionId=CH-2123",
+        "art": "link"
+       }
+     ]
     },
     {
      "id": "academy-weiss-3",
